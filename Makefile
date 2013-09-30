@@ -6,7 +6,7 @@ BLENDER_FILE=../i3_Berlin/Blender/i3\ Berlin.blend
 START_FRAME0=1
 END_FRAME0=72
 START_FRAME1=200
-END_FRAME1=232
+END_FRAME1=240
 
 
 all: media book.asc 
@@ -24,5 +24,5 @@ book:
 	find . \( ! -regex '.*/\..*' ! -regex '.*~' ! -name 'Makefile' ! -path './book/*' \) -type f -exec cp --parents '{}' 'book/' \;
 
 clean:
-	rm -fr media/
 	rm -fr book/
+	rm -fr output/
