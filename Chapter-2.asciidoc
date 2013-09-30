@@ -2,20 +2,44 @@
 2.5+^.^|
 image:media/0003.png[test]|
 image:media/0203.png[width=70] +
-M10 Rod
+1x M10 Rod
 |
 image:media/0207.png[width=70] +
-Right PSU mount
+1x Right PSU mount
 |
 image:media/0202.png[width=70] +
-M10 washer
+2x M10 washer
 |
 image:media/0205.png[width=70] +
-M10 spring washer
+2x M10 spring washer
 |
 image:media/0200.png[width=70] +
-M10 Nut
+2x M10 Nut
 |====
 
 
 Put the right Power-Supply mount on the M10 rod, accompanied by two washers, two spring washers and two nuts. Leave ample space between them.
+
+
+<<<
+
+
+|====
+2.4+^.^|
+image:media/0004.png[test]|
+image:media/0202.png[width=70] +
+1x M10 washer
+|
+image:media/0205.png[width=70] +
+1x M10 spring washer
+|
+image:media/0200.png[width=70] +
+4x M10 Nut
+|
+image:media/0201.png[width=70] +
+1x M10 Flunge Nut
+
+|====
+
+Mount a nut, spring washer, washer and flange nut to the threaded rod for later mounting the XZ plate. Also put an M10 nut on both ends for later mounting the front and back-plate.
+
