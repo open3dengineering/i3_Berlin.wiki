@@ -1,0 +1,21 @@
+|====
+2.5+^.^|
+image:media/0003.png[test]|
+image:media/0203.png[width=70] +
+M10 Rod
+|
+image:media/0207.png[width=70] +
+Right PSU mount
+|
+image:media/0202.png[width=70] +
+M10 washer
+|
+image:media/0205.png[width=70] +
+M10 spring washer
+|
+image:media/0200.png[width=70] +
+M10 Nut
+|====
+
+
+Put the right Power-Supply mount on the M10 rod, accompanied by two washers, two spring washers and two nuts. Leave ample space between them.
