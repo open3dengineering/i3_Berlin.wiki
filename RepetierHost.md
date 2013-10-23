@@ -13,6 +13,8 @@ so for now you will have to recompile ono with this patch, follow instructions.
 
     $ patch ./support/serial.c serial.patch
 
+    $ sudo apt-get install bison
+
     $ ./autogen.sh --prefix=/usr
     $ make
     $ sudo make install
