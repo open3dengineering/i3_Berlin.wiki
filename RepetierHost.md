@@ -6,7 +6,7 @@ so for now you will have to recompile ono with this patch, follow instructions.
 
     $ sudo apt-get install mono-mcs mono-gmcs
 
-    $ tar -xvzf mono-mono-2-10-8.tar.gz
+    $ tar -xvzf mono-2-10-8.tar.gz
     $ cd mono-mono-2-10-8
 
     $ wget -O serial.patch https://bugzilla.xamarin.com/attachment.cgi?id=3302&action=diff&context=patch&collapsed=&headers=1&format=raw
