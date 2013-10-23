@@ -9,12 +9,12 @@ START_FRAME1=200
 END_FRAME1=240
 
 
-all: media book.asc 
+all: media 
 
 media:
 	mkdir media
-	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 4 -F PNG -s $(START_FRAME0) -e $(END_FRAME0) -a
-	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 4 -F PNG -s $(START_FRAME1) -e $(END_FRAME1) -a
+	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME0) -e $(END_FRAME0) -a
+	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME1) -e $(END_FRAME1) -a
 
 book.asc: book
 
@@ -24,5 +24,4 @@ book:
 	find . \( ! -regex '.*/\..*' ! -regex '.*~' ! -name 'Makefile' ! -path './book/*' \) -type f -exec cp --parents '{}' 'book/' \;
 
 clean:
-	rm -fr book/
-	rm -fr output/
+	rm -fr media/
