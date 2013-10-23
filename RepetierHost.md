@@ -1,5 +1,5 @@
 ## Baudrate fix for RepetierHost in linux
-Linux just started to support non Ansai Baudrates recently ( like 25000, )
+Linux just started to support non Ansi Baudrates recently ( like 250.000)
 so for now you will have to recompile ono with this patch, follow instructions.
 
     $ wget https://github.com/mono/mono/archive/mono-2-10-8.tar.gz  
@@ -14,5 +14,5 @@ so for now you will have to recompile ono with this patch, follow instructions.
     $ patch ./support/serial.c serial.patch
 
     $ ./autogen.sh --prefix=/usr
-   $ make
-   $ sudo make install
+    $ make
+    $ sudo make install
