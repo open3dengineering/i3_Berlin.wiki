@@ -1,7 +1,7 @@
 
 
 # blender vars
-BLENDER=/Applications/blender-2.68a-OSX_10.6-x86_64/blender.app/Contents/MacOS/blender
+BLENDER=/usr/bin/blender
 BLENDER_FILE=../i3_Berlin/Blender/i3\ Berlin.blend
 START_FRAME0=1
 END_FRAME0=72
