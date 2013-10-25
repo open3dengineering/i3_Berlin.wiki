@@ -15,7 +15,7 @@ image:media/0205.png[width=70] +
 image:media/0200.png[width=70] +
 2x M10 Nut
 |====
-
+Action 1
 
 Put the right Power-Supply mount on the M10 rod, accompanied by two washers, two spring washers and two nuts. Leave some space between them.
 
@@ -36,6 +36,8 @@ image:media/0201.png[width=70] +
 1x M10 Flunge Nut
 |====
 
+Action 2a
+
 Mount a nut, spring washer, washer and flange nut to the threaded rod for later mounting the XZ plate. Also put an M10 nut on both ends for later mounting the front and back-plate.
 
 <<<
@@ -44,7 +46,9 @@ Mount a nut, spring washer, washer and flange nut to the threaded rod for later 
 |image:media/0005.png[width=800]
 |====
 
-The power-supply mount is about 18 centimeters from the front side of the rod, the flange is about 23,5 centimeters from the front. Still leave some centimeters of extra space in between. 
+Action 2b
+
+The power-supply mount is about 18 centimeters from the front side of the rod, the flange is about 23,5 centimeters from the front. Still leave some centimeters of extra space in between. Don't make this precise, measures are just for reference. 
 
 <<<
 
