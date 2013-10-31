@@ -3,10 +3,54 @@
 # blender vars
 BLENDER=/usr/bin/blender
 BLENDER_FILE=../i3_Berlin/Blender/i3\ Berlin.blend
-START_FRAME0=1
-END_FRAME0=72
-START_FRAME1=200
-END_FRAME1=240
+
+# Y-Unit
+START_FRAME0=3
+END_FRAME0=27
+
+# X-Bridge
+START_FRAME1=30
+END_FRAME1=40
+
+# XZ Unit
+START_FRAME2=50
+END_FRAME2=72
+
+# Y Cabling
+START_FRAME3=85
+END_FRAME3=95
+
+# X Cabling 
+# Extruder Cabling
+
+# Single parts Bearings
+START_FRAME20=200
+END_FRAME20=201
+
+# Single parts Cables and Electronics
+START_FRAME21=210
+END_FRAME21=218
+
+# Single parts Extruder & Frame
+START_FRAME22=220
+END_FRAME22=223
+
+# Single parts Motion, Nuts and Bolts
+START_FRAME23=230
+END_FRAME23=259
+
+# Single parts Other
+START_FRAME24=260
+END_FRAME24=269
+
+# Single parts Printed Parts
+START_FRAME25=270
+END_FRAME25=300
+
+# Single part Rods
+START_FRAME26=310
+END_FRAME26=312
+
 
 
 all: media 
@@ -15,6 +59,17 @@ media:
 	mkdir media
 	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME0) -e $(END_FRAME0) -a
 	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME1) -e $(END_FRAME1) -a
+	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME2) -e $(END_FRAME2) -a
+	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME3) -e $(END_FRAME3) -a
+	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME20) -e $(END_FRAME20) -a
+	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME21) -e $(END_FRAME21) -a
+	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME22) -e $(END_FRAME22) -a
+	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME23) -e $(END_FRAME23) -a
+	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME24) -e $(END_FRAME24) -a
+	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME25) -e $(END_FRAME25) -a
+	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME26) -e $(END_FRAME26) -a
+
+
 
 book.asc: book
 
