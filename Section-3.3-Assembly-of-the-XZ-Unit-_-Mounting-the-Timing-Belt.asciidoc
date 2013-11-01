@@ -1,3 +1,29 @@
+|====
+1.2+|image:media/0057.png[width=700]|
+image:media/0274.png[width=100] +
+1 x X-Teeth
+|
+image:media/0237.png[width=100] +
+2x M3 Nyloc
+|====
+
+Pre-mount the M3 Lock nuts to the X-Teeth with help of an M3 screw. 
+
+<<<
+
+|====
+1.2+|image:media/0058.png[width=700]|
+image:media/0274.png[width=100] +
+1 x X-Teeth
+|
+image:media/0237.png[width=100] +
+2x M3 Nyloc
+|====
+
+
+
+
+
 Mount the teeth of the x carriage to it by using M3 x 16 screws and two M3 Locknuts
 Premount the idler by putting in the M4 screw. Make sure to keep the shiny side of the belt guiding disks on the outside.
 Lead the timing belt through the hole in the right side of the X-Bridge and put it around the idler bearing. Then shift in the idler unit into the right end of the x-bridge. 
