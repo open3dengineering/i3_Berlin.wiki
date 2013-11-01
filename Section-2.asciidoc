@@ -1,18 +1,18 @@
 |====
 1.5+|image:media/0003.png[width=800]|
-image:media/0203.png[width=70] +
+image:media/0311.png[width=70] +
 1x M10 Rod
 |
-image:media/0207.png[width=70] +
+image:media/0280.png[width=70] +
 1x Right PSU mount
 |
-image:media/0202.png[width=70] +
+image:media/0236.png[width=70] +
 2x M10 washer
 |
-image:media/0205.png[width=70] +
+image:media/0248.png[width=70] +
 2x M10 spring washer
 |
-image:media/0200.png[width=70] +
+image:media/0235.png[width=70] +
 2x M10 Nut
 |====
 Action 1
@@ -23,16 +23,16 @@ Put the right Power-Supply mount on the M10 rod, accompanied by two washers, two
 
 |====
 1.4+|image:media/0004.png[width=800]|
-image:media/0202.png[width=70] +
+image:media/0236.png[width=70] +
 1x M10 washer
 |
-image:media/0205.png[width=70] +
+image:media/0248.png[width=70] +
 1x M10 spring washer
 |
-image:media/0200.png[width=70] +
+image:media/0235.png[width=70] +
 4x M10 Nut
 |
-image:media/0201.png[width=70] +
+image:media/0234.png[width=70] +
 1x M10 Flunge Nut
 |====
 
@@ -48,13 +48,14 @@ Mount a nut, spring washer, washer and flange nut to the threaded rod for later 
 
 Action 2b
 
-The power-supply mount is about 18 centimeters from the front side of the rod, the flange is about 23,5 centimeters from the front. Still leave some centimeters of extra space in between. Don't make this precise, measures are just for reference. 
+The power-supply mount is about 18 centimeters from the front side of the rod, the flange is about 23,5 centimeters from the front. Still leave some centimeters of extra space in between. Don't make this precise, measurements are just for reference. 
 
 <<<
 
 |====
 |image:media/0006.png[width=800]
 |====
+
 
 Do the same for the left-hand rod. 
 
