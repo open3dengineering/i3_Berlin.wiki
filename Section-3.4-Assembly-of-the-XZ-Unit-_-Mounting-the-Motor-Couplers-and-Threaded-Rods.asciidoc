@@ -1,0 +1,37 @@
+|====
+1.1+|image:media/0063.png[width=700]|
+image:media/0263.png[width=100] +
+2 x Motor Coupler (3cm long)
+|====
+
+Push the green pieces of PVC hose over the Z-Motor axes. The end of the motor shaft should slide in approximately until the center of the motor coupler. Makes sure the motor coupler does not touch the Motor Mount and does not obstruct the rotation. 
+
+<<<
+
+|====
+1.2+|image:media/0064.png[width=700]|
+image:media/0312.png[width=100] +
+2 x M5x310 Threaded Rod
+|
+image:media/0244.png[width=100] +
+1 x M5 Cap Nut
+|====
+
+* Mount the M5 nut and the head cap nut onto the top of the M5 Threaded rod. 
+* Turn the threaded rod through the M5 nuts on right end of the X-Bridge until it protrudes about 10 cm on bottom. 
+* Do the same on the left. For now you don't need to put an M5 CapNut there. 
+
+
+
+
+* Carefully turn the M5 rods into the motor couplers, while gently holding it with the pliers. The distance between the Z motor-holders and the X-Bridge ends should be 12,5 centimeter. 
+Keep the bridge as straight as possible at all times. 
+
+
+
+
+Remove the M5 cap nuts and turn the plastic end-caps onto the M5 rods
+It's a good idea to lubricate the M5 rods with a bit of silicon spray. 
+Premount the end-stop with two M3 x 10 screws and two M3 locknuts onto the Z-end-stop-holder.
+Mount the end-stop-unit to the XZ-frame with anM3 x 16 screw. Put a washer under the head of the screw. 
+Mount the clamps to the XZ-frame. Be sure to that the orientation is correct. The clamps are used to fold the printer for transport. Test if they work.
