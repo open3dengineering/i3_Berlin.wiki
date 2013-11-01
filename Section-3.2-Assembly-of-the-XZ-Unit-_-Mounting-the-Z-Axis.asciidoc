@@ -57,11 +57,14 @@ Do the same on the left side.
 <<<
 
 |====
-1.3+|image:media/0054.png[width=700]|
+1.4+|image:media/0054.png[width=700]|
 image:media/0288.png[width=100] +
 1 x Z-TopLeft
 |
 image:media/0289.png[width=100] +
+1 x Z-TopRight
+|
+image:media/0240.png[width=100] +
 1 x M3x16
 |
 image:media/0237.png[width=100] +
@@ -84,7 +87,7 @@ Put in the linear rods and slide the ends of the X-bridge in such a way that the
 
 |====
 1.1+|image:media/0055.png[width=700]|
-image:media/0289.png[width=100] +
+image:media/0240.png[width=100] +
 4 x M3x16
 |====
 
