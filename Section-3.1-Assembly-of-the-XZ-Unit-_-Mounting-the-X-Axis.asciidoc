@@ -137,27 +137,19 @@ Mount the motor-pulley to the X-motor. And assemble the motor to the motor holde
 <<<
 
 |====
-1.4+|image:media/0040.png[width=700]|
-image:media/0230.png[width=100] +
-1 x Nema 17 Stepper Motor
+1.3+|image:media/0040.png[width=700]|
+image:media/0294.png[width=100] +
+1 x EndStop Cover
 |
-image:media/0231.png[width=100] +
-1 x GT2 Pulley
+image:media/0239.png[width=100] +
+2 x M3 x 10
 |
-image:media/0240.png[width=100] +
-4 x M3 x 10
-|
-image:media/0249.png[width=100] +
-4 x M3 Washer
+image:media/0212.png[width=100] +
+1x EndStop
 |====
 
-
-
-
-<<<
-
-
-
-
+*Action 10*
 
 Mount an end-stop to the X-motor-holder together with the end-stop-cover. Use two M3 x 10 screws.  
+
+<<<
