@@ -1,7 +1,5 @@
 *About RepRap*
 
-IMPORTANT: Important.
-
 Welcome to this i3 Berlin building manual. Throughout this manual we are going to build and adjust the i3 Berlin 3D printer all the way through. 
   
 But before we start doing anything we want to explain you the power and principles of open hardware, which we will illustrate with a brief history of the RepRap project.
