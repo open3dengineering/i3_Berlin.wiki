@@ -94,10 +94,10 @@ Press the linear bearings into the X-Carriage
 
 |====
 1.2+|image:media/0037.png[width=700]|
-image:media/0311.png[width=100] +
+image:media/0310.png[width=100] +
 1 x 8 x 425mm smooth rod
 |
-image:media/0311.png[width=100] +
+image:media/0310.png[width=100] +
 1 x 8 x 340mm smooth rod
 |====
 
