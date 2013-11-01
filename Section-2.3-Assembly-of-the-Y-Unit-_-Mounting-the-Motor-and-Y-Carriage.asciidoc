@@ -77,7 +77,7 @@ image:media/0292.png[width=100] +
 2 x BeltGuiding Disc
 |====
 
-* Action 5*
+*Action 5*
 
 Pick a belt guiding disc, ball bearing, and another belt guiding disc and slide these onto am M4 x 10 screw. Make sure that the thicker part of the discs point inwards, and the flat shiny side point outwards.  
 
@@ -87,7 +87,7 @@ Pick a belt guiding disc, ball bearing, and another belt guiding disc and slide 
 |image:media/0021.png[width=700]
 |====
 
-* Action 6*
+*Action 6*
 
 Place the idler assembly into the slot of the front-right plastic corner. The head of the screw point outwards. 
 
@@ -116,5 +116,7 @@ Mount the Y belt-holder to the Y-Carriage with two M3 x 10 screws. Mind the dire
 image:media/0264.png[width=100] +
 3 x ZipTie
 |====
+
+*Action 8*
 
 Put the Y-Carriage to the linear bearings and make sure that the bearings have the correct distance. They should fit without being able to move side ways. Fix the carriage onto the bearings with three zipties. Firmly pull them with a pair of pliers. Always pull away from your body to prevent injury in case the pliers slip of from the zipties. 
