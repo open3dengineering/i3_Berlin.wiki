@@ -4,9 +4,7 @@ image:media/0232.png[width=100] +
 1 x GT2 Timing Belt
 |====
 
-*Action 1*
-
-Push one end of the timing belt into the Y belt-holder. Make sure to use all the teeth. If you wish you can lock the end of the timing belt with a ziptie. 
+.) Push one end of the timing belt into the Y belt-holder. Make sure to use all the teeth. If you wish you can lock the end of the timing belt with a ziptie. 
 
 |====
 [image:media/0025.png[width=700]
