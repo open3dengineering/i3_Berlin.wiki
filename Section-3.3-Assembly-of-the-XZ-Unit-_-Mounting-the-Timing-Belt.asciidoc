@@ -13,21 +13,56 @@ Pre-mount the M3 Lock nuts to the X-Teeth with help of an M3 screw.
 
 |====
 1.2+|image:media/0058.png[width=700]|
-image:media/0274.png[width=100] +
-1 x X-Teeth
+image:media/0232.png[width=100] +
+1 x GT2 Timing Belt
 |
-image:media/0237.png[width=100] +
-2x M3 Nyloc
+image:media/0240.png[width=100] +
+2x M3x16
 |====
 
+Temporarily mount the X-Teeth to the carriage with the two screws. When we mount the extruder these screws will be replaced with the screws of the extruder.
+Push left side of the timing belt into the teeth into the X-Teeth. If you want you can secure the end of the timing belt with a ziptie. 
 
+<<<
 
+|====
+1.4+|image:media/0059.png[width=700]|
+image:media/0242.png[width=100] +
+1 x M4x10
+|
+image:media/0292.png[width=100] +
+2x Belt Guiding Disc
+|
+image:media/0200.png[width=100] +
+1x 624 Bearing
+|
+image:media/0272.png[width=100] +
+1x X-Idler
+|====
 
+Premount the X-Idler unit
 
-Mount the teeth of the x carriage to it by using M3 x 16 screws and two M3 Locknuts
-Premount the idler by putting in the M4 screw. Make sure to keep the shiny side of the belt guiding disks on the outside.
+<<<
+
+|====
+image:media/0060.png[width=700]
+|====
+
 Lead the timing belt through the hole in the right side of the X-Bridge and put it around the idler bearing. Then shift in the idler unit into the right end of the x-bridge. 
-Slide one side of the timing belt into the teeth of the x-carriage. Tighten the loose end with two zip ties. Make sure the belt leaves in a straight manner. 
+
+<<<
+
+|====
+image:media/0061.png[width=700]
+|====
+
 Put the timing belt all around the motor-pulley to complete its path. Make sure the motor is positioned to the inside as much as possible.
 Pull the timing belt over the x-carriage teeth and cut it remaining an extra 5 cm. Push the timing belt into the teeth. 
-Pull the motor outwards and tighten its screws. The belt should now have a nice tension.  This is just not tight enough to make a sound like a guitar string.
+
+<<<
+
+|====
+image:media/0062.png[width=700]
+|====
+
+Push the motor outwards and tighten its screws. The belt should now have a nice tension.  This is just not tight enough to make a sound like a guitar string.
