@@ -172,7 +172,7 @@ image:media/0237.png[width=70] +
 image:media/0228.png[width=70] +
 1x Aluminium Back Plate
 |
-image:media/0228.png[width=70] +
+image:media/0310.png[width=70] +
 2x 8 x 380mm smooth rod
 |
 image:media/0201.png[width=70] +
