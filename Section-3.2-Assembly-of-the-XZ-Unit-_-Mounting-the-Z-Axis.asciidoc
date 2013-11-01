@@ -1,3 +1,18 @@
+|====
+1.4+|image:media/0050.png[width=700]|
+image:media/0294.png[width=100] +
+1 x EndStop Cover
+|
+image:media/0239.png[width=100] +
+2 x M3 x 10
+|
+image:media/0237.png[width=100] +
+2x M3 Nyloc
+|
+image:media/0212.png[width=100] +
+1x EndStop
+|====
+
 First, mount the motor holders on the left and the right-side of the frame. 
 Then mount the motors to the holders. Push the screws through the support layer, and remove the support ring.
 Put in the linear rods and slide the ends of the X-bridge in such a way that they will fit onto the Z motor holders. 
