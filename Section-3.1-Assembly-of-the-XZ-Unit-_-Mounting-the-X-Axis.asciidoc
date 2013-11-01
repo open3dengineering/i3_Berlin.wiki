@@ -107,7 +107,7 @@ Next we slide in the linear rods all to the end of the hole. The long rod goes u
 
 <<<
 
-|image:media/0038.png[width=700]|
+|image:media/0038.png[width=700]
 
 *Action 8*
 
