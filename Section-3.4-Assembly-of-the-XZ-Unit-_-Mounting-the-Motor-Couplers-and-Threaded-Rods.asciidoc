@@ -21,17 +21,79 @@ image:media/0244.png[width=100] +
 * Turn the threaded rod through the M5 nuts on right end of the X-Bridge until it protrudes about 10 cm on bottom. 
 * Do the same on the left. For now you don't need to put an M5 CapNut there. 
 
+<<<
 
+|====
+1.2+|image:media/0065.png[width=700]
+|====
 
+* Carefully turn the M5 rods into the motor couplers, while gently holding it with the pliers. The distance between the Z motor-holders and the X-Bridge ends should be more or less 12,5 centimeter. 
+Keep the X-Bridge straight as at all times, and don't impose unnecessary forces. 
+* Do the same on the left side. 
+* Try to do it in such a way that motor shaft and threaded rod are in line.
+* If you, for whatever reason, need to unmount to motor coupler, it is best to replace them with new ones. 
 
-* Carefully turn the M5 rods into the motor couplers, while gently holding it with the pliers. The distance between the Z motor-holders and the X-Bridge ends should be 12,5 centimeter. 
-Keep the bridge as straight as possible at all times. 
+<<<
 
+|====
+1.1+|image:media/0066.png[width=700]|
+image:media/0296.png[width=100] +
+2 x M5 EndCover
+|====
 
+Remove the M5 cap nuts and turn the plastic end-caps onto the M5 rods.
+It's a good idea to lubricate the M5 rods with a bit of silicon or teflon spray. 
 
+<<<
 
-Remove the M5 cap nuts and turn the plastic end-caps onto the M5 rods
-It's a good idea to lubricate the M5 rods with a bit of silicon spray. 
+|====
+1.5+|image:media/0067.png[width=700]|
+image:media/0239.png[width=100] +
+2 x M3x10
+|
+image:media/0294.png[width=100] +
+1 x EndStopCover
+|
+image:media/0212.png[width=100] +
+1 x EndStop
+|
+image:media/0290.png[width=100] +
+1 x EndStopMount
+|
+image:media/0237.png[width=100] +
+2 x M3 Nyloc
+|====
+
 Premount the end-stop with two M3 x 10 screws and two M3 locknuts onto the Z-end-stop-holder.
-Mount the end-stop-unit to the XZ-frame with anM3 x 16 screw. Put a washer under the head of the screw. 
+
+<<<
+
+|====
+1.2+|image:media/0068.png[width=700]|
+image:media/0240.png[width=100] +
+1 x M3x16
+|
+image:media/0249.png[width=100] +
+1 x M3 Washer
+|====
+
+Mount the end-stop-unit to the XZ-frame with an M3 x 16 screw. Put a washer under the head of the screw. 
+
+<<<
+
+|====
+1.4+|image:media/0069.png[width=700]|
+image:media/0240.png[width=100] +
+4 x M3x16
+|
+image:media/0237.png[width=100] +
+4 x M3 Nyloc
+|
+image:media/0299.png[width=100] +
+1 x ClickClamp Left
+|
+image:media/0300.png[width=100] +
+1 x ClickClamp Right
+|====
+
 Mount the clamps to the XZ-frame. Be sure to that the orientation is correct. The clamps are used to fold the printer for transport. Test if they work.
