@@ -1,0 +1,16 @@
+First, mount the motor holders on the left and the right-side of the frame. 
+Then mount the motors to the holders. Push the screws through the support layer, and remove the support ring.
+Put in the linear rods and slide the ends of the X-bridge in such a way that they will fit onto the Z motor holders. 
+Pre-mount the nuts in the top corners by pulling them in with an M3 screw. 
+Mount the linear rods by mounting the upper Z-Corners
+Check smooth movement of the X-Bridge
+
+
+
+
+
+
+
+
+
+This is the result so far
