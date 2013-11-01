@@ -86,7 +86,7 @@ image:media/0201.png[width=100] +
 3x Linear Bearing
 |====
 
-* Action 6*
+*Action 6*
 
 Press the linear bearings into the X-Carriage
 
@@ -101,7 +101,7 @@ image:media/0310.png[width=100] +
 1 x 8 x 340mm smooth rod
 |====
 
-* Action 7*
+*Action 7*
 
 Next we slide in the linear rods all to the end of the hole. The long rod goes up the short one down. 
 
@@ -109,7 +109,7 @@ Next we slide in the linear rods all to the end of the hole. The long rod goes u
 
 |image:media/0038.png[width=700]|
 
-* Action 8*
+*Action 8*
 
 Put the X-carriage on the rods. Put on the X Right end to the smooth rods. 
 
