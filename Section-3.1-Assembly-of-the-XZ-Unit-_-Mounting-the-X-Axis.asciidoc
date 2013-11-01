@@ -25,8 +25,6 @@ image:media/0312.png[width=100] +
 1x M5 Threaded Rod
 |====
 
-<<<
-
 *Action 2*
 
 Next we will pull in the M5 nut. Use the M5 rod for this, with an extra M5 Nut. Put a washer under the head to prevent damage to the plastic. 
@@ -80,15 +78,12 @@ Put an M5 nut into its slot, just like we did with the motor mount.
 <<<
 
 |====
-1.3+|image:media/0036.png[width=700]|
-image:media/0245.png[width=100] +
-2 x M5 Nut
+1.2+|image:media/0036.png[width=700]|
+image:media/0273.png[width=100] +
+1 x X-Carriage
 |
-image:media/0238.png[width=100] +
-1x M5 Washer
-|
-image:media/0312.png[width=100] +
-1x M5 Threaded Rod
+image:media/0201.png[width=100] +
+3x Linear Bearing
 |====
 
 * Action 6*
@@ -97,9 +92,72 @@ Press the linear bearings into the X-Carriage
 
 <<<
 
+|====
+1.2+|image:media/0037.png[width=700]|
+image:media/0301.png[width=100] +
+1 x 8 x 425mm smooth rod
+|
+image:media/0301.png[width=100] +
+1 x 8 x 340mm smooth rod
+|====
 
+* Action 7*
 
+Next we slide in the linear rods all to the end of the hole. The long rod goes up the short one down. 
 
-Next we slide in the linear rods. This should go fairly easy. Put the X-carriage on the rods. 
+<<<
+
+|image:media/0038.png[width=700]|
+
+* Action 8*
+
+Put the X-carriage on the rods. Put on the X Right end to the smooth rods. 
+
+<<<
+
+|====
+1.4+|image:media/0039.png[width=700]|
+image:media/0230.png[width=100] +
+1 x Nema 17 Stepper Motor
+|
+image:media/0231.png[width=100] +
+1 x GT2 Pulley
+|
+image:media/0240.png[width=100] +
+4 x M3 x 10
+|
+image:media/0249.png[width=100] +
+4 x M3 Washer
+|====
+
+*Action 9*
+
 Mount the motor-pulley to the X-motor. And assemble the motor to the motor holder. Put washers underneath the M3 bolts, and leave the screws loose so the motor can slide in it´s slots. 
+
+<<<
+
+|====
+1.4+|image:media/0040.png[width=700]|
+image:media/0230.png[width=100] +
+1 x Nema 17 Stepper Motor
+|
+image:media/0231.png[width=100] +
+1 x GT2 Pulley
+|
+image:media/0240.png[width=100] +
+4 x M3 x 10
+|
+image:media/0249.png[width=100] +
+4 x M3 Washer
+|====
+
+
+
+
+<<<
+
+
+
+
+
 Mount an end-stop to the X-motor-holder together with the end-stop-cover. Use two M3 x 10 screws.  
