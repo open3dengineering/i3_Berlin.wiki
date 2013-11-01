@@ -22,17 +22,17 @@ Put the right Power-Supply mount on the M10 rod, accompanied by two washers, two
 <<<
 
 |====
-1.4+|image:media/0004.png[width=800]|
-image:media/0236.png[width=70] +
+1.4+|image:media/0004.png[width=700]|
+image:media/0236.png[width=100] +
 1x M10 washer
 |
-image:media/0248.png[width=70] +
+image:media/0248.png[width=100] +
 1x M10 spring washer
 |
-image:media/0235.png[width=70] +
+image:media/0235.png[width=100] +
 4x M10 Nut
 |
-image:media/0234.png[width=70] +
+image:media/0234.png[width=100] +
 1x M10 Flange Nut
 |====
 
@@ -43,7 +43,7 @@ Mount a nut, spring washer, washer and flange nut to the threaded rod for later 
 <<<
 
 |====
-|image:media/0005.png[width=800]
+|image:media/0005.png[width=700]
 |====
 
 *Action 2b*
@@ -70,7 +70,7 @@ image:media/0248.png[width=100] +
 image:media/0235.png[width=100] +
 5x M10 Nut
 |
-image:media/0234.png[width=70] +
+image:media/0234.png[width=100] +
 1x M10 Flange Nut
 |====
 
@@ -81,7 +81,7 @@ Do the same for the left-hand rod.
 <<<
 
 |====
-|image:media/0007.png[width=800]
+|image:media/0007.png[width=700]
 |====
 
 *Action 4*
@@ -91,8 +91,8 @@ Carefully remove the support material of the front Y mounts with a small pliers.
 <<<
 
 |====
-1.1+|image:media/0008.png[width=800]|
-image:media/0242.png[width=70] +
+1.1+|image:media/0008.png[width=700]|
+image:media/0242.png[width=100] +
 4x M4x10 screw
 |====
 
@@ -104,11 +104,11 @@ Mount the power-supply on the plastic mounts with 4 M4 x 10 screws. Note the air
 <<<
 
 |====
-1.2+|image:media/0009.png[width=800]|
-image:media/0237.png[width=70] +
+1.2+|image:media/0009.png[width=700]|
+image:media/0237.png[width=100] +
 2 x RAMPA Round Nuts M10
 |
-image:media/0227.png[width=70] +
+image:media/0227.png[width=100] +
 1x Aluminium Front Plate
 
 |====
@@ -121,7 +121,7 @@ Turn the Rampa nuts onto the M10 rods. Hold the rod firmly with your hand and ti
 <<<
 
 |====
-|image:media/0010.png[width=800]
+|image:media/0010.png[width=700]
 |====
 
 *Action 6b*
@@ -131,7 +131,7 @@ Now tighten the rampa nuts until they hold the aluminium front plate.
 <<<
 
 |====
-|image:media/0011.png[width=800]
+|image:media/0011.png[width=700]
 |====
 
 *Action 7*
@@ -141,20 +141,20 @@ Tighten the M10 nuts that hold the middle PSU mount. Do this in such a way that 
 <<<
 
 |====
-1.5+|image:media/0012.png[width=800]|
-image:media/0281.png[width=70] +
+1.5+|image:media/0012.png[width=700]|
+image:media/0281.png[width=100] +
 2 x Y Back Corner
 |
-image:media/0282.png[width=70] +
+image:media/0282.png[width=100] +
 1x Y-Clamp Hook Left
 |
-image:media/0283.png[width=70] +
+image:media/0283.png[width=100] +
 1x Y-Clamp Hook Right
 |
-image:media/0236.png[width=70] +
+image:media/0236.png[width=100] +
 1x M10 washer
 |
-image:media/0248.png[width=70] +
+image:media/0248.png[width=100] +
 1x M10 spring washer
 |====
 
@@ -165,17 +165,17 @@ Put the spring washer, washer, back corners and clamps to the rod. The back corn
 <<<
 
 |====
-1.4+|image:media/0013.png[width=800]|
-image:media/0237.png[width=70] +
+1.4+|image:media/0013.png[width=700]|
+image:media/0237.png[width=100] +
 2 x RAMPA Round Nuts M10
 |
-image:media/0228.png[width=70] +
+image:media/0228.png[width=100] +
 1x Aluminium Back Plate
 |
-image:media/0310.png[width=70] +
+image:media/0310.png[width=100] +
 2x 8 x 380mm smooth rod
 |
-image:media/0201.png[width=70] +
+image:media/0201.png[width=100] +
 3x Linear Bearing
 |====
 
@@ -188,11 +188,11 @@ image:media/0201.png[width=70] +
 * Fix it in such a way that the linear rods cannot move and the back plate is at a straight angle with the linear rods. 
 
 |====
-1.2+|image:media/0014.png[width=800]|
-image:media/0015.png[width=70] +
+1.2+|image:media/0014.png[width=700]|
+image:media/0015.png[width=100] +
 Turn around 180°
 |
-image:media/0228.png[width=70] +
+image:media/0228.png[width=100] +
 1x Aluminium XZ Plate
 |====
 
