@@ -66,4 +66,6 @@ image:media/0062.png[width=700]
 |====
 
 Push the motor outwards and tighten its screws. The belt should have a good tension:
-_too loose of tensioning will cause the timing belt to ratchet (tooth jumping), while too tight of tensioning will possibly cause damage to the bearings, shafts and other drive components besides dramatically reducing timing belt life. The correct timing belt tension is the lowest tension at which timing belts will transmit the required mechanical power and not ratchet teeth when the drive is under a full load._ Source: http://www.pfeiferindustries.com
+_too loose of tensioning will cause the timing belt to ratchet (tooth jumping), while too tight of tensioning will possibly cause damage to the bearings, shafts and other drive components besides dramatically reducing timing belt life. The correct timing belt tension is the lowest tension at which timing belts will transmit the required mechanical power and not ratchet teeth when the drive is under a full load._ 
+
+Source: http://www.pfeiferindustries.com/installation/timing-belt-tensioning.html
