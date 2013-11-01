@@ -1,0 +1,10 @@
+This is what we are going to make now. The X and Z assembly. Later we can attach the display to it, and we will mount the extruder on the carriage. 
+The first thing we do is to mount the linear bearing to the both sides of the X-Motor End. They are pushed in with some force, ensuring that they will stay in place. 
+Next we will pull in the M5 nut. Use the M5 rod for this, with an extra M5 Nut. Put a washer under the head to prevent damage to the plastic. 
+Do the same with the 2 M3 lock nuts for mounting the endstop later on. 
+Remove support material and mount the linear bearings into the X idler end.  
+Put an M5 nut into its slot, just like we did with the motor mount
+Press the linear bearings into the X-Carriage
+Next we slide in the linear rods. This should go fairly easy. Put the X-carriage on the rods. 
+Mount the motor-pulley to the X-motor. And assemble the motor to the motor holder. Put washers underneath the M3 bolts, and leave the screws loose so the motor can slide in it´s slots. 
+Mount an end-stop to the X-motor-holder together with the end-stop-cover. Use two M3 x 10 screws.  
