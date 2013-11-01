@@ -37,7 +37,7 @@ image:media/0237.png[width=100] +
 2 x M3 Nyloc
 |
 image:media/0032.png[width=100] +
-The result
+Moving in
 |====
 
 *Action 3*
