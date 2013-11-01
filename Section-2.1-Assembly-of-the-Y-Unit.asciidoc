@@ -187,3 +187,9 @@ image:media/0201.png[width=70] +
 * Fix the back plate with the Rampa nuts. 
 * Fix it in such a way that the linear rods cannot move and the back plate is at a straight angle with the linear rods. 
 
+
+
+*Action 10*
+
+Check if the Y Unit is straight by laying it up side down on the XZ frame. It should not wobble. Turn it around 180°. If it still doesn´t wobble you also know that your XY base plate is straight. You can compensate a twist by holding the front-plate in one hand and back-plate in the other and gently make it straight.  
+
