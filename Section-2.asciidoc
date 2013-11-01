@@ -1,18 +1,18 @@
 |====
-1.5+|image:media/0003.png[width=800]|
-image:media/0311.png[width=70] +
+1.5+|image:media/0003.png[width=600]|
+image:media/0311.png[width=100] +
 1x M10 Rod
 |
-image:media/0280.png[width=70] +
+image:media/0280.png[width=100] +
 1x Right PSU mount
 |
-image:media/0236.png[width=70] +
+image:media/0236.png[width=100] +
 2x M10 washer
 |
-image:media/0248.png[width=70] +
+image:media/0248.png[width=100] +
 2x M10 spring washer
 |
-image:media/0235.png[width=70] +
+image:media/0235.png[width=100] +
 2x M10 Nut
 |====
 Action 1
