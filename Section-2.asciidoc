@@ -52,10 +52,27 @@ The power-supply mount is about 18 centimeters from the front side of the rod, t
 
 <<<
 
-|====
-|image:media/0006.png[width=800]
-|====
 
+|====
+1.6+|image:media/0006.png[width=700]|
+image:media/0311.png[width=100] +
+1x M10 Rod
+|
+image:media/0279.png[width=100] +
+1x Left PSU mount
+|
+image:media/0236.png[width=100] +
+3x M10 washer
+|
+image:media/0248.png[width=100] +
+3x M10 spring washer
+|
+image:media/0235.png[width=100] +
+5x M10 Nut
+|
+image:media/0234.png[width=70] +
+1x M10 Flunge Nut
+|====
 
 Do the same for the left-hand rod. 
 
