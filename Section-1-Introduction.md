@@ -1,5 +1,6 @@
 *About RepRap*
 
+Important: IMPORTANT
 
 
 Welcome to this i3 Berlin building manual. Throughout this manual we are going to build and adjust the i3 Berlin 3D printer all the way through. 
