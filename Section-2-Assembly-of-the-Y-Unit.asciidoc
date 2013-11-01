@@ -33,7 +33,7 @@ image:media/0235.png[width=70] +
 4x M10 Nut
 |
 image:media/0234.png[width=70] +
-1x M10 Flunge Nut
+1x M10 Flange Nut
 |====
 
 *Action 2a*
@@ -71,7 +71,7 @@ image:media/0235.png[width=100] +
 5x M10 Nut
 |
 image:media/0234.png[width=70] +
-1x M10 Flunge Nut
+1x M10 Flange Nut
 |====
 
 *Action 3*
@@ -104,9 +104,62 @@ Mount the power-supply on the plastic mounts with 4 M4 x 10 screws. Note the air
 <<<
 
 |====
-|image:media/0009.png[width=800]
+1.2+|image:media/0009.png[width=800]|
+image:media/0237.png[width=70] +
+2 x RAMPA Round Nuts M10
+|
+image:media/0227.png[width=70] +
+1x Aluminium Front Plate
+
 |====
 
-Now your result should look exactly like this. 
+*Action 6a*
+
+Put the aluminium front plate to the treaded rods. Note: the aluminium _back_ plate is the one with two extra small holes, you will need that one later. 
+Turn the Rampa nuts onto the M10 rods. Hold the rod firmly with your hand and tighten the nut as much as you can. Note: the aluminium front plate is still loose. 
+
+<<<
+
+|====
+|image:media/0010.png[width=800]
+|====
+
+*Action 6b*
+
+Now tighten the rampa nuts until they hold the aluminium front plate. 
+
+<<<
+
+|====
+|image:media/0011.png[width=800]
+|====
+
+*Action 7*
+
+Tighten the M10 nuts that hold the middle PSU mount. Do this in such a way that the pressure on this part is nicely balanced. In other words turn the nuts from both sides and make sure that this part is kept straight.
+
+<<<
+
+|====
+1.5+|image:media/0011.png[width=800]|
+image:media/0281.png[width=70] +
+2 x Y Back Corner
+|
+image:media/0282.png[width=70] +
+1x Y-Clamp Hook Left
+|
+image:media/0283.png[width=70] +
+1x Y-Clamp Hook Right
+|
+image:media/0236.png[width=70] +
+1x M10 washer
+|
+image:media/0248.png[width=70] +
+1x M10 spring washer
+|====
+
+*Action 8*
+
+Put the spring washer, washer, back corners and clamps to the rod. The back corners slide into the clamps and can rotate, be it with some friction. 
 
 <<<
