@@ -14,7 +14,12 @@ image:media/0025.png[width=700]
 
 *Action 2*
 
-Lead the belt over the idler and the motor-pulley and push the other end into the Y belt-holder. Put the motor up straight. The belt is now tensioned. If it makes a sound like a guitar string it is too tight. If it slips over the teeth of the motor-pulley it´s too loose. You should be able to push the timing belt together easily. Adjust it by repeating the previous step until it´s just right. 
+Lead the belt over the idler and the motor-pulley and push the other end into the Y belt-holder. Put the motor up straight. The belt is now tensioned. A correct tension is defined as such: 
+
+_too loose of tensioning will cause the timing belt to ratchet (tooth jumping), while too tight of tensioning will possibly cause damage to the bearings, shafts and other drive components besides dramatically reducing timing belt life. The correct timing belt tension is the lowest tension at which timing belts will transmit the required mechanical power and not ratchet teeth when the drive is under a full load._ 
+
+Source: http://www.pfeiferindustries.com/installation/timing-belt-tensioning.html
+
 <<<
 
 |====
