@@ -47,10 +47,10 @@ image:media/0283.png[width=100] +
 1x Y-Clamp Hook Right
 |
 image:media/0236.png[width=100] +
-1x M10 washer
+2x M10 washer
 |
 image:media/0248.png[width=100] +
-1x M10 spring washer
+2x M10 spring washer
 |====
 
 *Action 8*
