@@ -1,1 +1,16 @@
-teyt
+The extruder is the most important part of the 3D printer because it doses the material. Typically 3D printers use PLA or ABS filament, but that is not the only thing you can print. There is quite some research into 3D printing  paste like materials like porcelain and chocolate. Design files for these extruders can be found on the internet, for example at thingiverse. In this printer we use the E3D nozzle with a geared stepper motor and a rebuild of the EiNSTeiN compact extruder. 
+
+
+
+
+
+
+Pull in the 5 M3 Lock Nuts into the designated slots of the extruder main body.  
+Mount the filament drive pulley to the axle of the geared stepper motor. Make sure you put the pulley in line with the motor axle. Also make sure that you tighten the screw onto the flat part of the axle. 
+Mount the motor onto the extruder main body with two M3x10 screws. 
+Put the piece of M8 threaded rod through the 608 ball bearing and click fix it into the idler holder. Mount this set onto the main extruder body with an M3 x 16 screw. Also pre-mount the M4x25 screw that we will use later to clamp the filament into the extruder.  
+Now it´s time to test if the filament can move freely through the extruder. Test this by trying to push a piece of test filament through the two hole that hold it in place. Some friction from the drive pulley is okay. If you can move it without force we continue to the next step. 
+Premount the fan onto its holder. The fan is needed to cool the ceramic nozzle. 
+Mount the nozzle onto the extruder main body with two M3 x 25 screws. 
+Make sure the filament can move into the nozzle freely. 
+Mount the extruder onto the 3D printer with two M3 x 25 screws. 
