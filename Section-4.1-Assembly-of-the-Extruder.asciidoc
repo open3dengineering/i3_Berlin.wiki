@@ -26,10 +26,56 @@ Mount the filament drive pulley to the shaft of the geared stepper motor. Make s
 
 <<<
 
+|====
+1.1+|image:media/0076.png[width=700]|
+image:media/0239.png[width=100] +
+2 x M3x10
+|====
 
- 
 Mount the motor onto the extruder main body with two M3x10 screws. 
-Put the piece of M8 threaded rod through the 608 ball bearing and click fix it into the idler holder. Mount this set onto the main extruder body with an M3 x 16 screw. Also pre-mount the M4x25 screw that we will use later to clamp the filament into the extruder.  
+
+<<<
+
+|====
+1.6+|image:media/0076.png[width=700]|
+image:media/0243.png[width=100] +
+1 x M4x25
+|
+image:media/0245.png[width=100] +
+1 x M4 Nut
+|
+image:media/0239.png[width=100] +
+1 x M8x16 Stud
+|
+image:media/0239.png[width=100] +
+1 x Idler holder
+|
+image:media/0240.png[width=100] +
+1 x M3x16
+|
+image:media/0202.png[width=100] +
+1 x 608 Bearing
+|====
+
+* Put the piece of M8 threaded rod through the 608 ball bearing and click fix it into the idler holder. 
+* Put the M4 nut in the hole and turn in the M4 x 25 screw. This is used later to close the idler.
+
+<<<
+
+|====
+1.2+|image:media/0074.png[width=700]|
+image:media/0320.png[width=100] +
+1 x HotEnd Holder
+|
+image:media/0237.png[width=100] +
+3x M3 Nyloc
+|====
+
+Premount the M3 nuts into the plastic part. 
+
+
+
+
 Now it´s time to test if the filament can move freely through the extruder. Test this by trying to push a piece of test filament through the two hole that hold it in place. Some friction from the drive pulley is okay. If you can move it without force we continue to the next step. 
 Premount the fan onto its holder. The fan is needed to cool the ceramic nozzle. 
 Mount the nozzle onto the extruder main body with two M3 x 25 screws. 
