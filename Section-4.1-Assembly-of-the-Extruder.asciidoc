@@ -37,7 +37,7 @@ Mount the motor onto the extruder main body with two M3x10 screws.
 <<<
 
 |====
-1.6+|image:media/0076.png[width=700]|
+1.6+|image:media/0077.png[width=700]|
 image:media/0243.png[width=100] +
 1 x M4x25
 |
@@ -63,7 +63,7 @@ image:media/0202.png[width=100] +
 <<<
 
 |====
-1.2+|image:media/0074.png[width=700]|
+1.2+|image:media/0078.png[width=700]|
 image:media/0320.png[width=100] +
 1 x HotEnd Holder
 |
@@ -72,6 +72,11 @@ image:media/0237.png[width=100] +
 |====
 
 Premount the M3 nuts into the plastic part. 
+
+
+Mount the HotEnd. Follow the manufacturer's instructions link:/http://files.e3d-online.com/Drawings/E3Dv5_Assembly_Manual.pdf[here]
+
+
 
 
 
