@@ -74,7 +74,7 @@ image:media/0237.png[width=100] +
 Premount the M3 nuts into the plastic part. 
 
 
-Mount the HotEnd. Follow the manufacturer's instructions link:/http://files.e3d-online.com/Drawings/E3Dv5_Assembly_Manual.pdf[here]
+Mount the HotEnd. Follow the manufacturer's instructions link:http://files.e3d-online.com/Drawings/E3Dv5_Assembly_Manual.pdf[here]
 
 
 
