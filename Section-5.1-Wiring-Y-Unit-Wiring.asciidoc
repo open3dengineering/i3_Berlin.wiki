@@ -1,3 +1,5 @@
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Wiring-Z-Unit-Wiring[Next]
+
 |====
 image:media/0085.png[width=700]
 |====
@@ -102,3 +104,5 @@ image:media/0096.png[width=700]
 |====
 
 * reassemble the y unit to the XZ unit
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Wiring-Z-Unit-Wiring[Next]
