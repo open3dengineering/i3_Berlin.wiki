@@ -1,3 +1,5 @@
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.5-Assembly-of-the-XZ-Unit-Mounting-the-XZ-Unit-onto-the-Y-Unit.[Next]
+
 |====
 1.1+|image:media/0063.png[width=700]|
 image:media/0263.png[width=100] +
@@ -97,3 +99,5 @@ image:media/0300.png[width=100] +
 |====
 
 Mount the clamps to the XZ-frame. Be sure to that the orientation is correct. The clamps are used to fold the printer for transport. Test if they work.
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.5-Assembly-of-the-XZ-Unit-Mounting-the-XZ-Unit-onto-the-Y-Unit.[Next]
