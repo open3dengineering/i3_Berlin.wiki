@@ -1,3 +1,5 @@
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.2-Assembly-of-the-XZ-Unit-Mounting-the-Z-Axis[Next]
+
 |====
 1.2+|image:media/0030.png[width=700]|
 image:media/0270.png[width=100] +
@@ -153,3 +155,5 @@ image:media/0212.png[width=100] +
 Mount an end-stop to the X-motor-holder together with the end-stop-cover. Use two M3 x 10 screws.  
 
 <<<
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.2-Assembly-of-the-XZ-Unit-Mounting-the-Z-Axis[Next]
