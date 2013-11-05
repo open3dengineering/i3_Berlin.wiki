@@ -1,3 +1,5 @@
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.1-Assembly-of-the-XZ-Unit-Mounting-the-X-Axis[Next]
+
 |====
 1.1+|image:media/0024.png[width=700]|
 image:media/0232.png[width=100] +
@@ -37,3 +39,5 @@ image:media/0027.png[width=700]
 |====
 
 Now the result should look like this. You can cut the loose ends of the zipties already. Try if the movement is smooth.  
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.1-Assembly-of-the-XZ-Unit-Mounting-the-X-Axis[Next]
