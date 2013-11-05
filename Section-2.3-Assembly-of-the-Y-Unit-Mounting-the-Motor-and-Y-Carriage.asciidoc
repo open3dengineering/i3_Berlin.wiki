@@ -1,3 +1,5 @@
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.4-Assembly-of-the-Y-Unit-Mounting-the-Timing-Belt[Next]
+
 |====
 1.2+|image:media/0016.png[width=700]|
 image:media/0284.png[width=100] +
@@ -120,3 +122,5 @@ image:media/0264.png[width=100] +
 *Action 8*
 
 Put the Y-Carriage to the linear bearings and make sure that the bearings have the correct distance. They should fit without being able to move side ways. Fix the carriage onto the bearings with three zipties. Firmly pull them with a pair of pliers. Always pull away from your body to prevent injury in case the pliers slip of from the zipties. 
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.4-Assembly-of-the-Y-Unit-Mounting-the-Timing-Belt[Next]
