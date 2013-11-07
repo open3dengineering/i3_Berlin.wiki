@@ -8,6 +8,8 @@ Green on Green
 Yellow on Black
 Brown on Blue
 
+<<<
+
 |====
 image:media/0116.png[width=700]
 |====
@@ -17,8 +19,89 @@ Make all cables to the following lenghts:
 - Thermistor cable: 1m (polarity is not important)
 - Heatcardridge: at least 1m, some centimeters little longer is better. 
 
+<<<
+
+===
+1.2+|image:media/0117.png[width=700]|
+image:media/0275.png[width=100] +
+1x Cable Holder
+|
+image:media/0276.png[width=100] +
+1x Cable Holder Cover Plate
+|====
+
+* Put the Cover Plate into the Cable Holder and clip it onto the X Motor. 
+* Attach all cables with a ziptie to the lower hole of the Geared Stepper Motor. 
+* Put a piece of 74cm onto the wires of the Extruder
+* Attach the start of the braided sleeve with a ziptie to the upper hole of the Geared Stepper Motor
+* Lead the braided sleeve with cables through the hole of the cable holder, until there is about 36cm of braided sleeve left. Check if the extruder can reach the right end of its linear rods without to much of cables left. 
+
+<<<
 
 |====
+image:media/0118.png[width=700]
+|====
+
+* Connect the cable to the X Endstop. Mind the order of the colors. The wires should be 55 cm long. 
+* The wires of the X Motor should be 56cm long.
+* Lead both cables into the braided sleeve coming from the Extruder.
+* Secure the braided sleeve with a ziptie just below the point where the X-Cables enter the braided sleeve.
+
+<<<
+
+ 
+
+
+
+
+
+|====
+image:media/0117.png[width=700]
+|====
+
+Put the 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+===
 1.2+|image:media/0074.png[width=700]|
 image:media/0320.png[width=100] +
 1 x Extruder Main Body
