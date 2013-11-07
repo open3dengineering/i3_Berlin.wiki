@@ -1,3 +1,5 @@
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.3-Wiring-X-and-Extruder[Next]
+
 |====
 image:media/0100.png[width=700]
 |====
@@ -93,3 +95,4 @@ image:media/0110.png[width=700]
 * Connect the Z-Endstop to -Z. Mind the order of the colors.
 * Connect both Z motors to the Z, the black wire goes up, the blue one goes down. 
 
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.3-Wiring-X-and-Extruder[Next]
