@@ -1,6 +1,6 @@
 .Cable Lengths
 |=======================
-|*Cable |*Length (cm)    |
+|*Cable* |*Length (cm)*    |
 |X Endstop |541 |
 |X Motor |553 |
 |Y Endstop |512 |
