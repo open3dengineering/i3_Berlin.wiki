@@ -82,7 +82,7 @@ image:media/0293.png[width=100] +
 1x Display Cover
 |
 image:media/0216.png[width=100] +
-1x Cable Holder Cover Plate
+1x Full Graphic Display Controller
 |
 image:media/0301.png[width=100] +
 1x Controller Knob
