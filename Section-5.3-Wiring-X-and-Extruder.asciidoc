@@ -2,11 +2,11 @@
 image:media/0115.png[width=700]
 |====
 
-Make the extruder motor cable 96cm long. Connect as such:
-Red on Red
-Green on Green
-Yellow on Black
-Brown on Blue
+Make the extruder motor cable 96cm long. Connect as such: +
+Red on Red +
+Green on Green +
+Yellow on Black +
+Brown on Blue +
 
 <<<
 
@@ -14,10 +14,10 @@ Brown on Blue
 image:media/0116.png[width=700]
 |====
 
-Make all cables to the following lenghts:
-- Extruder fan: 106cm (with a thermistor cable, make sure to keep black on black and red on red)
-- Thermistor cable: 1m (polarity is not important)
-- Heatcardridge: at least 1m, some centimeters little longer is better. 
+Make all cables to the following lenghts: +
+- Extruder fan: 106cm (with a thermistor cable, make sure to keep black on black and red on red) +
+- Thermistor cable: 1m (polarity is not important) +
+- Heatcardridge: at least 1m, some centimeters little longer is better. +
 
 <<<
 
@@ -50,16 +50,6 @@ image:media/0118.png[width=700]
 <<<
 
  
-
-
-
-
-
-|====
-image:media/0117.png[width=700]
-|====
-
-Put the 
 
 
 
