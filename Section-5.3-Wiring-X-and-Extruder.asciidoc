@@ -21,7 +21,7 @@ Make all cables to the following lenghts:
 
 <<<
 
-===
+|===
 1.2+|image:media/0117.png[width=700]|
 image:media/0275.png[width=100] +
 1x Cable Holder
