@@ -1,20 +1,21 @@
 .Cable Lengths
 |=======================
-|*Cable* |*Length (cm)*    |
-|X Endstop |541 |
-|X Motor |553 |
-|Y Endstop |512 |
-|Y Motor |425 |
-|Z Endstop |626 |
-|Z Motor L |211 |
-|Z motor R |540 |
-|Extruder motor	|961 |
-|Extruder thermistor |992 |
-|Extruder fan |1058 |
-|Extruder HeatCardridge |1047 |
-|Heatbed Power Cable |530 |
-|Heatbed Thermistor |707 |	
-|Braided Z |52 |
-|Braided Y |40 |
-|Braided heated bed |44 |
+|*Cable* |*Length (cm)*    
+|X Endstop |54
+|X Motor |55
+|Y Endstop |52 
+|Y Motor |43
+|Z Endstop |63 
+|Z Motor L |21 
+|Z motor R |54 
+|Extruder motor	|96 
+|Extruder thermistor |99 
+|Extruder fan |106
+|Extruder HeatCardridge |105 
+|Heatbed Power Cable |53
+|Heatbed Thermistor |71 	
+|Braided Sleeve Z |52
+|Braided Sleeve Y |40 
+|Braided Sleeve X |74
+|Braided heated bed |44 
 |=======================
