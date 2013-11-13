@@ -67,10 +67,15 @@ Do the same at the X EndStop
 * If the X moves away from the endstop, you wrongly connected the X-motor. Just turn the connector around and try again.  
 * Note that the firmware will stop the homing movement after about 10 seconds when it doesn't read an endstop. 
 * Ride the X up and down, just for fun and testing and give it 5 minutes more power, if you imagine the potentiometer to be clock. 
+* Do the same for the Y axis. 
 
 <<<
 
-
+* Put the Z Endstop holder at maximum height. And fix it. 
+* Keep your finger at the power button, in case something goes wrong and you need an emergency stop. 
+* Home the Z axis. 
+* Open the power of the Z stepper driver (in clockwise direction) until it start moving. 
+* If the Z endstop does not read the magnet when it is there, immediately turn of the power. Otherwise you might damage your printer. 
 
 
 
