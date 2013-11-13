@@ -1,5 +1,4 @@
 
-
 * Connect the USB to a computer. Now the RAMPS has enough power to read the endstops.
 * The magnetic polarity has to be determined. You will find out that the endstop only reacts to one side of the magnet. Try this by puting a magnet on a small screw driver (for example the little Allen wrench that came with your pulleys) and move it under the endstop.
 * Start with the Y-Endstop 
@@ -7,8 +6,29 @@
 ** If the green LED of the endstop doesn't light up, turn it around and test the other side of the magnet
 ** If the green LED of the endstop still doesn't light up. Check the following things:
 ... is the computer on?
-2) is the endstop connected correctly? Check on both ends of the cable
-3) do the other endstops work.  
-4) exchange the endstop to another cable to see if the cable is broken
-5) write us an email
+... is the endstop connected correctly? Check on both ends of the cable
+... do the other endstops work.  
+... exchange the endstop to another cable to see if the cable is broken
+... if you bought this at laydrop.com, write us an mailto:info@open3dengineering.org[email]
+
+<<<
+
+Mark the magnet and glue it into the pocket with a drop of superglue.
+
+<<<
+
+Do the same at the X EndStop
+
+<<<
+
+* And do the same at the Z Endstop
+* Check by hand if the home positions are detected in the X and Y direction. The Z axis we will test later. 
+
+<<<
+
+* Mount the build platform as described in 
+
+(https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.1-Wiring-Y-Unit-Wiring)[section 5.1]
+
+
 
