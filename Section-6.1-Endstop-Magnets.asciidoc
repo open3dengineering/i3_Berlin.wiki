@@ -1,4 +1,4 @@
-.) cool this is commenting stuff out
+.) cool this is commenting stuff out )
 
 * Connect the USB to a computer. Now the RAMPS has enough power to read the endstops.
 * The magnetic polarity has to be determined. You will find out that the endstop only reacts to one side of the magnet. Try this by puting a magnet on a small screw driver (for example the little Allen wrench that came with your pulleys) and move it under the endstop.
