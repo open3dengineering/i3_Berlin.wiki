@@ -74,6 +74,8 @@ image:media/0091.png[width=700]
 image:media/0092.png[width=700]
 |====
 
+IMPORTANT. If you have not yet glued in the magnets for the endstops, you better wait with this step until you did. Even more important is that you not glue in the magnets any way you like! Direction is important and is explained in the start of Chapter 6. 
+
 * Connect the heatbed wires to the Y-Plate with a ziptie. This serves as a pull release for the cables
 * The cable should be attached to the back side of the aluminium, don't attach them on top, because this might disturb the heatbed adjustment. 
 

@@ -1,0 +1,96 @@
+|====
+image:media/0115.png[width=700]
+|====
+
+Make the extruder motor cable 96cm long. Connect as such: +
+Red on Red +
+Green on Green +
+Yellow on Black +
+Brown on Blue +
+
+<<<
+
+|====
+image:media/0116.png[width=700]
+|====
+
+Make all cables to the following lenghts: +
+- Extruder fan: 106cm (with a thermistor cable, make sure to keep black on black and red on red) +
+- Thermistor cable: 1m (polarity is not important) +
+- Heatcardridge: at least 1m, some centimeters little longer is better. +
+
+<<<
+
+|====
+1.2+|image:media/0117.png[width=700]|
+image:media/0275.png[width=100] +
+1x Cable Holder
+|
+image:media/0276.png[width=100] +
+1x Cable Holder Cover Plate
+|====
+
+* Label all cables, especially the motor, fan and thermistor. 
+* Put the Cover Plate into the Cable Holder and clip it onto the X Motor. 
+* Attach all cables with a ziptie to the lower hole of the Geared Stepper Motor. 
+* Put a piece of 74cm onto the wires of the Extruder
+* Attach the start of the braided sleeve with a ziptie to the upper hole of the Geared Stepper Motor
+* Lead the braided sleeve with cables through the hole of the cable holder, until there is about 36cm of braided sleeve left. Check if the extruder can reach the right end of its linear rods without to much of cables left. 
+
+<<<
+
+|====
+image:media/0118.png[width=700]
+|====
+
+* Connect the cable to the X Endstop. Mind the order of the colors. The wires should be 55 cm long. 
+* The wires of the X Motor should be 56cm long.
+* Lead both cables into the braided sleeve coming from the Extruder.
+* Secure the braided sleeve with a ziptie just below the point where the X-Cables enter the braided sleeve.
+
+<<<
+
+|====
+image:media/0119.png[width=700]
+|====
+
+* Slide the end of the braided sleeve into the RAMPS Case. 
+* Do this as deep as needed to guide the Heat Cartridge to the D10 Connection
+* Connect the Thermistor to T0. In both cases polarity is not important
+
+<<<
+
+|====
+image:media/0120.png[width=700]
+|====
+
+Connect the Extruder motor and the Fan to the RAMPS, mind the order of the colors.
+
+<<<
+
+|====
+image:media/0121.png[width=700]
+|====
+
+Connect the X-Motor and the Endstop to the RAMPS, mind the order of the colors.
+
+<<<
+
+|====
+1.3+|image:media/0122.png[width=700]|
+image:media/0293.png[width=100] +
+1x Display Cover
+|
+image:media/0216.png[width=100] +
+1x Full Graphic Display Controller
+|
+image:media/0301.png[width=100] +
+1x Controller Knob
+
+|====
+
+* Snap the Display controller into its casing. At best you first put the controller knob shaft through the round hole. Then make sure the circuit board snaps behind the front snapper. Slowly work the side snapper over the circuit board until it snaps in. Some gentle force, and patience is needed in this step. 
+* Push the display casing into the groove of the left Z-Motor holder. 
+* Push the control knob onto the controller shaft. 
+
+Congratulations: you have now build your printer!! Let's bring it to live in the next chapter!
