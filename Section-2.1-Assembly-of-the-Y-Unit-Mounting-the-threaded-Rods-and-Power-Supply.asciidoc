@@ -3,16 +3,16 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.2-Assembly-of-the-
 |====
 1.5+|image:media/0003.png[width=700]|
 image:media/0311.png[width=100] +
-1x M10 Rod
+1x M10 Threaded Rod
 |
 image:media/0280.png[width=100] +
-1x Right PSU mount
+1x Right Power Supply Mount
 |
 image:media/0236.png[width=100] +
-2x M10 washer
+2x M10 Washer
 |
 image:media/0248.png[width=100] +
-2x M10 spring washer
+2x M10 Spring Washer
 |
 image:media/0235.png[width=100] +
 2x M10 Nut
@@ -25,10 +25,10 @@ Put the right Power-Supply mount on the M10 rod, accompanied by two washers, two
 |====
 1.4+|image:media/0004.png[width=700]|
 image:media/0236.png[width=100] +
-1x M10 washer
+1x M10 Washer
 |
 image:media/0248.png[width=100] +
-1x M10 spring washer
+1x M10 Spring Washer
 |
 image:media/0235.png[width=100] +
 4x M10 Nut
@@ -54,16 +54,16 @@ The power-supply mount is about 18 centimeters from the front side of the rod, t
 |====
 1.6+|image:media/0006.png[width=700]|
 image:media/0311.png[width=100] +
-1x M10 Rod
+1x M10 Threaded Rod
 |
 image:media/0279.png[width=100] +
-1x Left PSU mount
+1x Left Power Supply Mount
 |
 image:media/0236.png[width=100] +
-3x M10 washer
+3x M10 Washer
 |
 image:media/0248.png[width=100] +
-3x M10 spring washer
+3x M10 Spring Washer
 |
 image:media/0235.png[width=100] +
 5x M10 Nut
@@ -90,7 +90,7 @@ Carefully remove the support material of the front Y mounts with a small pliers.
 |====
 1.1+|image:media/0008.png[width=700]|
 image:media/0242.png[width=100] +
-4x M4x10 screw
+4x M4x10 
 |====
 
 
