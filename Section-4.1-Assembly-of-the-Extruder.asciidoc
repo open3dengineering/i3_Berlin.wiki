@@ -69,7 +69,7 @@ image:media/0202.png[width=100] +
 
 |====
 1.2+|image:media/0078.png[width=700]|
-image:media/0320.png[width=100] +
+image:media/0303.png[width=100] +
 1x HotEnd Holder
 |
 image:media/0237.png[width=100] +
