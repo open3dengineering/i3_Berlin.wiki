@@ -3,12 +3,15 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.1-Wiring-Y-Unit-Wi
 The extruder is the most important part of the 3D printer because it doses the material. Typically 3D printers use PLA or ABS filament, but that is not the only thing you can print. There is quite some research into 3D printing  paste like materials like porcelain and chocolate. Design files for these extruders can be found on the internet, for example at thingiverse. In this printer we use the E3D nozzle with a geared stepper motor and a rebuild of the EiNSTeiN compact extruder. 
 
 |====
-1.2+|image:media/0074.png[width=700]|
-image:media/0320.png[width=100] +
-1 x Extruder Main Body
+1.3+|image:media/0074.png[width=700]|
+image:media/0302.png[width=100] +
+1x Extruder Main Body
 |
 image:media/0237.png[width=100] +
-3x M3 Nyloc
+3x M3 Locknut
+|
+image:media/0245.png[width=100] +
+1x M3 Nut
 |====
 
 Pull in the three M3 Lock Nuts into the designated slots of the extruder main body.  
@@ -18,10 +21,10 @@ Pull in the three M3 Lock Nuts into the designated slots of the extruder main bo
 |====
 1.2+|image:media/0075.png[width=700]|
 image:media/0220.png[width=100] +
-1 x Filament Drive Pulley
+1x Filament Drive Pulley
 |
 image:media/0221.png[width=100] +
-1 x Geared Stepper Motor
+1x Geared Stepper Motor
 |====
 
 Mount the filament drive pulley to the shaft of the geared stepper motor. Make sure you put the pulley is flush mate with the motor shaft. Also make sure that you tighten the screw onto the flat part of the motor shaft.
@@ -31,7 +34,7 @@ Mount the filament drive pulley to the shaft of the geared stepper motor. Make s
 |====
 1.1+|image:media/0076.png[width=700]|
 image:media/0239.png[width=100] +
-2 x M3x10
+2x M3x10
 |====
 
 Mount the motor onto the extruder main body with two M3x10 screws. 
@@ -41,22 +44,22 @@ Mount the motor onto the extruder main body with two M3x10 screws.
 |====
 1.6+|image:media/0077.png[width=700]|
 image:media/0243.png[width=100] +
-1 x M4x25
+1x M4x25
 |
 image:media/0245.png[width=100] +
-1 x M4 Nut
+1x M4 Nut
 |
 image:media/0239.png[width=100] +
-1 x M8x16 Stud
+1x M8x16 Stud
 |
 image:media/0239.png[width=100] +
-1 x Idler holder
+1x Idler holder
 |
 image:media/0240.png[width=100] +
-1 x M3x16
+1x M3x16
 |
 image:media/0202.png[width=100] +
-1 x 608 Bearing
+1x 608 Bearing
 |====
 
 * Put the piece of M8 threaded rod through the 608 ball bearing and click fix it into the idler holder. 
@@ -67,10 +70,10 @@ image:media/0202.png[width=100] +
 |====
 1.2+|image:media/0078.png[width=700]|
 image:media/0320.png[width=100] +
-1 x HotEnd Holder
+1x HotEnd Holder
 |
 image:media/0237.png[width=100] +
-3x M3 Nyloc
+3x M3 Locknut
 |====
 
 Premount the M3 nuts into the plastic part. 
@@ -83,7 +86,7 @@ Mount the HotEnd. Follow the manufacturer's instructions link:http://files.e3d-o
 |====
 1.1+|image:media/0079.png[width=700]|
 image:media/0240.png[width=100] +
-2 x M3x16
+2x M3x16
 |====
 
 * Mount the nozzle to the extruder body with two M3 x 16 screws. 
@@ -92,7 +95,7 @@ image:media/0240.png[width=100] +
 |====
 1.1+|image:media/0080.png[width=700]|
 image:media/0241.png[width=100] +
-2 x M3x25
+2x M3x25
 |====
 
 Mount the extruder onto the 3D printer with two M3 x 25 screws. 
