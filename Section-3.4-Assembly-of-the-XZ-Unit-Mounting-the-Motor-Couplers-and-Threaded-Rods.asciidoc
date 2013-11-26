@@ -73,10 +73,10 @@ Premount the end-stop with two M3 x 10 screws and two M3 locknuts onto the Z-end
 |====
 1.2+|image:media/0068.png[width=700]|
 image:media/0240.png[width=100] +
-1 x M3x16
+1x M3x16
 |
 image:media/0249.png[width=100] +
-1 x M3 Washer
+1x M3 Washer
 |====
 
 Mount the end-stop-unit to the XZ-frame with an M3 x 16 screw. Put a washer under the head of the screw. 
