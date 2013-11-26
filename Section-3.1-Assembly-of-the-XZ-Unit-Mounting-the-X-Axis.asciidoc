@@ -80,12 +80,21 @@ Put an M5 nut into its slot, just like we did with the motor mount.
 <<<
 
 |====
-1.2+|image:media/0036.png[width=700]|
+1.4+|image:media/0036.png[width=700]|
 image:media/0273.png[width=100] +
 1 x X-Carriage
 |
 image:media/0201.png[width=100] +
 3x Linear Bearing
+|
+image:media/0240.png[width=100] +
+3x M3x16
+|
+image:media/0237.png[width=100] +
+3x M3 Locknut
+
+
+
 |====
 
 *Action 6*
