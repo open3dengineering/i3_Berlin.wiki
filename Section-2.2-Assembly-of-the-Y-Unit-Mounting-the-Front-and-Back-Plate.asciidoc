@@ -3,7 +3,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.3-Assembly-of-the-
 |====
 1.2+|image:media/0009.png[width=700]|
 image:media/0247.png[width=100] +
-2 x RAMPA Round Nuts M10
+2x RAMPA Round Nuts M10
 |
 image:media/0227.png[width=100] +
 1x Aluminium Front Plate
@@ -36,7 +36,7 @@ Tighten the M10 nuts that hold the middle PSU mount. Do this in such a way that 
 |====
 1.5+|image:media/0012.png[width=700]|
 image:media/0281.png[width=100] +
-2 x Y Back Corner
+2x Y Back Corner
 |
 image:media/0282.png[width=100] +
 1x Y-Clamp Hook Left
@@ -45,10 +45,10 @@ image:media/0283.png[width=100] +
 1x Y-Clamp Hook Right
 |
 image:media/0236.png[width=100] +
-2x M10 washer
+2x M10 Washer
 |
 image:media/0248.png[width=100] +
-2x M10 spring washer
+2x M10 Spring Washer
 |====
 
 
@@ -65,7 +65,7 @@ image:media/0226.png[width=100] +
 1x Aluminium Back Plate
 |
 image:media/0310.png[width=100] +
-2x 8 x 380mm smooth rod
+2x 8x380mm Smooth Rod
 |
 image:media/0201.png[width=100] +
 3x Linear Bearing
