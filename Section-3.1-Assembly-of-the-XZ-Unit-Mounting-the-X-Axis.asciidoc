@@ -110,7 +110,7 @@ image:media/0310.png[width=100] +
 1 x 8 x 340mm smooth rod
 |====
 
-*Action 7*
+
 
 Next we slide in the linear rods all to the end of the hole. The long rod goes up the short one down. 
 
@@ -118,7 +118,7 @@ Next we slide in the linear rods all to the end of the hole. The long rod goes u
 
 |image:media/0038.png[width=700]
 
-*Action 8*
+
 
 Put the X-carriage on the rods. Put on the X Right end to the smooth rods. 
 
@@ -139,7 +139,7 @@ image:media/0249.png[width=100] +
 4 x M3 Washer
 |====
 
-*Action 9*
+
 
 Mount the motor-pulley to the X-motor. And assemble the motor to the motor holder. Put washers underneath the M3 bolts, and leave the screws loose so the motor can slide in it´s slots. 
 
@@ -157,7 +157,7 @@ image:media/0212.png[width=100] +
 1x EndStop
 |====
 
-*Action 10*
+
 
 Mount an end-stop to the X-motor-holder together with the end-stop-cover. Use two M3 x 10 screws.  
 
