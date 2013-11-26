@@ -10,8 +10,6 @@ image:media/0227.png[width=100] +
 
 |====
 
-*Action 6a*
-
 Put the aluminium front plate to the treaded rods. Note: the aluminium _back_ plate is the one with two extra small holes, you will need that one later. 
 Turn the Rampa nuts onto the M10 rods. Hold the rod firmly with your hand and tighten the nut as much as you can. Note: the aluminium front plate is still loose. 
 
@@ -21,7 +19,6 @@ Turn the Rampa nuts onto the M10 rods. Hold the rod firmly with your hand and ti
 |image:media/0010.png[width=700]
 |====
 
-*Action 6b*
 
 Now tighten the rampa nuts until they hold the aluminium front plate. 
 
@@ -31,7 +28,6 @@ Now tighten the rampa nuts until they hold the aluminium front plate.
 |image:media/0011.png[width=700]
 |====
 
-*Action 7*
 
 Tighten the M10 nuts that hold the middle PSU mount. Do this in such a way that the pressure on this part is nicely balanced. In other words turn the nuts from both sides and make sure that this part is kept straight.
 
@@ -55,7 +51,6 @@ image:media/0248.png[width=100] +
 2x M10 spring washer
 |====
 
-*Action 8*
 
 Put the spring washer, washer, back corners and clamps to the rod. The back corners slide into the clamps and can rotate, be it with some friction. 
 
@@ -76,8 +71,6 @@ image:media/0201.png[width=100] +
 3x Linear Bearing
 |====
 
-*Action 9*
-
 * Put the linear bearings onto the smooth rods. Note: on the right hand rod there are two bearings, on the left hand rod only one. 
 * Put the rods into the pocket holes of the front plate, be careful not to damage anything
 * Put the rods into the pocket holes of the back plate, while putting it onto the M10 rods. 
@@ -93,8 +86,6 @@ image:media/0228.png[width=100] +
 1x Aluminium XZ Plate
 |====
 
-
-*Action 10*
 
 Check if the Y Unit is straight by laying it up side down on the XZ frame. It should not wobble. Turn it around 180°. If it still doesn´t wobble you also know that your XY base plate is straight. You can compensate a twist by holding the front-plate in one hand and back-plate in the other and gently make it straight.  
 
