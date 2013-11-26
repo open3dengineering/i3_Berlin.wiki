@@ -3,10 +3,10 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.4-Assembly-of-the-
 |====
 1.2+|image:media/0057.png[width=700]|
 image:media/0274.png[width=100] +
-1 x X-Teeth
+1x X-Teeth
 |
 image:media/0237.png[width=100] +
-2x M3 Nyloc
+2x M3 Locknut
 |====
 
 Pre-mount the M3 Lock nuts to the X-Teeth with help of an M3 screw. 
@@ -16,7 +16,7 @@ Pre-mount the M3 Lock nuts to the X-Teeth with help of an M3 screw.
 |====
 1.2+|image:media/0058.png[width=700]|
 image:media/0232.png[width=100] +
-1 x GT2 Timing Belt
+1x GT2 Timing Belt 836 mm
 |
 image:media/0240.png[width=100] +
 2x M3x16
@@ -30,7 +30,7 @@ Push left side of the timing belt into the teeth into the X-Teeth. If you want y
 |====
 1.4+|image:media/0059.png[width=700]|
 image:media/0242.png[width=100] +
-1 x M4x10
+1x M4x10
 |
 image:media/0292.png[width=100] +
 2x Belt Guiding Disc
