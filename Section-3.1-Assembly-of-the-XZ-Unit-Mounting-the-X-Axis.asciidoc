@@ -55,7 +55,7 @@ image:media/0201.png[width=100] +
 2x Linear Bearing
 |====
 
-*Action 4*
+
 
 Remove support material and mount the linear bearings into the X idler end.  
 
@@ -63,7 +63,7 @@ Remove support material and mount the linear bearings into the X idler end.
 |====
 1.3+|image:media/0035.png[width=700]|
 image:media/0245.png[width=100] +
-2 x M5 Nut
+2x M5 Nut
 |
 image:media/0238.png[width=100] +
 1x M5 Washer
@@ -72,7 +72,6 @@ image:media/0312.png[width=100] +
 1x M5 Threaded Rod
 |====
 
-*Action 5*
 
 Put an M5 nut into its slot, just like we did with the motor mount.
 
@@ -81,7 +80,7 @@ Put an M5 nut into its slot, just like we did with the motor mount.
 |====
 1.4+|image:media/0036.png[width=700]|
 image:media/0273.png[width=100] +
-1 x X-Carriage
+1x X-Carriage
 |
 image:media/0201.png[width=100] +
 3x Linear Bearing
@@ -96,7 +95,7 @@ image:media/0237.png[width=100] +
 
 |====
 
-*Action 6*
+
 
 Press the linear bearings into the X-Carriage
 
