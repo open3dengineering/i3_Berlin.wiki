@@ -14,7 +14,7 @@ image:media/0232.png[width=100] +
 image:media/0025.png[width=700]
 |====
 
-*Action 2*
+
 
 Lead the belt over the idler and the motor-pulley and push the other end into the Y belt-holder. Put the motor up straight. The belt is now tensioned. A correct tension is defined as such: 
 
@@ -30,7 +30,7 @@ image:media/0239.png[width=100] +
 1x M3x10
 |====
 
-*Action 3*  
+
 Now put the second M3 x 10 motor screw in the motor. 
 <<<
 
