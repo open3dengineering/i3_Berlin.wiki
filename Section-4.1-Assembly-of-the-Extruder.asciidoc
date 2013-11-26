@@ -52,8 +52,8 @@ image:media/0245.png[width=100] +
 image:media/0239.png[width=100] +
 1x M8x16 Stud
 |
-image:media/0239.png[width=100] +
-1x Idler holder
+image:media/0305.png[width=100] +
+1x Left Idler holder
 |
 image:media/0240.png[width=100] +
 1x M3x16
