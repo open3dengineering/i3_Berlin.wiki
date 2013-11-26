@@ -1,1 +1,16 @@
-text
+|====
+1.3+|image:media/0081.png[width=700]|
+image:media/0302.png[width=100] +
+1x Extruder Main Body
+|
+image:media/0237.png[width=100] +
+3x M3 Locknut
+|
+image:media/0245.png[width=100] +
+1x M3 Nut
+|====
+
+Mount the right extruder the same way as you did with the left. 
+
+<<<
+
