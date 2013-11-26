@@ -58,7 +58,7 @@ END_FRAME24=269
 
 # Single parts Printed Parts
 START_FRAME25=270
-END_FRAME25=300
+END_FRAME25=301
 
 # Single part Rods
 START_FRAME26=310
