@@ -3,13 +3,12 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.2-Assembly-of-the-
 |====
 1.2+|image:media/0030.png[width=700]|
 image:media/0270.png[width=100] +
-1 x X MotorMount
+1x X-MotorMount
 |
 image:media/0201.png[width=100] +
 2x Linear Bearing
 |====
 
-*Acion 1*
 
 The first thing we do is to mount the linear bearing to the both sides of the X-Motor End. They are pushed in with some force, ensuring that they will stay in place. 
 
@@ -18,7 +17,7 @@ The first thing we do is to mount the linear bearing to the both sides of the X-
 |====
 1.3+|image:media/0031.png[width=700]|
 image:media/0245.png[width=100] +
-2 x M5 Nut
+2x M5 Nut
 |
 image:media/0238.png[width=100] +
 1x M5 Washer
@@ -27,7 +26,7 @@ image:media/0312.png[width=100] +
 1x M5 Threaded Rod
 |====
 
-*Action 2*
+
 
 Next we will pull in the M5 nut. Use the M5 rod for this, with an extra M5 Nut. Put a washer under the head to prevent damage to the plastic. 
 
@@ -36,13 +35,13 @@ Next we will pull in the M5 nut. Use the M5 rod for this, with an extra M5 Nut. 
 |====
 1.2+|image:media/0033.png[width=700]|
 image:media/0237.png[width=100] +
-2 x M3 Nyloc
+2x M3 Locknut
 |
 image:media/0032.png[width=100] +
 Moving in
 |====
 
-*Action 3*
+
 
 Slide in the two M3 lock nuts for mounting the endstop later on. 
 
