@@ -1,3 +1,5 @@
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-7.3-Loading-and-Unloading-the-Filament[Next]
+
 Pictures soon!
 
 The first setting in the print settings is the layer height. The best balance is that the layer height is around 70% of the nozzle diameter. In this case 70% of 0.4 mm is 0.28 mm. You can always make this smaller or bigger, although the layer height can not be bigger than the nozzle diameter. Just see how small you can print.
@@ -28,3 +30,5 @@ For example if you set the infill to 0 and the top layer to zero as well. You wi
 If you also leave out the bottom you will get bracelet-type object.
 
 To have fun with the infill, select one, leave the top and bottom to zero. Like this you can make good looking effects without complex modelling.
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-7.3-Loading-and-Unloading-the-Filament[Next]
