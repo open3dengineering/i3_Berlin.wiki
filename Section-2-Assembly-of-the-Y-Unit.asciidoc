@@ -1,6 +1,6 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ-Unit[Next Section]
 
-*Section 2 Assembly of the Y Unit*
+==Section 2 Assembly of the Y Unit
 
 |====
 image:media/0027.png[width=700]
