@@ -1,0 +1,27 @@
+The Linux Kernel has supported non ANSI baud rates for a long time, but most of the libraries used to connect to the serial port interface have not caught up on this, or at least the corresponding versions aren't being used. 
+
+Repetier-Host:
+	Repetier uses the mono library to connect to your serial device, mono has introduced non
+	standard baud rates in Linux since version 3.0, as most distributions are still only providing
+	mono 2.x you eider recompile mono 3.0 or apply a patch that is available since 2.10.8 and 
+	use a patched 2.10.8 version of mono.
+	
+	Please see https://github.com/repetier/Repetier-Host/issues/156#issuecomment-15350723
+
+Pronterface:
+			With pronterface there are simular problems. Here we have pyserial to connect to the serial 			device, as of now, you will need to patch pyserial.
+
+			Please see http://forums.reprap.org/read.php?1,163707,225478  
+
+		If you wan't to spare that trouble go for a baud rate of 115200, to do so change the baud rate in 
+		Confiuration.h in Marlin and re upload the firmware with Arduino.
+	 
+Finding the USB port. 
+	In Linux serial Usb devices like the Arduino are found under /dev/ttyUSB0 or /dev/ttyACM0.
+	Note that if you have several usb serial devices, like for example a UMTS modem to connect 
+	to mobile internet the Arduino will take the next available device witch can be /dev/ttyUSB1
+	/dev/ttyUSB2 and so on. If you got several devices that show up in Arduino or Repetier 	Serial PORT settings and you are unsure of which one is the Arduino. 
+
+	Please open a terminal and use 
+		$ tail -f /var/log/syslog.0 
+	while plugging in your USB cable to determine which port is used by the Arduino.  	
