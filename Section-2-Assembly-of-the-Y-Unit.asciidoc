@@ -6,7 +6,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ
 image:media/0027.png[width=700]
 |====
 
-This is what you will build in this section. It is the Unit that moves the print plat form. This is known as the Y-Movement. Below the steps for building it. 
+This is what you will build in this section. It is the Unit that moves the print plat form, also known as the Y-Movement. Below the steps for building it. 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.1-Assembly-of-the-Y-Unit-Mounting-the-threaded-Rods-and-Power-Supply[Section 2.1]: Mounting the Threaded Rods and Power Supply +
 
