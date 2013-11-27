@@ -92,6 +92,8 @@ image:media/0240.png[width=100] +
 * Mount the nozzle to the extruder body with two M3 x 16 screws. 
 * Test if the filament can move freely through the extruder. Test this by trying to push a piece of test filament through the two hole that hold it in place. Some friction from the drive pulley is okay. 
 
+<<<
+
 |====
 1.1+|image:media/0080.png[width=700]|
 image:media/0241.png[width=100] +
