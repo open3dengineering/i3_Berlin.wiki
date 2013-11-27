@@ -1,0 +1,9 @@
+Images will soon appear!
+
+The effect of oozing is that it draws thin wires during the travel moves. This happens because there is still remaining pressure in the extruder. Slic3r solves this by giving some retraction to the filament during travel moves. This pulls back the filament up a little bit, releasing pressure from the nozzle. This value should be as low as possible. 
+
+Sometimes you will have to give a little bit of extra filament after a travel movement. This can be compensated with the extra length on retraction. 
+
+Higher temperatures also have a negative impact on oozing. The best way of checking your retraction and temperature settings is by printing this L-shaped object. Make sure to set the infill to 0, as well as the bottom and top layer. After printing, the layers should still stick together reasonably. Here you can see that if it leaves material, if the retraction value was too low. Here you can see if there was not enough extra length on restart, it leaves a little gap. 
+
+With this object you can also test your maximum printing speed. The lines are long enough to reach the actual speed after acceleration. If you don't see undesired effects, you can increase the speed, which of course will make your print times lower. 
