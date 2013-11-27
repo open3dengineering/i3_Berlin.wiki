@@ -52,6 +52,11 @@ image:media/0134.png[width=700]
 <<<
 
 * Mount the build platform as described in https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.1-Wiring-Y-Unit-Wiring[section 5.1]
+
+|====
+image:media/0135.png[width=700]
+|====
+
 * Apply Kapton Tape film to the mirror for better adhesion.
 * Alternatives for Kapton are: Scotch blue tape, Hairspray, Carbon Fiber, or Tesa 50600. 
 * Clamp the mirror onto the heated build platform with the Mauly clamps
