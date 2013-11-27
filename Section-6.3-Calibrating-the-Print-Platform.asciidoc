@@ -4,6 +4,8 @@
 * Tighten the nozzle, as described in the manual of E3D.
 * Switch the temperature of and let it cool down. 
 
+<<<
+
 |====
 image:media/0138.png[width=700]
 |====
