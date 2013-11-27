@@ -1,0 +1,7 @@
+While building or printing you might encounter some common problems that can easily be solved. Most are related to software. For Windows you need to install a driver, for Linux you have to install Mono libraries. Further more some common issues will be addressed. 
+
+The troubleshooting didn't solve your problem? If you bought your kit at Laydrop or at Open 3d Engineering, please write an e-mail clearly describing your problems. If you bought it some where else, ask your reseller. If you completely build it yourself we might try to help you if you are friendly. 
+
+
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-8.1-Troubleshooting-Windows
