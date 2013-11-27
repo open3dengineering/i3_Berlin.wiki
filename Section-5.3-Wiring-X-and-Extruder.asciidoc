@@ -1,3 +1,5 @@
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.1-Gluing-the-Endstop-Magnets[Next]
+
 |====
 image:media/0115.png[width=700]
 |====
@@ -94,3 +96,5 @@ image:media/0301.png[width=100] +
 * Push the control knob onto the controller shaft. 
 
 Congratulations: you have now build your printer!! Let's bring it to live in the next chapter!
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.1-Gluing-the-Endstop-Magnets[Next]
