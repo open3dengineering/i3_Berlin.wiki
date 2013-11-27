@@ -8,6 +8,6 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-7.3-Loading-and-Unlo
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-7.4-First-Layer[Section 7.4]: First Layer +
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-7.5-Printing-from-Computer-or-SC-Card[Section 7.5]: Printing from Computer or SD-Card +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-7.5-Printing-from-Computer-or-SD-Card[Section 7.5]: Printing from Computer or SD-Card +
 
 
