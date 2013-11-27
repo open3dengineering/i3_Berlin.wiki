@@ -8,3 +8,7 @@ The first thing to check is a smooth movement of the axes. Feel if they still mo
 
 
 Next thing to check is if the motor pulleys are well tightened. 
+
+It might also be the case that the motor does not get enough power from the stepper driver. Turn the potentiometer on the stepper driver 5 minutes in clock wise direction. Check from Repetier if it moves smoothly now. 
+
+The last reason is that you may be printing at too high a speed. Printing speeds higher than 150 mm/seconds can also cause these effects. Especially if you make small infills, the shaking gets very strong and might cause the skipping of some steps. 
