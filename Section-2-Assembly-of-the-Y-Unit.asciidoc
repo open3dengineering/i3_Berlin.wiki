@@ -1,11 +1,6 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ-Unit[Next Section]
 
-.Optional Title
-****
-*Sidebar* Block
 
-Use: sidebar notes :)
-****
 
 |====
 image:media/0027.png[width=700]
