@@ -1,3 +1,5 @@
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-7.4-First-Layer[Next]
+
 Pictures soon!
 
 It is very important to load and unload the filament in a correct manner. Doing it wrongly can damage the hot-end.
@@ -15,3 +17,5 @@ From Repetier extrude in steps of 10mm until the new color comes out of the nozz
 Be sure the fan is always on, especially when you have a ceramic hot-end. If you have a PEEK hotend this is less important because it's a better heat isolator. Ceramic is a better heat conductor and needs extra cooling to prevent the filament from getting soft too soon. The advantage of a ceramic hot end is that you can extrude more different materials, like PEEK, and is not so easily destroyed by accidental overheating.  
 
 It is a good idea to isolate the nozzle with some pieces of aluminium foil. This concentrates the energy and prevents oozing. Make sure the aluminium foil is attached well, for example with a piece of Kapton tape. If you don't like the look of this you can search for ceramic or glass based isolation tape. This is expensive material that you will have to replace regularly. When you isolate the nozzle, you will have to recalibrate the PID settings. 
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-7.4-First-Layer[Next]
