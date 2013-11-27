@@ -6,7 +6,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-1-Introduction[Secti
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.1-Assembly-of-the-Y-Unit-Mounting-the-threaded-Rods-and-Power-Supply[Section 2]: *Assembly of the Y-Unit.* The lower unit which holds the print platform. +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.1-Assembly-of-the-XZ-Unit-Mounting-the-X-Axis[Section 3]: *Assembly of the XZ-Unit.* The vertical part that holds the extruder. +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.1-Assembly-of-the-Extruder[Section 4]: *Assembly of the Extruder.* The print head. +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.1-Wiring-Y-Unit-Wiring[Section 5]: *Wiring.* All cables and where to put them. 
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.1-Wiring-Y-Unit-Wiring[Section 5]: *Wiring.* All cables and where to put them. +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.1-Gluing-the-Endstop-Magnets[Section 6]: *Calibration.* Adjusting your printer perfectly.  
 
 
