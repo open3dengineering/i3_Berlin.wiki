@@ -1,3 +1,5 @@
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ-Unit[Next Section]
+
 *Section 2 Assembly of the Y Unit*
 
 |====
@@ -6,7 +8,14 @@ image:media/0027.png[width=700]
 
 This is what you will build in this section. It is the Unit that moves the print plat form. This is known as the Y-Movement. Below the steps for building it. 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.1-Assembly-of-the-Y-Unit-Mounting-the-threaded-Rods-and-Power-Supply[Section 2]: *Assembly of the Y-Unit.* The lower unit which holds the print platform. +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.1-Assembly-of-the-Y-Unit-Mounting-the-threaded-Rods-and-Power-Supply[Section 2.1]: Mounting the Threaded Rods and Power Supply +
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.2-Assembly-of-the-Y-Unit-Mounting-the-Front-and-Back-Plate[Section 2.2]: Mounting the Front- and Back- Plate +
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.3-Assembly-of-the-Y-Unit-Mounting-the-Motor-and-Y-Carriage[Section 2.3]: Mounting Motor and Y-Carriage +
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.4-Assembly-of-the-Y-Unit-Mounting-the-Timing-Belt[Section 2.4]: Mounting the Timing Belt +
 
 
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ-Unit[Next Section]
 
