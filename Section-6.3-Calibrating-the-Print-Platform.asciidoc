@@ -1,5 +1,5 @@
 |====
-image:media/0136.png[width=700]
+image:media/0138.png[width=700]
 |====
 
 * Home the Z-Axis with the home button in the Repetier manual panel
@@ -12,7 +12,7 @@ image:media/0136.png[width=700]
 <<<
 
 |====
-image:media/0137.png[width=700]
+image:media/0139.png[width=700]
 |====
 
 * Put a piece of paper under the nozzle
@@ -25,7 +25,7 @@ image:media/0137.png[width=700]
 <<<
 
 |====
-image:media/0138.png[width=700]
+image:media/0140.png[width=700]
 |====
 
 * Keep the piece of paper under the nozzle while moving
@@ -35,7 +35,7 @@ image:media/0138.png[width=700]
 <<<
 
 |====
-image:media/0139.png[width=700]
+image:media/0141.png[width=700]
 |====
 
 * Move the nozzle to the middle left position
@@ -46,7 +46,7 @@ image:media/0139.png[width=700]
 <<<
 
 |====
-image:media/0140x.png[width=700]
+image:media/0142x.png[width=700]
 |====
 
 * Lastly check if the paper also grips correctly on the left front and back corner of the print platform. 
@@ -62,7 +62,7 @@ image:media/0140x.png[width=700]
 <<< 
 
 |====
-image:media/0142x.png[width=700]
+image:media/0144x.png[width=700]
 |====
 
 * If you have a dual extruder it's you'll have to calibrate the right hand extruder. 
