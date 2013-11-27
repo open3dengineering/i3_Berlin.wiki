@@ -1,7 +1,44 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.1-Wiring-Y-Unit-Wiring[Next]
 
 |====
-1.3+|image:media/0081.png[width=700]|
+1.10+|image:media/0081.png[width=700]|
+image:media/0306.png[width=100] +
+1x Extruder Main Body Right
+|
+image:media/0304.png[width=100] +
+1x Right Idler holder
+|
+image:media/0237.png[width=100] +
+5x M3 Locknut
+|
+image:media/0220.png[width=100] +
+1x Filament Drive Pulley
+|
+image:media/0221.png[width=100] +
+1x Geared Stepper Motor
+|
+image:media/0239.png[width=100] +
+2x M3x10
+|
+image:media/0240.png[width=100] +
+3x M3x16
+|
+image:media/0243.png[width=100] +
+1x M4x25
+|
+image:media/0245.png[width=100] +
+1x M4 Nut
+|
+image:media/0239.png[width=100] +
+1x M8x16 Stud
+|====
+
+Mount the right extruder the same way as you did with the left. 
+
+<<<
+
+|====
+1.3+|image:media/0082.png[width=700]|
 image:media/0302.png[width=100] +
 1x Extruder Main Body
 |
@@ -12,8 +49,19 @@ image:media/0245.png[width=100] +
 1x M3 Nut
 |====
 
-Mount the right extruder the same way as you did with the left. 
 
-<<<
+|====
+1.3+|image:media/0083.png[width=700]|
+image:media/0302.png[width=100] +
+1x Extruder Main Body
+|
+image:media/0237.png[width=100] +
+5x M3 Locknut
+|
+image:media/0245.png[width=100] +
+1x M3 Nut
+|====
+
+
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.1-Wiring-Y-Unit-Wiring[Next]
