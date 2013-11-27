@@ -1,3 +1,5 @@
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-7.2-Print-Settings-in-Slic3r[Next]
+
 Picture soon!
 
 In Slic3r there are numerous settings you can make to convert your 3D model into a 3D print. It is in slic3r where the real magic happens, so let´s take a quick tour through the program to see where the important settings are. 
@@ -25,3 +27,5 @@ Next is the temperature. This may vary between different colours of the same mat
 You can attach an extra fan to the extruder to cool the printed material. This improves the print quality. This fan is controlled in the cooling section. 
 
 Now save this material as the name of the plastic, the color and where you bought it. 
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-7.2-Print-Settings-in-Slic3r[Next]
