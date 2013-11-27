@@ -1,1 +1,16 @@
-Text
+
+|====
+image:media/0072.png[width=700]
+|====
+
+This is what you will build in this Section. Already looks like a 3D printer! Check the subsections below and have fun building!
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.1-Assembly-of-the-XZ-Unit-Mounting-the-X-Axis[Section 3.1]: Mounting the X-Axis +
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.2-Assembly-of-the-XZ-Unit-Mounting-the-Z-Axis[Section 3.2]: Mounting the Z-Axis +
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.3-Assembly-of-the-XZ-Unit-Mounting-the-Timing-Belt[Section 3.3]: Mounting the Timing Belt +
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.4-Assembly-of-the-XZ-Unit-Mounting-the-Motor-Couplers-and-Threaded-Rods[Section 3.4]: Mounting the Threaded Rods +
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.5-Assembly-of-the-XZ-Unit-Mounting-the-XZ-Unit-onto-the-Y-Unit [Section 3.5]: Joining the Units +
