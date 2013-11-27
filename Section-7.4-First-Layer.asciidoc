@@ -1,0 +1,19 @@
+When you print something the first layer is the most important. The extruder should have the exact right height. Otherwise the first layer won't stick well enough or can cause extruder jams. 
+
+If you look carefully you can already see this when the print starts. Looking from the side you should see the tip of the nozzle hovering just over the print surface leaving a nice half round string. Further on during the first layer you can see if the infill leaves a nice, near flat surface. If the lines of the infill are laying next to each other the extruder is too high, if it produces little protruding dykes on the sides of the lines it is too low. 
+
+After printing a test pieces you can further study the result. This is an example of a perfect first layer. The lines are clean and almost completely flat on the surface. 
+
+This is an example when the extruder is too high. You see that the plastic did not touch the surface completely, this can cause problems of the object falling of the platform while printing, producing print failure. 
+
+This is an example where the extruder was too low. You see that the extruded lines are pushing each other away. This can cause layer shifts. The nozzle can bump into the plastic rubbish sticking out, causing a layer shift. This will be further explained in the last section. 
+
+The first step for correction is to recalibrate your platform. If that is correct you can give the extruder a Z offset in the printer menu in Slic3r. You can also play with the first layer height in the print settings and the width over extrusion rate in the advanced menu in the print settings panel. 
+If you have a Hall-o sensor as z Endstop you can adjust the first layer height with the little potenciometer on the Endstop, turning it clockwise will lift the first layer , counterclockwise wil lower
+it. This can't be done will printing, you need to adjust and start a new print to see the result.
+  
+We prefer to print on Kapton tape. This material has very pleasant sticking properties and can be used for hundreds of prints. It is being sold at various RepRap shops around the world. The Kapton causes a shiny surface on the print. Some people like it, others don´t. There will be a little line where the several strokes of Kapton touch each other. Clean the Kapton regularly with alcohol for PLA or aceton for ABS. 
+
+An alternative for Kapton is using hairspray. The best hairspray is the cheapest of the cheapest, in the ultra strong version. Before every print apply a thin coating and let it dry. Hairspray produces a nice dull surface without the lines that tape sometimes produces. After each print you should clean the mirror with luke warm soapy water. 
+
+The third alternative is using blue scotch painter's tape. This is cheaper than Kapton and produces a dull surface.
