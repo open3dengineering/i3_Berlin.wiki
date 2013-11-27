@@ -1,1 +1,11 @@
-Text
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-7-Printing[Next Section]
+
+Finally we are getting the printer alive step by step. While doing this you will also calibrate your printer. Without proper calibration no, or no good printing. Don´t worry, it will be easy. 
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.1-Gluing-the-Endstop-Magnets[Section 6.1]: Gluing the Endstop Magnets +
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.2-Adjusting-the-Stepper-Drivers[Section 6.2]: Adjusting the Stepper Drivers +
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.3-Calibrating-the-Print-Platform[Section 6.3]: Calibrating the Print Platform +
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-7-Printing[Next Section]
