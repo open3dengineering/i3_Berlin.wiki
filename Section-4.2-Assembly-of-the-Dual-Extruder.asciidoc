@@ -5,17 +5,17 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.1-Wiring-Y-Unit-Wi
 image:media/0306.png[width=100] +
 1x Extruder Main Body Right
 |
-image:media/0304.png[width=100] +
+image:media/0305.png[width=100] +
 1x Right Idler holder
-|
-image:media/0237.png[width=100] +
-5x M3 Locknut
 |
 image:media/0220.png[width=100] +
 1x Filament Drive Pulley
 |
 image:media/0221.png[width=100] +
 1x Geared Stepper Motor
+|
+image:media/0237.png[width=100] +
+5x M3 Locknut
 |
 image:media/0239.png[width=100] +
 2x M3x10
