@@ -1,6 +1,5 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.2-Assembly-of-the-Dual-Extruder[Next]
 
-The extruder is the most important part of the 3D printer because it doses the material. Typically 3D printers use PLA or ABS filament, but that is not the only thing you can print. There is quite some research into 3D printing  paste like materials like porcelain and chocolate. Design files for these extruders can be found on the internet, for example at thingiverse. In this printer we use the E3D nozzle with a geared stepper motor and a rebuild of the EiNSTeiN compact extruder. 
 
 |====
 1.3+|image:media/0074.png[width=700]|
