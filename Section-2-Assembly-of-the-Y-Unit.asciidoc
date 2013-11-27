@@ -1,1 +1,3 @@
 Text
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.1-Assembly-of-the-Y-Unit-Mounting-the-threaded-Rods-and-Power-Supply[Section 2]: *Assembly of the Y-Unit.* The lower unit which holds the print platform. +
