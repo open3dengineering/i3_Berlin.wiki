@@ -1,3 +1,5 @@
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-8.3-Layer-Shift[Next]
+
 The Linux Kernel has supported non ANSI baud rates for a long time, but most of the libraries used to connect to the serial port interface have not caught up on this, or at least the corresponding versions aren't being used. 
 
 Repetier-Host:
@@ -25,3 +27,6 @@ Finding the USB port.
 	Please open a terminal and use 
 		$ tail -f /var/log/syslog.0 
 	while plugging in your USB cable to determine which port is used by the Arduino.  	
+
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-8.3-Layer-Shift[Next]
