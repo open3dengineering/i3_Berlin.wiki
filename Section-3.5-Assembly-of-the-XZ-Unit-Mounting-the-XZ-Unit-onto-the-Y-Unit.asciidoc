@@ -1,4 +1,4 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.1-Assembly-of-the-Extruder[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Assembly-of-the-Extruder[Next]
 
 |====
 image:media/0070.png[width=700]
@@ -21,4 +21,4 @@ image:media/0072.png[width=700]
 To measure if the X-Bridge is parallel to the Y-movement we put the spool-holder between the rods. This can be anything, a pencil, and so on, for now it just practical to use the spool-holder. 
 Turn one motor until it exactly fits like this. You can feel if it just touches. Then do the same thing on the other side. We recommend to repeat this process regularly when you use your machine. 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.1-Assembly-of-the-Extruder[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Assembly-of-the-Extruder[Next]
