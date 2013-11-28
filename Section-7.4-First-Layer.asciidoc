@@ -1,3 +1,5 @@
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-7.5-Printing-from-Computer-or-SD-Card[Next]
+
 When you print something the first layer is the most important. The extruder should have the exact right height. Otherwise the first layer won't stick well enough or can cause extruder jams. 
 
 If you look carefully you can already see this when the print starts. Looking from the side you should see the tip of the nozzle hovering just over the print surface leaving a nice half round string. Further on during the first layer you can see if the infill leaves a nice, near flat surface. If the lines of the infill are laying next to each other the extruder is too high, if it produces little protruding dykes on the sides of the lines it is too low. 
@@ -17,3 +19,5 @@ We prefer to print on Kapton tape. This material has very pleasant sticking prop
 An alternative for Kapton is using hairspray. The best hairspray is the cheapest of the cheapest, in the ultra strong version. Before every print apply a thin coating and let it dry. Hairspray produces a nice dull surface without the lines that tape sometimes produces. After each print you should clean the mirror with luke warm soapy water. 
 
 The third alternative is using blue scotch painter's tape. This is cheaper than Kapton and produces a dull surface.
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-7.5-Printing-from-Computer-or-SD-Card[Next]
