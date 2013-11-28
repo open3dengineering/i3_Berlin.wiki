@@ -4,4 +4,10 @@ The troubleshooting didn't solve your problem? If you bought your kit at Laydrop
 
 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-8.1-Troubleshooting-Windows
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-8.1-Troubleshooting-Windows[Windows]: Installing drivers to connect to the 3D printer
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-8.2-Troubleshooting-Linux[Linux]: Mono Libraries and access to the serial ports
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-8.3-Layer-Shift[Layer Shift]: Misalignment of layers. 
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-8.4-Oozing[Oozing]: Stringing during non-printing moves
