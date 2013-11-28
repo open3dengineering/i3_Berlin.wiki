@@ -1,3 +1,5 @@
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-8-Troubleshooting[Next]
+
 Pictures Soon!
 
 Printing can always be done by using Repetier host from your computer. Alternatives for Repetier are Cura, or Pronterface. In the printer settings you can set the Baudrate, the com port and other settings. 
@@ -16,3 +18,5 @@ In the display menu you have access to a variety of manual controls. If you wish
 Congratulations! You are now completely finished building your printer. Print the add-ons for the print if you don't already have them. Check the troubleshooting section for more details, and to prevent potential future problems. 
 
 Always keep on experimenting with the slicer settings and we wish you happy printing. Join the community on the IRC and read the RepRap magazine. 
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-8-Troubleshooting[Next]
