@@ -28,7 +28,8 @@ image:media/0312.png[width=100] +
 
 
 
-Next we will pull in the M5 nut. Use the M5 rod for this, with an extra M5 Nut. Put a washer under the head to prevent damage to the plastic. 
+Next we will pull in the M5 nut. Use the M5 rod for this, with an extra M5 Nut. Put a washer under the head to prevent damage to the plastic.  
+Remove the second M5 nut and the washer after you have finished assembly ( we just want to pull one nut inside the plastic part, there is a small hexagonal shaped hole that holds this nut ). 
 
 <<<
 
