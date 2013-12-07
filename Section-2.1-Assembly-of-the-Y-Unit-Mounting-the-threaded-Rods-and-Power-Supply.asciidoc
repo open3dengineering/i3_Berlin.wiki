@@ -68,7 +68,7 @@ image:media/0248.png[width=100] +
 3x M10 Spring Washer
 |
 image:media/0235.png[width=100] +
-5x M10 Nut
+6x M10 Nut
 |
 image:media/0234.png[width=100] +
 1x M10 Flange Nut
