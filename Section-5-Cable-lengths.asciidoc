@@ -18,4 +18,5 @@
 |Braided Sleeve Y |40 
 |Braided Sleeve X |74
 |Braided heated bed |44 
+|Braided Power |25 
 |=======================
