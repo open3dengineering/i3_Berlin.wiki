@@ -19,4 +19,6 @@
 |Braided Sleeve X |74
 |Braided heated bed |44 
 |Braided Power |25 
+|Timing Belt X |83,6
+|Timing Belt Y |72,8
 |=======================
