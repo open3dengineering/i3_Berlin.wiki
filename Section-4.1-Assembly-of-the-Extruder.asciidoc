@@ -10,7 +10,7 @@ image:media/0237x.png[width=100] +
 1x Radial Fan
 |
 image:media/0245x.png[width=100] +
-2x M3 x 20 screw
+2x M3x20 screw
 |
 image:media/0245x.png[width=100] +
 2x M3 Locknut
@@ -29,21 +29,32 @@ image:media/0221x.png[width=100] +
 2x Nema17 (depending if you have single or dual extruder)
 |
 image:media/0221x.png[width=100] +
-6x M3 x 12 counter sunk screws. 
+6x M3x12 counter sunk screws. 
 |====
 
 Mount the motors to the aluminium base plate of the extruder. The plastic fan holder is in between. Use 3 M3 x 12 counter sunk screws for each motor. If you make a single extruder mount only the left motor. 
-Mount the filament pulleys to the motor shaft. Mind the orientation and the position.  
 
 <<<
 
 |====
-1.1+|image:media/0076.png[width=700]|
-image:media/0239.png[width=100] +
-2x M3x10
+1.3+|image:media/0076.png[width=700]|
+image:media/0239x.png[width=100] +
+1x Extruder-Center
+|
+image:media/0221x.png[width=100] +
+2x 4h8x16 pins
+|
+image:media/0221x.png[width=100] +
+2x 624ZZ bearings
+|
+image:media/0221x.png[width=100] +
+2x Mk7 filament pulleys
 |====
 
-Mount the motor onto the extruder main body with two M3x10 screws. 
+Mount the filament pulleys to the motor shaft. Mind the orientation and the position.  
+Place the pins in 
+
+
 
 <<<
 
