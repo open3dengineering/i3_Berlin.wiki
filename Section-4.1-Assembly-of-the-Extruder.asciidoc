@@ -37,7 +37,7 @@ Mount the motors to the aluminium base plate of the extruder. The plastic fan ho
 <<<
 
 |====
-1.3+|image:media/0076.png[width=700]|
+1.4+|image:media/0076.png[width=700]|
 image:media/0239x.png[width=100] +
 1x Extruder-Center
 |
@@ -52,7 +52,7 @@ image:media/0221x.png[width=100] +
 |====
 
 Mount the filament pulleys to the motor shaft. Mind the orientation and the position.  
-Place the pins in 
+Put the plastic extruder center piece onto the aluminium base plate. Place the pins into the ball bearings and push the pins into the holes of the aluminium. 
 
 
 
