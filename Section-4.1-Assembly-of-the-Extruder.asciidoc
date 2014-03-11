@@ -71,6 +71,7 @@ image:media/0239x.png[width=100] +
 |====
 
 * Mount the E3D hotends according the manufacturer's assembly instructions: link:http://files.e3d-online.com/Drawings/E3Dv5_Assembly_Manual.pdf[here]
+NOTE: The step of putting the hotend to 300°C we will do later. 
 * Place the fan holder over the left hotend. 
 * Mount the hotend with the front plates and 3 M3x20 counter sunk screws for each side. 
 
@@ -79,38 +80,27 @@ image:media/0239x.png[width=100] +
 
 |====
 1.2+|image:media/0078.png[width=700]|
-image:media/0303.png[width=100] +
-1x HotEnd Holder
+image:media/0303x.png[width=100] +
+1x Extruder-Active Cooling Air Duct
 |
-image:media/0237.png[width=100] +
-3x M3 Locknut
+image:media/0237x.png[width=100] +
+1x Extruder-Fan Holder Right
 |====
 
-Premount the M3 nuts into the plastic part. 
+Mount the cooler fans of the E3D hotend with the screws that came with it.
+Slide the air duct for the active cooling into the outlet of the radial fan. 
 
 
-Mount the HotEnd. Follow the manufacturer's instructions link:http://files.e3d-online.com/Drawings/E3Dv5_Assembly_Manual.pdf[here]
-NOTE: The step of putting the hotend to 300°C we will do later. 
 
 <<<
 
 |====
 1.1+|image:media/0079.png[width=700]|
 image:media/0240.png[width=100] +
-2x M3x16
+2x M3x40
 |====
 
-* Mount the nozzle to the extruder body with two M3 x 16 screws. 
-* Test if the filament can move freely through the extruder. Test this by trying to push a piece of test filament through the two hole that hold it in place. Some friction from the drive pulley is okay. 
-
-<<<
-
-|====
-1.1+|image:media/0080.png[width=700]|
-image:media/0241.png[width=100] +
-2x M3x25
-|====
-
-Mount the extruder onto the 3D printer with two M3 x 25 screws. 
+Mount the extruder onto the X-Carriage with 2 M3x40 screws. Make sure that the air duct for the active cooling sits on top of the little notch of the X-Carriage.
+ 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.2-Assembly-of-the-Dual-Extruder[Next]
