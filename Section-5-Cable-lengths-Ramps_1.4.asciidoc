@@ -11,7 +11,7 @@
 |Extruder motor	|96 
 |Extruder thermistor |99 
 |Extruder fan |106
-|Extruder HeatCardridge |105 
+|Extruder HeatCartridge |105 
 |Heatbed Power Cable |53
 |Heatbed Thermistor |71 	
 |Braided Sleeve Z |52
