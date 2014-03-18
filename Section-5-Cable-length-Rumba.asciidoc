@@ -11,10 +11,10 @@
 |Extruder motor	|95 
 |Extruder thermistor |100 
 |Extruder fan |100
-|Extruder HeatCardridge |100 
+|Extruder HeatCartridge |100 
 |Heatbed Power Cable |70
 |Heatbed Thermistor |70	
-|PSU-Power | 50
+|PSU-Power |50
 |Timing Belt X |83,6
 |Timing Belt Y |72,8
 |=======================
