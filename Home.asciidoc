@@ -11,7 +11,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-6-Calibration[Sectio
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-7-Printing[Section 7]: *Printing.* Learn the important settings for printing, and how to print. +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-8-Troubleshooting[Section 8]: *Troubleshootin.* If anything goes wrong, here's the solutions to common problems. +
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths[Cable Lengths]: *Cable Lengths Table.* Nice to have your cables the right lengths while mounting. 
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Ramps_1.4[Cable Lengths]: *Cable Lengths Table.* Nice to have your cables the right lengths while mounting. 
 
 
 
