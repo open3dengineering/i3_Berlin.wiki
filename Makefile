@@ -66,7 +66,7 @@ END_FRAME26=312
 
 
 
-all: media 
+all: media optimize
 
 media:
 	mkdir media
@@ -94,6 +94,15 @@ book.asc: book
 book:
 	mkdir book
 	find . \( ! -regex '.*/\..*' ! -regex '.*~' ! -name 'Makefile' ! -path './book/*' \) -type f -exec cp --parents '{}' 'book/' \;
+
+CHECK_OPTIARG := $(shell which optipng 2>/dev/null)
+
+optimize: media	 
+ifdef CHECK_OPTIARG
+	optipng media/*.png
+else 
+	@echo "Error: please install optipng ( apt-get install optipng )"
+endif
 
 clean:
 	rm -fr media/
