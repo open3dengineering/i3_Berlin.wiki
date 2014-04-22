@@ -9,7 +9,7 @@ all: media optimize
 
 media:
 	mkdir media
-	$(BLENDER) -S Section\ 1\ Single\ Parts -b $(BLENDER_FILE) -o "media/Section_1_###.png" -E BLENDER_RENDER -t 8 -F PNG -a
+	$(BLENDER) -S Section\ 1\ Single\ Parts -t 7 -b $(BLENDER_FILE) -o "media/Section_1_###.png" -E BLENDER_RENDER -t 8 -F PNG -a
 #	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME1) -e $(END_FRAME1) -a
 #	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME2) -e $(END_FRAME2) -a
 #	$(BLENDER) -b $(BLENDER_FILE) -o media/ -E BLENDER_RENDER -t 8 -F PNG -s $(START_FRAME3) -e $(END_FRAME3) -a
