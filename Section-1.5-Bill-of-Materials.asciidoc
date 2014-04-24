@@ -1,0 +1,13 @@
+
+Motion
+[width="20%"]
+|=======================
+|□ image:media/Section_1_0001.png[width=100] + 
+4 x 624 Bearing|□ image:media/Section_1_0002.png[width=100] +
+10 x LM8UU Bearing | □ image:media/Section_1_0018.png[width=100] +
+2 x GT2 Pulley | □ image:media/Section_1_0042.png[width=100] +
+2 x GT2 Timing Belt | □ image:media/Section_1_0017.png[width=100] +
+5 x Nema 17 Stepper
+|=======================
+
+
