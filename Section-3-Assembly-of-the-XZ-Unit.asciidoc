@@ -1,7 +1,7 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Assembly-of-the-Extruder[Next Section]
 
 |====
-image:media/section_3_0001.png[width=700]
+image:media/Section_3_0001.png[width=700]
 |====
 
 This is what you will build in this Section. Check the subsections below and have fun building!
