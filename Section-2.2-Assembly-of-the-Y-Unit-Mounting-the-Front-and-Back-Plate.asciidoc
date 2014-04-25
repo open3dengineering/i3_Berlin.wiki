@@ -15,7 +15,9 @@ image:media/Section_1_0018.png[width=100] +
 * Mount the pulley onto the motorshaft with the two little set screws. These screws you can find in the little white bag in the box of your RUMBA electronics. 
 * The distance between the pulley and the motor is 6mm.
 
+''''
 <<<
+
 
 |====
 1.5+|image:media/Section_2_0010.png[width=700]|
@@ -46,7 +48,9 @@ image:media/Section_2_0011.png[width=700]|
 
 The result looks like this
 
+''''
 <<<
+
 
 |====
 1.1+|image:media/Section_2_0012.png[width=700]|
@@ -57,6 +61,7 @@ image:media/Section_1_0009.png[width=100] +
 * Put the glass fuses into the power connector
 * Connect the high voltage power cable to the Power connector as shown.
 
+''''
 <<<
 
 |====
@@ -67,6 +72,7 @@ image:media/Section_1_0011.png[width=100] +
 
 * Click the power connector into the Back Plate.
 
+''''
 <<<
 
 |====
@@ -82,6 +88,7 @@ image:media/Section_1_0029.png[width=100] +
 * Open the mounting hole of the Power Connector Cover by pushing through the support layer with a 2.5mm Allen Wrench.
 * Mount the Power Connector Cover, make sure that the ring of the ground leech is touching the aluminium plate.
 
+''''
 <<<
 
 |====
@@ -104,6 +111,7 @@ image:media/Section_2_0016.png[width=700]
 
 * Fix the front plate by tightening the round nuts. 
 
+''''
 <<<
 
 |====
@@ -113,6 +121,7 @@ image:media/Section_2_0017.png[width=700]
 * Tighten the M10 nuts on both sides of both Y-Middle parts
 * Make sure that both parts remain straight.
 
+''''
 <<<
 
 |====
@@ -145,6 +154,7 @@ The result looks like this:
 image:media/Section_2_0019.png[width=700]
 |====
 
+''''
 <<<
 
 
@@ -158,6 +168,7 @@ image:media/Section_2_0019.png[width=700]
 
 Tighten the M10 nuts that hold the middle PSU mount. Do this in such a way that the pressure on this part is nicely balanced. In other words turn the nuts from both sides and make sure that this part is kept straight.
 
+''''
 <<<
 
 |====
@@ -181,6 +192,7 @@ image:media/0248.png[width=100] +
 
 Put the spring washer, washer, back corners and clamps to the rod. The back corners slide into the clamps and can rotate, be it with some friction. 
 
+''''
 <<<
 
 |====
