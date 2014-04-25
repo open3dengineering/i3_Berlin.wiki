@@ -1,75 +1,93 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.4-Assembly-of-the-XZ-Unit-Mounting-the-Motor-Couplers-and-Threaded-Rods[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Next]
 
 |====
-1.2+|image:media/0057.png[width=700]|
-image:media/0274.png[width=100] +
-1x X-Teeth
-|
-image:media/0237.png[width=100] +
-2x M3 Locknut
-|====
-
-Pre-mount the M3 Lock nuts to the X-Teeth with help of an M3 screw. 
-
-<<<
-
-|====
-1.2+|image:media/0058.png[width=700]|
-image:media/0232.png[width=100] +
-1x GT2 Timing Belt 836 mm
-|
-image:media/0240.png[width=100] +
-2x M3x16
-|====
-
-Temporarily mount the X-Teeth to the carriage with the two screws. When we mount the extruder these screws will be replaced with the screws of the extruder.
-Push left side of the timing belt into the teeth into the X-Teeth. If you want you can secure the end of the timing belt with a ziptie. 
-
-<<<
-
-|====
-1.4+|image:media/0059.png[width=700]|
-image:media/0242.png[width=100] +
-1x M4x10
-|
-image:media/0292.png[width=100] +
+1.4+|image:media/Section_3_0014.png[width=700]|
+image:media/Section_1_0044.png[width=100] +
 2x Belt Guiding Disc
 |
-image:media/0200.png[width=100] +
-1x 624 Bearing
+image:media/Section_1_0032.png[width=100] +
+1x M4x10 Cylinder Screw
 |
-image:media/0272.png[width=100] +
-1x X-Idler
+image:media/Section_1_0001.png[width=100] +
+1x 624ZZ Bearing
+|
+image:media/Section_1_0042.png[width=100] +
+1x GT2 Timing Belt 836mm
 |====
 
-Premount the X-Idler unit
+* Put the bearing onto the M4 screw with a Belt Guiding Disc on both sides
+* Make sure that the little notch of the discs is facing the bearing. The smooth surface is facing outwards.
+* Lead the timing belt throught the opening of the X-Idler holder.
+* Put the bearing assembly throught the loop
+* Pull it back into the X-Idler holder.
 
+''''
+<<<
+
+
+|====
+image:media/Section_3_0015.png[width=700]
+|====
+
+* Push one end of the timing belt into the teeth of the X-Axis
+* Lead the remaining long side through the opening underneath the Teeth.
+
+''''
+<<<
+
+
+|====
+image:media/Section_3_0016.png[width=700]
+|====
+
+* Loosen the screws of the X-Motor a little bit, and slide the motor some millimeters in the direction of the X-Carriage.
+* Lead the timing belt over the motor pulley 
+* Lead it back into the direction of the X-Carriage.
+
+''''
 <<<
 
 |====
-image:media/0060.png[width=700]
+image:media/Section_3_0017.png[width=700]
 |====
 
-Lead the timing belt through the hole in the right side of the X-Bridge and put it around the idler bearing. Then shift in the idler unit into the right end of the x-bridge. 
+* Push the remaining end of the timing belt into the X-Teeth. 
+* Set the tension not too tight.
 
+''''
 <<<
 
 |====
-image:media/0061.png[width=700]
+image:media/Section_3_0016.png[width=700]
 |====
 
-Put the timing belt all around the motor-pulley to complete its path. Make sure the motor is positioned to the inside as much as possible.
-Pull the timing belt over the x-carriage teeth and cut it remaining an extra 5 cm. Push the timing belt into the teeth. 
+* Tighten the timing belt by sliding the motor to the right and fix it again with its screws. 
+** If the belt moves up and down a little when you move the X-Carriage the belt is too loose
+** If the belt makes sound like a guitar string, it is too tight.
 
+
+''''
 <<<
 
 |====
-image:media/0062.png[width=700]
+1.5+|image:media/Section_3_0018.png[width=700]|
+image:media/Section_1_0074.png[width=100] +
+1x Z-Endstop Holder
+|
+image:media/Section_1_0048.png[width=100] +
+1x Endstop Cover
+|
+image:media/Section_1_0006.png[width=100] +
+1x Hall-O Endstop
+|
+image:media/Section_1_0019.png[width=100] +
+2x M3x10 Counter Sunk Screw
+|
+image:media/Section_1_0034.png[width=100] +
+2x Torx 3x10 Screw
 |====
 
-Push the motor outwards and tighten its screws. The belt should have a good tension:
-_too loose of tensioning will cause the timing belt to ratchet (tooth jumping), while too tight of tensioning will possibly cause damage to the bearings, shafts and other drive components besides dramatically reducing timing belt life. The correct timing belt tension is the lowest tension at which timing belts will transmit the required mechanical power and not ratchet teeth when the drive is under a full load._ 
+* Mount the end-stop and with its cover onto the Z-Endstop holder with the Torx screws.
+* Mount the Z-Endstop assembly onto the backside of the aluminium frame in the most upper position. 
 
-Source: http://www.pfeiferindustries.com/installation/timing-belt-tensioning.html
-
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.4-Assembly-of-the-XZ-Unit-Mounting-the-Motor-Couplers-and-Threaded-Rods[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Next]
