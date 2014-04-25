@@ -1,46 +1,29 @@
 Screws small
 |=======================
 |□ image:media/Section_1_0019.png[width=100] + 
-12 x M3x10 Counter Sunk |□ image:media/Section_1_0028.png[width=100] +
+12 x M3x10 Counter Sunk |□ image:media/Section_1_0021.png[width=100] +
+2 x M3x20 DIN Counter Sunk | □ image:media/Section_1_0028.png[width=100] +
 15 x M3x10 Cylinder Screw | □ image:media/Section_1_0029.png[width=100] +
-5 x M3x16 Cylinder Screw | □ image:media/Section_1_0042.png[width=100] +
-2 x M3x20 DIN Counter Sunk | □ image:media/Section_1_0017.png[width=100] +
-5 x Nema 17 Stepper
+5 x M3x16 Cylinder Screw | □ image:media/Section_1_0030.png[width=100] +
+4 x M3x25 Cylinder Screw
+|□ image:media/Section_1_0031.png[width=100] + 
+2 x M3x40 Cylinder Screw |□ image:media/Section_1_0032.png[width=100] +
+8 x M4x10 Cylinder Screw |□ image:media/Section_1_0026.png[width=100] +
+10 x M3 Locknut |□ image:media/Section_1_0025.png[width=100] +
+8 x M3 Washer |□ image:media/Section_1_0039.png[width=100] +
+3 x Spring
+
 |=======================
 
  
-10 x M3 DIN 986 (Sicherungsmutter
-8 x M3 DIN 125 (Scheibe)
+
+
 20 x Torx 3 x 10 PT (Senkkopf)
+13 x Torx 3 x 16 PT (Senkkopf)
 
 
-13
-x
-Torx 3 x 16 PT (Senkkopf)
 
-4
-x
-M3 x 25 DIN 912 (Zyl. Kopf)
-
-3
-x
-Feder RDF 1363
-
-2
-x
-M3 x 40 DIN 912 (Zyl. Kopf)
-
-2
-x
-624 ZZ (Kugellager)
-
-8
-x
-M4 x 10 DIN 912 (Zyl. Kopf)
-
-4
-x
-3 cm Silicon Schlauch
+4 x 3 cm Silicon Schlauch
 
 
 
