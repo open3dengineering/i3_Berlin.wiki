@@ -116,17 +116,36 @@ image:media/Section_2_0017.png[width=700]
 <<<
 
 |====
-1.2+|image:media/Section_2_0018.png[width=700]|
-image:media/Section_1_0012.png[width=100] +
-1x Front Plate
+1.4+|image:media/Section_2_0018.png[width=700]|
+image:media/Section_1_0080.png[width=100] +
+2x Smooth Rod 8 x 385
+|
+image:media/Section_1_0002.png[width=100] +
+3x LM8UU Linear Bearing 
+|
+image:media/Section_1_0064.png[width=100] +
+1x Y-Back Left
 |
 image:media/Section_1_0033.png[width=100] +
 2x Round Nut
 |====
 
+* Test if the smooth rods can enter the hole in the aluminium plates. The holes in the aluminium plates are very accurate and the smooth rods might have a little bur from cutting them. If they don't fit, carefully file of the edge of the rods a little bit until they all fit.
+* Put the linear bearings to the rods.
+* Put the Y-Motor Holder and the Y-Back Left part to the M10 threaded rods
+* Put the smooth rods to the front plate. 
+** Mind that the right hand rod has two bearings, the left rod only one.
+** Make sure that the left hand rod enters the slot hole in the front plate through the slot hole of the Y-Height adjuster. With the height adjuster you will late make the two smooth rods perfectly parallel.
+* Put the Back Plate to the M10 Rods. 
+* Tighten the round nuts and the corresponding M10 nuts in such a way that the back plate is nice and straight.
 
+The result looks like this:
 
+|====
+image:media/Section_2_0019.png[width=700]
+|====
 
+<<<
 
 
 
