@@ -4,28 +4,133 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.3-Assembly-of-the-
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2-Assembly-of-the-Y-Unit[Section Menu]
 
 |====
-1.2+|image:media/0009.png[width=700]|
-image:media/0247.png[width=100] +
-2x RAMPA Round Nuts M10
+1.2+|image:media/Section_2_0009.png[width=700]|
+image:media/Section_1_0017.png[width=100] +
+1x Nema 17 Stepper Motor
 |
-image:media/0227.png[width=100] +
-1x Aluminium Front Plate
-
+image:media/Section_1_0018.png[width=100] +
+1x GT2 Pulley
 |====
 
-Put the aluminium front plate to the treaded rods. Note: the aluminium _back_ plate is the one with two extra small holes, you will need that one later. 
-Turn the Rampa nuts onto the M10 rods. Hold the rod firmly with your hand and tighten the nut as much as you can. Note: the aluminium front plate is still loose. 
+* Mount the pulley onto the motorshaft with the two little set screws. These screws you can find in the little white bag in the box of your RUMBA electronics. 
+* The distance between the pulley and the motor is 6mm.
 
 <<<
 
 |====
-|image:media/0010.png[width=700]
+1.5+|image:media/Section_2_0010.png[width=700]|
+image:media/Section_1_0070.png[width=100] +
+1x Y-Motor mount 
+|
+image:media/Section_1_0048.png[width=100] +
+1x End-stop Cover
+|
+image:media/Section_1_0006.png[width=100] +
+1x Hall-O End-stop
+|
+image:media/Section_1_0028.png[width=100] +
+3x M3x10 Cylinder Screw
+|
+image:media/Section_1_0034.png[width=100] +
+2x Torx 3x10 Screw
+|====
+
+* Mount the motor onto the Y-Motor Holder
+* Be sure that the motor connector is facing downwards.
+* Mount the end-stop with its cover. Don't make the screws too tight.
+* In the little box of the end-stops you will find 6 little magnets: don't loose them!
+
+|====
+image:media/Section_2_0011.png[width=700]|
+|====
+
+The result looks like this
+
+<<<
+
+|====
+1.1+|image:media/Section_2_0012.png[width=700]|
+image:media/Section_1_0009.png[width=100] +
+1x Power Connector
+|====
+
+* Put the glass fuses into the power connector
+* Connect the high voltage power cable to the Power connector as shown.
+
+<<<
+
+|====
+1.1+|image:media/Section_2_0013.png[width=700]|
+image:media/Section_1_0011.png[width=100] +
+1x Back Plate
+|====
+
+* Click the power connector into the Back Plate.
+
+<<<
+
+|====
+1.2+|image:media/Section_2_0014.png[width=700]|
+image:media/Section_1_0053.png[width=100] +
+1x Power Connector Cover
+|
+image:media/Section_1_0029.png[width=100] +
+1x M3x16 Cylinder Screw
+|====
+
+* Pull the power cable through the hole on the left of the Power Connector Cover
+* Open the mounting hole of the Power Connector Cover by pushing through the support layer with a 2.5mm Allen Wrench.
+* Mount the Power Connector Cover, make sure that the ring of the ground leech is touching the aluminium plate.
+
+<<<
+
+|====
+1.2+|image:media/Section_2_0015.png[width=700]|
+image:media/Section_1_0012.png[width=100] +
+1x Front Plate
+|
+image:media/Section_1_0033.png[width=100] +
+2x Round Nut
+|====
+
+* Put the front plate onto the threaded rods.
+* Put the round nuts to the M10 Threaded rods. Do not fix the front plate yet. 
+* Firmly hold the M10 rod and fix the round nut onto the M10 rod.
+* The front plate should still be loose now. 
+
+|====
+image:media/Section_2_0016.png[width=700]
+|====
+
+* Fix the front plate by tightening the round nuts. 
+
+<<<
+
+|====
+image:media/Section_2_0017.png[width=700]
+|====
+
+* Tighten the M10 nuts on both sides of both Y-Middle parts
+* Make sure that both parts remain straight.
+
+<<<
+
+|====
+1.2+|image:media/Section_2_0018.png[width=700]|
+image:media/Section_1_0012.png[width=100] +
+1x Front Plate
+|
+image:media/Section_1_0033.png[width=100] +
+2x Round Nut
 |====
 
 
-Now tighten the rampa nuts until they hold the aluminium front plate. 
 
-<<<
+
+
+
+
+
 
 |====
 |image:media/0011.png[width=700]
