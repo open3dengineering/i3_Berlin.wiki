@@ -1,10 +1,10 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Assembly-of-the-Extruder[Next Section]
 
 |====
-image:media/0072.png[width=700]
+image:media/section_3_0001.png[width=700]
 |====
 
-This is what you will build in this Section. Already looks like a 3D printer! Check the subsections below and have fun building!
+This is what you will build in this Section. Check the subsections below and have fun building!
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.1-Assembly-of-the-XZ-Unit-Mounting-the-X-Axis[Section 3.1]: Mounting the X-Axis +
 
