@@ -3,7 +3,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ
 
 
 |====
-image:media/0027.png[width=700]
+image:media/Section_2_0001[width=800]
 |====
 
 This is what you will build in this section. It is the Unit that moves the print plat form, also known as the Y-Movement. Below the steps for building it. 
