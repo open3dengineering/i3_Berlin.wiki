@@ -74,14 +74,14 @@ Next to the parts you will need the following tools: +
 1 x Back Plate |□ image:media/Section_1_0014.png[width=150] +
 1 x Extruder Base Plate 
 |□ image:media/Section_1_0015.png[width=150] +
-1 x Extruder Front Plate Left | □ image:media/Section_1_0016.png[width=150] +
+1 x Extruder Front Plate Left |□ image:media/Section_1_0016.png[width=150] +
 1 x Extruder Front Plate Right | | |
 |=======================
 
 .Electronics
 |=======================
 |□ image:media/Section_1_0005.png[width=150] +
-1 x Graphic LCD Controller | □ image:media/Section_1_0006.png[width=150] +
+1 x Graphic LCD Controller |□ image:media/Section_1_0006.png[width=150] +
 3 x Hall-O End-stop |□ image:media/Section_1_0007.png[width=150] +
 1 x Heat Build Platform |□ image:media/Section_1_0008.png[width=150] +
 1 x Power Supply |□ image:media/Section_1_0009.png[width=150] +
