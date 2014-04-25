@@ -43,7 +43,7 @@ image:media/Section_1_0034.png[width=100] +
 * In the little box of the end-stops you will find 6 little magnets: don't loose them!
 
 |====
-image:media/Section_2_0011.png[width=700]|
+image:media/Section_2_0011.png[width=700]
 |====
 
 The result looks like this
@@ -156,6 +156,73 @@ image:media/Section_2_0019.png[width=700]
 
 ''''
 <<<
+
+|====
+1.3+|image:media/Section_2_0020.png[width=700]|
+image:media/Section_1_0013.png[width=100] +
+1x Y-Carriage
+|
+image:media/Section_1_0071.png[width=100] +
+1x Y-Teeth
+|
+image:media/Section_1_0029.png[width=100] +
+2x M3x16 Cylinder Screw
+|====
+
+* Mount the Y-Teeth onto the Y-Carriage with the 2 M3x16 screws. 
+* Take a good look on the orientation of all parts. 
+
+''''
+<<<
+
+|====
+1.1+|image:media/Section_2_0021.png[width=700]|
+image:media/Section_1_0041.png[width=100] +
+3x Ziptie
+|====
+
+* Mount the Y-Carriage onto the linear bearings with zipties. 
+* Mind the orientation of all parts
+* Cut of the loose of the zipties. 
+* Check if the Y-Carriage can moove smoothly. It should move by gravity if you tilt the Y-Unit.
+
+''''
+<<<
+
+
+|====
+1.3+|image:media/Section_2_0022.png[width=700]|
+image:media/Section_1_0032.png[width=100] +
+1x M4x10 Cylinder Screw
+|
+image:media/Section_1_0001.png[width=100] +
+1x 624ZZ Bearing
+|
+image:media/Section_1_0044.png[width=100] +
+2x Belt Guiding Disc
+|====
+
+* Prepare the idler for the timing belt by putting a bearing with two guiding discs onto the M4x10 screw.
+* Mind that the belt guiding discs have a little notch, this should be facing the bearing. The smooth part of the belt guiding discs should be facing outwards. 
+
+''''
+<<<
+
+|====
+1.1+|image:media/Section_2_0023.png[width=700]|
+image:media/Section_1_0042.png[width=100] +
+1x GT2 Timing Belt 728mm (the short one)
+|====
+
+* Put the idler into the slot of the printed part on the front right corner of the Y-Unit.
+* You can already put the timing belt over the idler. 
+
+''''
+<<<
+
+
+
+
 
 
 
