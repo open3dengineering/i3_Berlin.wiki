@@ -1,4 +1,4 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-7-Printing[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6-Printing[Next]
 
 * The first thing we do is to complete the assembly of the hotend. 
 * In Repetier set the extruder to 300°C and wait until it is hot.
@@ -87,7 +87,7 @@ image:media/0144x.png[width=700]
 Now you can print!
 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-7-Printing[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6-Printing[Next]
 
 
 
