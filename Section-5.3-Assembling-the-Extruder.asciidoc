@@ -131,7 +131,7 @@ image:media/Section_5_0015.png[width=700]
 * Now hold the filament pulley with your finger in a way that it cannot rotate
 * Pull the filament firmly. 
 * Two things can happen:
-.1
+1.
 
 
 
