@@ -1,4 +1,4 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.2-Adjusting-the-Stepper-Drivers[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Software-and-Communication[Next]
 
 |====
 image:media/0130.png[width=700]
@@ -64,5 +64,4 @@ image:media/0135.png[width=700]
 * Clamp the mirror onto the heated build platform with the Mauly clamps
 
 <<<
-
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.2-Adjusting-the-Stepper-Drivers[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Software-and-Communication[Next]
