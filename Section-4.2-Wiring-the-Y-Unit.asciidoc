@@ -55,14 +55,7 @@ image:media/Section_4_0009.png[width=700]
 * Tighten the left hand nuts completely and lock it with the rear M10 nut. 
 * Congratulations! It suddenly looks much more like a 3D printer!
 
-
-
-
-
-|====
-1.1+|image:media/Section_4_0002.png[width=700]|
-image:media/Section_1_0054.png[width=100] +
-1x Power Supply Cover
-|====
+''''
+<<<
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.3-Wiring-the-Z-Unit[Next]
