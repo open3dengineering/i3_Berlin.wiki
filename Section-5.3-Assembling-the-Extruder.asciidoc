@@ -85,7 +85,7 @@ image:media/Section_1_0051.png[width=100] +
 1x Fan Holder Left
 |
 image:media/Section_1_0052.png[width=100] +
-2x Fan Holder Right
+1x Fan Holder Right
 |
 image:media/Section_1_0035.png[width=100] +
 8x Torx 3 x 16 Screw
@@ -99,6 +99,29 @@ image:media/Section_1_0035.png[width=100] +
 
 ''''
 <<<
+
+|====
+1.3+|image:media/Section_5_0014.png[width=700]|
+image:media/Section_1_0015.png[width=100] +
+1x Extruder Front Left
+|
+image:media/Section_1_0016.png[width=100] +
+1x Extruder Front Right
+|
+image:media/Section_1_0021.png[width=100] +
+6x M3 x 20 Counter Sunk
+|====
+
+* Mount the Left Front aluminium part with the two screws.
+* Mount the Right Front aluminium, also if you have a single extruder
+** Make sure that all cables are nicely in the canal and that no wire is in between the plastic an the aluminium part.
+** Put the right hot-end as high as possible. This is adjustable some millimeters, but we will adjust it later. For now put it all the way up. 
+
+''''
+<<<
+
+
+
 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Adjusting-the-Stepper-Drivers[Next]
