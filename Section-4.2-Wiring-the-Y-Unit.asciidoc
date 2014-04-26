@@ -1,110 +1,68 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.3-Wiring-the-Z-Unit[Next]
 
 |====
-image:media/0085.png[width=700]
+image:media/Section_4_0005.png[width=700]
 |====
 
-Connect the power cable to the Power supply. Starting with the high voltage cable. 
-* Be sure that you did not plug in the power plug.
-* Resist to put in the power plug to the power socket until it is explicitly told!
-* Be aware that we work with a voltage that can potentially hurt you, so be careful!
+* Look for the Y endstop cable, which is 58 centimeters long.
+* Connect the end stop. Mind the orientation of the connector. The blue wire is on the right where the writing on the PCB says "signal". 
 
-* Slide the cable through the power supply cover
-* Connect the green yellow wire to the ground. This is often pictured as a striped arrow or "GND".
-* Connect the blue wire to N
-* Connect the brown wire to L
-* Check if the cables are well fixed and that no copper wires could make any short cut
-* Turn the screws that hold the wires really tight. 
-
-* Cut two pieces of Red/Black speaker cable to a length of 30cm
-* Strip the ends and put the black ferrules to it. 
-* Put both through the opening in the Power Supply Cover opening. 
-* Connect the two RED wires to the PLUS
-* Connect the two BLACK wires to the MINUS
-
-* Double check if all wires are firmly attached and nothing could potentially cause a short cut.
-
+''''
 <<<
 
 |====
-image:media/0086.png[width=700]
+image:media/Section_4_0006.png[width=700]
 |====
 
-Click the power supply cover onto the power supply
+* Search for the Y motor cable, which is 60 centimeters long
+* Connect it to the motor. 
+* Lead the endstop cable through the back of the motor and join them at the motor connector
+* Put both cables into the Y Braided Sleeve, which is 39 centimeters long. 
 
+
+''''
 <<<
 
 |====
-image:media/0087.png[width=700]
+image:media/Section_4_0007.png[width=700]
 |====
 
-Connect the Y-Endstop cable to the endstop. This is the easiest way to do this:
-* Take two pieces of endstop cable. Cut them both to 26,5 cm 
-* Put the wires of on of the cables through the back of the y-motor holder
-* Connect the endstop connector to the endstop, mind which color goes where!
-* Pull the wire until the cable goes into it's channel nice and clean.
-
-* Strip the cable ends 8mm or so. 
-* Solder or crimp them together
-
+* Now is the big moment to join the two units!
+* Put the Y-Unit into the XZ Unit.
+* Make sure that all the washers are at the front of the XZ plate
+* Make sure that the left hand nuts are still loose and have ample place for the XZ plate to fit in.
+* Tighten the right hand nut
+ 
+''''
 <<<
 
 |====
-image:media/0088.png[width=700]
+image:media/Section_4_0008.png[width=700]
 |====
 
-* Make the Y-Motor cable 43cm long from motor to connector
-* Join motor and endstop cable in a piece of braided sleeve of 40cm
+* Slide the Y-Carriage to the back
+* Look from the top with one eye to see if the Y-Carriage is parallel to the XZ-Plate
 
-|====
-image:media/0089.png[width=700]
-|====
-
-
-
-|====
-image:media/0090.png[width=700]
-|====
-
-|====
-image:media/0091.png[width=700]
-|====
-
-|====
-image:media/0092.png[width=700]
-|====
-
-IMPORTANT. If you have not yet glued in the magnets for the endstops, you better wait with this step until you did. Even more important is that you not glue in the magnets any way you like! Direction is important and is explained in the start of Chapter 6. 
-
-* Connect the heatbed wires to the Y-Plate with a ziptie. This serves as a pull release for the cables
-* The cable should be attached to the back side of the aluminium, don't attach them on top, because this might disturb the heatbed adjustment. 
-
+''''
 <<<
 
 |====
-image:media/0093.png[width=700]
+image:media/Section_4_0009.png[width=700]
 |====
 
-Attach the heatbed with three M3x25 screws. Put the spring underneath. 
+* Close the left hand front nut and the flange nut
+* Always keep looking that the XZ-Plate is parallel to the Y-Carriage
+* Tighten the left hand nuts completely and lock it with the rear M10 nut. 
+* Congratulations! It suddenly looks much more like a 3D printer!
+
+
+
+
 
 |====
-image:media/0094.png[width=700]
+1.1+|image:media/Section_4_0002.png[width=700]|
+image:media/Section_1_0054.png[width=100] +
+1x Power Supply Cover
 |====
-
-* Push the M3 Nylocs in to the Adjust Knobs
-* Turn them onto the M3x25 screws for approximately 8mm
-
-|====
-image:media/0095.png[width=700]
-|====
-
-* Put a piece of 44cm braided sleeve to the heatbed cables. 
-* Attach the bed cable to the M10 rod with two zipties in such a way that the platform can move freely without the cable obstructing it. 
-
-|====
-image:media/0096.png[width=700]
-|====
-
-* reassemble the y unit to the XZ unit
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.3-Wiring-the-Z-Unit[Next]
