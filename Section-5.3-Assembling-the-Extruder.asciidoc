@@ -1,6 +1,80 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Adjusting-the-Stepper-Drivers[Next]
 
-Working on it...
+|====
+image:media/Section_5_0008.png[width=700]
+|====
+
+Yeah! Finally it is time to build the extruder. The design of the extruder is made to be a dual extruder, but you can also make it a single extruder by leaving out the right hand motor and hotend. 
+
+''''
+<<<
+
+|====
+1.3+|image:media/Section_5_0009.png[width=700]|
+image:media/Section_1_0049.png[width=100] +
+1x Extruder Fan Holder
+|
+image:media/Section_1_0021.png[width=100] +
+2x M3 x 20 Counter Sunk
+|
+image:media/Section_1_0026.png[width=100] +
+2x M3 Lock Nut
+|====
+
+* Press the nuts into the slots of the Fan Holder
+* Mount the radial fan with the 2 screws
+
+''''
+<<<
+
+|====
+1.3+|image:media/Section_5_0010.png[width=700]|
+image:media/Section_1_0014.png[width=100] +
+1x Extruder Base Plate
+|
+image:media/Section_1_0017.png[width=100] +
+1x Nema 17 Stepper Motor
+|
+image:media/Section_1_0020.png[width=100] +
+3x M3x12 Counter Sunk
+|====
+
+* Mount the filament pulley onto the motor shaft. The end of the motor shaft and the end of the pulley are in-line.
+* Mount the motor and the aluminium plate onto the Fan Holder with the three screws.
+
+''''
+<<<
+
+|====
+1.2+|image:media/Section_5_0011.png[width=700]|
+image:media/Section_1_0017.png[width=100] +
+1x Nema 17 Stepper Motor
+|
+image:media/Section_1_0020.png[width=100] +
+3x M3x12 Counter Sunk
+|====
+
+* If you have a dual extruder also make this on the right side.
+* From now on. If you have a single extruder only apply the left side of the assembly.
+
+''''
+<<<
+
+|====
+1.3+|image:media/Section_5_0012.png[width=700]|
+Sorry, no image +
+1x Extruder Center piece
+|
+image:media/Section_1_0001.png[width=100] +
+2x 624ZZ Bearing
+|
+image:media/Section_1_0036.png[width=100] +
+2x 4h8 Dowel
+|====
+
+* Place the extruder center piece onto the aluminium plate
+* Slide the dowels through the bearings
+* Place them into their holes.
 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Adjusting-the-Stepper-Drivers[Next]
