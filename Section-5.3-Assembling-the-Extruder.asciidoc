@@ -1,4 +1,4 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Wiring[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Adjusting-the-Stepper-Drivers[Next]
 
 |====
 1.11+|image:media/0081.png[width=700]|
@@ -65,4 +65,4 @@ image:media/0238.png[width=100] +
 * Mount the extruder set to the printer
 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Wiring[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Adjusting-the-Stepper-Drivers[Next]
