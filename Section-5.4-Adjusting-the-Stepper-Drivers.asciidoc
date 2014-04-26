@@ -1,4 +1,4 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.3-Calibrating-the-Print-Platform[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.5-Calibrating-the-Print-Platform[Next]
 
 |====
 image:media/0136.png[width=700]
@@ -56,4 +56,4 @@ image:media/0137.png[width=700]
 * Open the power of the Z stepper driver (in clockwise direction) until it start moving. 
 * If the Z endstop does not read the magnet when it is there, immediately turn of the power. Otherwise you might damage your printer. 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.3-Calibrating-the-Print-Platform[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.5-Calibrating-the-Print-Platform[Next]
