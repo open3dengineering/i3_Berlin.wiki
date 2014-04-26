@@ -120,6 +120,19 @@ image:media/Section_1_0021.png[width=100] +
 ''''
 <<<
 
+|====
+image:media/Section_5_0015.png[width=700]
+|====
+
+* Take a piece of filament and push it into the extruder. 
+* Check if it can move freely all the way to the end. 
+** Note: some friction of the motor is allowed. If you want to be really sure you can temporarily take of the filament pulley. 
+** If the filament pulley has difficulties to turn, the set screw is too long. 
+* Now hold the filament pulley with your finger in a way that it cannot rotate
+* Pull the filament firmly. 
+* Two things can happen:
+.1
+
 
 
 
