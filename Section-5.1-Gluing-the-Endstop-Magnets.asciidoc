@@ -1,67 +1,6 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Software-and-Communication[Next]
 
-|====
-image:media/0130.png[width=700]
-|====
-
-* Connect the USB to a computer. Now the RAMPS has enough power for the endstops.
-* The magnetic polarity has to be determined. You will find out that the endstop only reacts to one side of the magnet. Try this by puting a magnet on a small screw driver (for example the little Allen wrench that came with your pulleys) and move it under the endstop.
-* Start with the Y-Endstop 
-
-<<<
-
-|====
-image:media/0131.png[width=700]
-|====
-
-* If the green LED of the endstop lights up then the orientation is right
-* If the green LED of the endstop doesn't light up, turn it around and test the other side of the magnet
-* If the green LED of the endstop still doesn't light up. Check the following things:
-... is the computer on?
-... is the endstop connected correctly? Check on both ends of the cable
-... do the other endstops work.  
-... exchange the endstop to another cable to see if the cable is broken
-... if you bought this at laydrop.com, write us an mailto:info@open3dengineering.org[email]
-
-<<<
-
-|====
-image:media/0132.png[width=700]
-|====
-
-* Mark the magnet and glue it into the pocket with a drop of superglue.
-* Wait for the glue to dry and test if the endstop lights green if you move the Y-Carriage to the endstop.
-
-<<<
-
-
-|====
-image:media/0133.png[width=700]
-|====
-
-* Do the same at the X EndStop
-
-<<<
-
-|====
-image:media/0134.png[width=700]
-|====
-
-* And do the same at the Z Endstop
-* Check by hand if the home positions are detected in the X and Y direction. The Z axis we will test later. 
-* Disconnect the USB Cable
-
-<<<
-
-* Mount the build platform as described in https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.1-Wiring-Y-Unit-Wiring[section 5.1]
-
-|====
-image:media/0135.png[width=700]
-|====
-
-* Apply Kapton Tape film to the mirror for better adhesion.
-* Alternatives for Kapton are: Scotch blue tape, Hairspray, Carbon Fiber, or Tesa 50600. 
-* Clamp the mirror onto the heated build platform with the Mauly clamps
+Working on it...
 
 <<<
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Software-and-Communication[Next]
