@@ -131,10 +131,44 @@ image:media/Section_5_0015.png[width=700]
 * Now hold the filament pulley with your finger in a way that it cannot rotate
 * Pull the filament firmly. 
 * Two things can happen:
-1.
+** 1. It is near to impossible to pull the filament out. Good! This will be in most of the cases. 
+** 2. The filament can be pull out. Bad news, you have to do some extra work. We apologize for that.
+* Test this on both sides if you have a dual extruder.
 
+''''
+<<<
 
+|====
+image:media/Section_5_0016.png[width=700]
+|====
 
+* If you can pull out the filament while holding the filament pulley from rotating than you have to do this step. If everything works well you can skip this step.
+* Unmount the extruder until you are back at the point where you can unmount the motor(s)
+* Unmount the motor and put two M3 washer on top of the motor. 
+* Mount everything back again.
+* The filament pulley should be mounted a tiny bit more to the front now. 
+* Test if the filament wheel grips
+* This is the only annoying part of the extruder, look forward to a worry-free extruder future.
+
+''''
+<<<
+
+|====
+1.2+|image:media/Section_5_0017.png[width=700]|
+image:media/Section_1_0050.png[width=100] +
+1x Extruder Cooling Duct
+|
+image:media/Section_1_0031.png[width=100] +
+2x M3x40 Cylinder Screw
+|====
+
+* Slide the cooling duct into the air outlet of the radial fan
+* Put the entire extruder onto the X-Carriage
+** Make sure that the notch on the X-Carriage falls into the cavity of the cooling duct
+* Mount it with the 2 screws.
+
+''''
+<<<
 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Adjusting-the-Stepper-Drivers[Next]
