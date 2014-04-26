@@ -1,68 +1,6 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Adjusting-the-Stepper-Drivers[Next]
 
-|====
-1.11+|image:media/0081.png[width=700]|
-image:media/0306.png[width=100] +
-1x Extruder Main Body Right
-|
-image:media/0305.png[width=100] +
-1x Right Idler holder
-|
-image:media/0303.png[width=100] +
-1x HotEnd Holder
-|
-image:media/0220.png[width=100] +
-1x Filament Drive Pulley
-|
-image:media/0221.png[width=100] +
-1x Geared Stepper Motor
-|
-image:media/0237.png[width=100] +
-5x M3 Locknut
-|
-image:media/0239.png[width=100] +
-2x M3x10
-|
-image:media/0240.png[width=100] +
-3x M3x16
-|
-image:media/0243.png[width=100] +
-1x M4x25
-|
-image:media/0245.png[width=100] +
-1x M4 Nut
-|
-image:media/0239.png[width=100] +
-1x M8x16 Stud
-|====
-
-Mount the right extruder the same way as you did with the left. 
-
-<<<
-
-|====
-1.1+|image:media/0082.png[width=700]|
-image:media/0240.png[width=100] +
-1x M3x16
-|====
-
-* Put in the M3x16 screw
-* Slide on the Left Extruder
-* Handle with care
-
-<<<
-
-|====
-1.11+|image:media/0083.png[width=700]|
-image:media/0241.png[width=100] +
-2x M3x25
-|
-image:media/0238.png[width=100] +
-2x M3 Washer
-|====
-
-* Put on the left extruder motor
-* Mount the extruder set to the printer
+Working on it...
 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Adjusting-the-Stepper-Drivers[Next]
