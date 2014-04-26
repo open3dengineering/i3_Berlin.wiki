@@ -1,4 +1,4 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Assembly-of-the-Extruder[Next Section]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Next Section]
 
 |====
 image:media/Section_3_0001.png[width=700]
@@ -12,4 +12,4 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.2-Assembly-of-the-
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.3-Assembly-of-the-XZ-Unit-Mounting-the-Timing-Belt[Section 3.3]: Mounting the Timing Belt +
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Assembly-of-the-Extruder[Next Section]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Next Section]
