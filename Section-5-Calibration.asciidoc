@@ -12,6 +12,4 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Adjusting-the-St
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.5-Calibrating-the-Print-Platform[Section 5.5]: Calibrating the Print Platform +
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.3-Calibrating-the-Print-Platform[Section 6.3]: Calibrating the Print Platform +
-
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-6-Printing[Next Section]
