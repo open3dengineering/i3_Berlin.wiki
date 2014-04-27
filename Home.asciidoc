@@ -5,7 +5,7 @@ These pages contain the full assembly manual to build and adjust your i3 Berlin 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-1-Introduction[Section 1]: *Introduction.* About the history of this design and the power of open hardware. +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2-Assembly-of-the-Y-Unit[Section 2]: *Assembly of the Y-Unit.* The lower unit which holds the print platform. +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ-Unit[Section 3]: *Assembly of the XZ-Unit.* The vertical part that holds the extruder. +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Assembly-of-the-Extruder[Section 4]: *Assembly of the Extruder.* The print head. +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Section 4]: *Wiring +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Wiring[Section 5]: *Wiring.* All cables and where to put them. +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-6-Calibration[Section 6]: *Calibration.* Adjusting your printer perfectly.  +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-7-Printing[Section 7]: *Printing.* Learn the important settings for printing, and how to print. +
