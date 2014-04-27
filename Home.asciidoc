@@ -5,14 +5,12 @@ These pages contain the full assembly manual to build and adjust your i3 Berlin 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-1-Introduction[Section 1]: *Introduction.* About the history of this design and the power of open hardware. +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2-Assembly-of-the-Y-Unit[Section 2]: *Assembly of the Y-Unit.* The lower unit which holds the print platform. +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ-Unit[Section 3]: *Assembly of the XZ-Unit.* The vertical part that holds the extruder. +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Section 4]: *Wiring +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Wiring[Section 5]: *Wiring.* All cables and where to put them. +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-6-Calibration[Section 6]: *Calibration.* Adjusting your printer perfectly.  +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-7-Printing[Section 7]: *Printing.* Learn the important settings for printing, and how to print. +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-8-Troubleshooting[Section 8]: *Troubleshootin.* If anything goes wrong, here's the solutions to common problems. +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Section 4]: *Wiring.* All the wires and where to put them, and you will join the two units.
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[Section 5]: *Calibration.* Build the extruder and adjust everything perfectly.
+  
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Rumba[Cable Lengths Rumba]: *Cable Lengths Table.* The RUMBA board is the electronics we use in this manual. Nice to have your cables the right lengths while mounting. 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Ramps_1.4[Cable Lengths Ramps 1.4]: *Cable Lengths Table.* Nice to have your cables the right lengths while mounting. +   
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Rumba[Cable Lengths Rumba]: *Cable Lengths Table.* Nice to have your cables the right lengths while mounting. 
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Ramps_1.4[Cable Lengths Ramps 1.4]: *Cable Lengths Table.* RAMPS is the OLD electronics and is an alternative for single extrusion + 
 
 
 
