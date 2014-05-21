@@ -1,7 +1,7 @@
 
 
 # blender vars
-BLENDER=/usr/bin/blender
+BLENDER=/Applications/Blender-2.69-OSX_10.6-x86-64/blender.app/Contents/MacOS/blender
 BLENDER_FILE=../i3_Berlin/Blender/i3\ Berlin.blend
 
 
