@@ -8,12 +8,12 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.3-Assembly-of-the-
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.4-Assembly-of-the-Y-Unit-Mounting-the-Timing-Belt[2.4]: Mounting the Timing Belt +
 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ-Unit[Section 3]: *Assembly of the XZ-Unit.*  +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Section 4]: *Wiring.* +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[Section 5]: *Calibration.* +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ-Unit[3]: *Assembly of the XZ-Unit.*  +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[4]: *Wiring.* +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[5]: *Calibration.* +
   
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Rumba[Cable Lengths Rumba]: *Cable Lengths Table.* +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Ramps_1.4[Cable Lengths Ramps 1.4]: *Cable Lengths Table.* +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Rumba[*Cable Lengths Rumba*]:  +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Ramps_1.4[*Cable Lengths Ramps 1.4 OLD*]: 
 
 
 
