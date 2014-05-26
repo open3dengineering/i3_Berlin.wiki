@@ -4,7 +4,7 @@ You made the main units. After wiring up the Y-Unit you will put them together. 
 We prefer organized wiring over spaghetti. It is important how you put the cables, so have a good look at all the nice 3D renders we made. 
 
 |====
-image:staticmedia/WiringDiagram.svg[width=600]
+image:staticmedia/WiringDiagram.png[width=600]
 |====
 
 file:staticmedia/WiringDiagram.svg[open]
