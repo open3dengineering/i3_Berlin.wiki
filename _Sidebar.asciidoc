@@ -8,8 +8,12 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.3-Assembly-of-the-
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.4-Assembly-of-the-Y-Unit-Mounting-the-Timing-Belt[2.4]: Mounting the Timing Belt +
 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ-Unit[3]: *Assembly of the XZ-Unit.*  +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[4]: *Wiring.* +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ-Unit[*3*]: *Assembly of the XZ-Unit.*  +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.1-Assembly-of-the-XZ-Unit-Mounting-the-X-Axis[3.1]: Mounting the X-Axis +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.2-Assembly-of-the-XZ-Unit-Mounting-the-Z-Axis[3.2]: Mounting the Z-Axis +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.3-Assembly-of-the-XZ-Unit-Mounting-the-Timing-Belt[3.3]: Mounting the Timing Belt +
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[*4*]: *Wiring.* +
 
 * https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.4-Wiring-X-and-Extruder[4.4 X + Extruder]
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[5]: *Calibration.* +
