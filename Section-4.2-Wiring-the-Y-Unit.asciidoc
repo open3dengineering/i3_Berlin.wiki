@@ -53,11 +53,11 @@ image:media/Section_4_0006.png[width=600]
 <<<
 
 |====
-1.2+|image:media/Section_4_0012.png[width=450]|
-image:media/Section_4_0013.png[width=100] +
+1.2+|image:media/Section_4_0012.png[width=250]|
+image:media/Section_4_0013.png[width=200] +
 Y-Endstop connector
 |
-image:media/Section_4_0014.png[width=100] +
+image:media/Section_4_0014.png[width=200] +
 Y-Motor connector
 |====
 
