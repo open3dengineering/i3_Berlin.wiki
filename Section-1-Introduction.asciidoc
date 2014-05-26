@@ -8,7 +8,7 @@ But before we start doing anything we want to explain you the power and principl
 
 It all started with this man: Mr. Adrian Bowyer, professor at the university of Bath in the UK. He felt inspired by a much older idea of the universal constructor, a theoretical machine by the mathematician John von Nuemann just after WW 2. This machine could reproduce itself and look for it´s own raw materials and take care of it´s own transport. Bowyer´s machine didn´t have to be that complicated, if it could only make half of it´s own parts it would already be a breakthrough. 
 
-In the year 2004 he wrote down this idea in his manifesto: “wealth without money”. He called the project RepRap, which stands for self-replicating rapid prototyper. He decided that this project should evolve like nature, which is based on the free multiplication of information. 
+In the year 2004 he wrote down this idea in his manifesto: http://reprap.org/wiki/Wealth_Without_Money[“wealth without money”]. He called the project RepRap, which stands for self-replicating rapid prototyper. He decided that this project should evolve like nature, which is based on the free multiplication of information. 
 
 These ideas inspired many around the globe, but it still took until the year 2008 before the first working RepRap actually became a mother of the next RepRap.  
 
