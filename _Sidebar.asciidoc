@@ -2,7 +2,8 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-1-Introduction[*1*]: *Introduction.* +
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2-Assembly-of-the-Y-Unit[*2*]: *Assembly of the Y-Unit.* +
----
+-------
+
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.1-Assembly-of-the-Y-Unit-Mounting-the-threaded-Rods-and-Power-Supply[2.1]: Mounting the Threaded Rods and Power Supply +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.2-Assembly-of-the-Y-Unit-Mounting-the-Front-and-Back-Plate[2.2]: Mounting the Front- and Back- Plate +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.3-Assembly-of-the-Y-Unit-Mounting-the-Y-Carriage-and-Timing-Belt[2.3]: Mounting Motor and Y-Carriage +
