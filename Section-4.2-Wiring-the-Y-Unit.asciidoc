@@ -1,7 +1,7 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.3-Wiring-the-Z-Unit[Next]
 
 |====
-image:media/Section_4_0005.png[width=700]
+image:media/Section_4_0005.png[width=600]
 |====
 
 * Look for the Y endstop cable, which is 58 centimeters long.
@@ -11,7 +11,7 @@ image:media/Section_4_0005.png[width=700]
 <<<
 
 |====
-image:media/Section_4_0006.png[width=700]
+image:media/Section_4_0006.png[width=600]
 |====
 
 * Search for the Y motor cable, which is 60 centimeters long
@@ -24,7 +24,7 @@ image:media/Section_4_0006.png[width=700]
 <<<
 
 |====
-image:media/Section_4_0007.png[width=700]
+image:media/Section_4_0007.png[width=600]
 |====
 
 * Now is the big moment to join the two units!
@@ -38,7 +38,7 @@ image:media/Section_4_0007.png[width=700]
 <<<
 
 |====
-image:media/Section_4_0008.png[width=700]
+image:media/Section_4_0008.png[width=600]
 |====
 
 * Slide the Y-Carriage to the back
@@ -48,7 +48,7 @@ image:media/Section_4_0008.png[width=700]
 <<<
 
 |====
-image:media/Section_4_0009.png[width=700]
+image:media/Section_4_0009.png[width=600]
 |====
 
 * Close the left hand front nut and the flange nut
