@@ -1,7 +1,7 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Next]
 
 |====
-1.4+|image:media/Section_3_0014.png[width=700]|
+1.4+|image:media/Section_3_0014.png[width=450]|
 image:media/Section_1_0044.png[width=100] +
 2x Belt Guiding Disc
 |
@@ -26,7 +26,7 @@ image:media/Section_1_0042.png[width=100] +
 
 
 |====
-image:media/Section_3_0015.png[width=700]
+image:media/Section_3_0015.png[width=600]
 |====
 
 * Push one end of the timing belt into the teeth of the X-Axis
@@ -37,7 +37,7 @@ image:media/Section_3_0015.png[width=700]
 
 
 |====
-image:media/Section_3_0016.png[width=700]
+image:media/Section_3_0016.png[width=600]
 |====
 
 * Loosen the screws of the X-Motor a little bit, and slide the motor some millimeters in the direction of the X-Carriage.
@@ -48,7 +48,7 @@ image:media/Section_3_0016.png[width=700]
 <<<
 
 |====
-image:media/Section_3_0017.png[width=700]
+image:media/Section_3_0017.png[width=600]
 |====
 
 * Push the remaining end of the timing belt into the X-Teeth. 
@@ -58,7 +58,7 @@ image:media/Section_3_0017.png[width=700]
 <<<
 
 |====
-image:media/Section_3_0016.png[width=700]
+image:media/Section_3_0016.png[width=600]
 |====
 
 * Tighten the timing belt by sliding the motor to the right and fix it again with its screws. 
@@ -70,7 +70,7 @@ image:media/Section_3_0016.png[width=700]
 <<<
 
 |====
-1.5+|image:media/Section_3_0018.png[width=700]|
+1.5+|image:media/Section_3_0018.png[width=450]|
 image:media/Section_1_0074.png[width=100] +
 1x Z-Endstop Holder
 |
