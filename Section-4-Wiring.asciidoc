@@ -7,6 +7,9 @@ We prefer organized wiring over spaghetti. It is important how you put the cable
 image:staticmedia/WiringDiagram.svg[width=600]
 |====
 
+file:staticmedia/WiringDiagram.svg[open]
+
+
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.1-Wiring-the-Power-Supply[Section 4.1]: Wiring the Power Supply +
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.2-Wiring-the-Y-Unit[Section 4.2]: Wiring the Y-Unit +
