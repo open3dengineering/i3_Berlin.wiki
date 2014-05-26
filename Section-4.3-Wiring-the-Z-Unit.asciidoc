@@ -13,7 +13,7 @@ image:media/Section_4_0011.png[width=600]
 <<<
 
 |====
-1.2+|image:media/Section_4_0010.png[width=600]|
+1.2+|image:media/Section_4_0010.png[width=450]|
 image:media/Section_1_0055.png[width=100] +
 1x RUMBA Case Bottom
 |
