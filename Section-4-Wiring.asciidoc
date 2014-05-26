@@ -13,4 +13,6 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.4-Wiring-X-and-Ext
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Rumba[Cable Lengths Rumba]: Allways pick the right cable by checking the lengths.  +
 
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Ramps_1.4[Cable Lengths Ramps 1.4]: Cable lengths in case you would like to use RAMPS electronics, as we did in the past.
+
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[Next Section]
