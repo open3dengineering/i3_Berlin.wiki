@@ -2,13 +2,13 @@
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-1-Introduction[Section 1]: *Introduction.* +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2-Assembly-of-the-Y-Unit[Section 2]: *Assembly of the Y-Unit.* +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.1-Assembly-of-the-Y-Unit-Mounting-the-threaded-Rods-and-Power-Supply[Section 2.1]: Mounting the Threaded Rods and Power Supply +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.1-Assembly-of-the-Y-Unit-Mounting-the-threaded-Rods-and-Power-Supply[   Section 2.1]: Mounting the Threaded Rods and Power Supply +
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.2-Assembly-of-the-Y-Unit-Mounting-the-Front-and-Back-Plate[Section 2.2]: Mounting the Front- and Back- Plate +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.2-Assembly-of-the-Y-Unit-Mounting-the-Front-and-Back-Plate[   Section 2.2]: Mounting the Front- and Back- Plate +
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.3-Assembly-of-the-Y-Unit-Mounting-the-Y-Carriage-and-Timing-Belt[Section 2.3]: Mounting Motor and Y-Carriage +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.3-Assembly-of-the-Y-Unit-Mounting-the-Y-Carriage-and-Timing-Belt[   Section 2.3]: Mounting Motor and Y-Carriage +
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.4-Assembly-of-the-Y-Unit-Mounting-the-Timing-Belt[Section 2.4]: Mounting the Timing Belt +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.4-Assembly-of-the-Y-Unit-Mounting-the-Timing-Belt[   Section 2.4]: Mounting the Timing Belt +
 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ-Unit[Section 3]: *Assembly of the XZ-Unit.*  +
