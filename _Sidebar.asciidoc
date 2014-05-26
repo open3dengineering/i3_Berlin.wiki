@@ -2,7 +2,7 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-1-Introduction[*1*]: *Introduction.* +
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2-Assembly-of-the-Y-Unit[*2 Assembly of the Y-Unit*] + 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.1-Assembly-of-the-Y-Unit-Mounting-the-threaded-Rods-and-Power-Supply[2.1]: Threaded Rods and Power Supply +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.1-Assembly-of-the-Y-Unit-Mounting-the-threaded-Rods-and-Power-Supply[2.1]: Threaded Rods & Power Supply +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.2-Assembly-of-the-Y-Unit-Mounting-the-Front-and-Back-Plate[2.2]: Front- and Back- Plate +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.3-Assembly-of-the-Y-Unit-Mounting-the-Y-Carriage-and-Timing-Belt[2.3]: Mounting Motor and Y-Carriage +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.4-Assembly-of-the-Y-Unit-Mounting-the-Timing-Belt[2.4]: Mounting the Timing Belt +
@@ -18,12 +18,12 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.1-Wiring-the-Power
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.2-Wiring-the-Y-Unit[4.2]: Wiring the Y-Unit +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.3-Wiring-the-Z-Unit[4.3]: Wiring the Z-Unit +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.4-Wiring-X-and-Extruder[4.4]: Wiring the X and Extruder +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Rumba[*Cable Lengths Rumba*]  +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Rumba[Cable Lengths Rumba]  +
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[*5 Calibration*] +
   
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Ramps_1.4[*Cable Lengths Ramps 1.4 OLD*] 
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Ramps_1.4[Cable Lengths Ramps 1.4 OLD] 
 
 
 
