@@ -3,7 +3,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.2-Assembly-of-the-
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2-Assembly-of-the-Y-Unit[Section Menu]
 
 |====
-1.5+|image:media/Section_2_0002.png[width=500]|
+1.5+|image:media/Section_2_0002.png[width=450]|
 image:media/Section_1_0079.png[width=100] +
 1x M10 Threaded Rod
 |
