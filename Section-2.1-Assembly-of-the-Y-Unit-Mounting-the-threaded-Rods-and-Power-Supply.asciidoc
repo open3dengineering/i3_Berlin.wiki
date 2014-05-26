@@ -123,7 +123,7 @@ image:media/Section_1_0032.png[width=100] +
 <<< 
 
 |====
-image:media/Section_2_0008.png[width=550]
+image:media/Section_2_0008.png[width=600]
 |====
 
 Great you now completed the first step of the assembly. Go on with the next step.
