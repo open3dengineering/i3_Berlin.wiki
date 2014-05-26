@@ -2,7 +2,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.2-Wiring-the-Y-Uni
 
 
 |====
-1.1+|image:media/Section_4_0002.png[width=700]|
+1.1+|image:media/Section_4_0002.png[width=450]|
 image:media/Section_1_0054.png[width=100] +
 1x Power Supply Cover
 |====
@@ -13,7 +13,7 @@ image:media/Section_1_0054.png[width=100] +
 <<<
 
 |====
-image:media/Section_4_0003.png[width=700]
+image:media/Section_4_0003.png[width=600]
 |====
 
 * Connect the red wires to the 12V+
@@ -28,7 +28,7 @@ image:media/Section_4_0003.png[width=700]
 <<<
 
 |====
-image:media/Section_4_0004.png[width=700]
+image:media/Section_4_0004.png[width=600]
 |====
  
 * Close the lid of the Power Supply
