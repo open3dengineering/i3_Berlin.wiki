@@ -61,7 +61,9 @@ image:media/Section_4_0014.png[width=100] +
 Y-Motor connector
 |====
 
-
+* Lead the cables in the Braided Sleeve neatly through the hole in the Rumba casing.
+* Connect the Y-Endstop to the "Y minus" in the endstop block. The red wire is at the bottom.
+* Connect the Y-Motor to the Y motor Driver. The red wire goes up.
 
 ''''
 <<<
