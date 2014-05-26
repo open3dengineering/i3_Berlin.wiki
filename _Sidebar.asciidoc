@@ -10,14 +10,15 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.4-Assembly-of-the-
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ-Unit[3]: *Assembly of the XZ-Unit.*  +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[4]: *Wiring.* +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[5]: *Calibration.* +
-  
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Rumba[*Cable Lengths Rumba*]:  +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Ramps_1.4[*Cable Lengths Ramps 1.4 OLD*]: 
-
-
-
-
-
 
 * https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.4-Wiring-X-and-Extruder[4.4 X + Extruder]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[5]: *Calibration.* +
+  
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Rumba[*Cable Lengths Rumba*]  +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Ramps_1.4[*Cable Lengths Ramps 1.4 OLD*] 
+
+
+
+
+
+
