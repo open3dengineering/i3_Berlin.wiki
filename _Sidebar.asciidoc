@@ -7,6 +7,14 @@ a,b,c +
 |====
 
 
+[format="csv",width="60%",cols="4"]
+[frame="topbot",grid="none"]
+|======
+1,2,3,4
+a,b,c,d
+A,B,C,D
+|======
+
 |====
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2-Assembly-of-the-Y-Unit[*2*]:,*Assembly of the Y-Unit.* +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.1-Assembly-of-the-Y-Unit-Mounting-the-threaded-Rods-and-Power-Supply[2.1]:,Mounting the Threaded Rods and Power Supply +
