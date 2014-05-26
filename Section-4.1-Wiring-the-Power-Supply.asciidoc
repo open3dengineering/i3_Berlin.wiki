@@ -37,9 +37,41 @@ image:media/Section_4_0004.png[width=600]
 ''''
 <<<
 
+|====
+image:media/Section_4_0007.png[width=600]
+|====
 
+* Now is the big moment to join the two units!
+* It is a good idea to tie the X-Bridge to the top of the XZ plate with some zipties or rope. This prevents that the X-Bridge is falling down all the time.
+* Put the Y-Unit into the XZ Unit.
+* Make sure that all the washers are at the front of the XZ plate
+* Make sure that the left hand nuts are still loose and have ample place for the XZ plate to fit in.
+* Tighten the right hand nut
+ 
+''''
+<<<
 
+|====
+image:media/Section_4_0008.png[width=600]
+|====
 
+* Slide the Y-Carriage to the back
+* Look from the top with one eye to see if the Y-Carriage is parallel to the XZ-Plate
+
+''''
+<<<
+
+|====
+image:media/Section_4_0009.png[width=600]
+|====
+
+* Close the left hand front nut and the flange nut
+* Always keep looking that the XZ-Plate is parallel to the Y-Carriage
+* Tighten the left hand nuts completely and lock it with the rear M10 nut. 
+* Congratulations! It suddenly looks much more like a 3D printer!
+
+''''
+<<<
 
 
  
