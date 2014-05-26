@@ -1,6 +1,7 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[Next Section]
 
-Now everything is put together it all has to be connected to the main controller board some how. We prefer organized wiring over spaghetti. In this section we show step by step which wire goes where. All in nice clear 3D renders. Especially for you, so we hope you like it. 
+You made the main units. After wiring up the Y-Unit you will put them together. While you're at it, just wire everything, including preparing the wiring for the extruder and the heatbed, that you will assemble later. 
+We prefer organized wiring over spaghetti. It is important how you put the cables, so have a good look at all the nice 3D renders we made. 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.1-Wiring-the-Power-Supply[Section 4.1]: Wiring the Power Supply +
 
