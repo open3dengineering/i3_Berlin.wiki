@@ -61,11 +61,11 @@ image:media/Section_4_0018.png[width=600]
 <<<
 
 |====
-1.2+|image:media/Section_4_0019.png[width=250]|
+1.2+|image:media/Section_4_0019.png[width=350]|
 image:media/Section_4_0020.png[width=200] +
 Z-Endstop Connection
 |
-image:media/Section_1_0021.png[width=200] +
+image:media/Section_4_0021.png[width=200] +
 Z-Motor Connection
 |====
 
