@@ -1,5 +1,33 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.4-Wiring-X-and-Extruder[Next]
 
+|====
+1.5+|image:media/Section_4_0015.png[width=450]|
+image:media/Section_1_0006.png[width=100] +
+1x Hall-O Endstop
+|
+image:media/Section_1_0074.png[width=100] +
+1 x Z-Endstop Holder
+|
+image:media/Section_1_0048.png[width=100] +
+1 x Endstop Cover
+|
+image:media/Section_1_0034.png[width=100] +
+2 x 3x10 Torx Screw
+|
+image:media/Section_1_0019.png[width=100] +
+2 x M3x10 Counter Sunk Screw
+|====
+
+* Mount the endstop with its cover to the Z-Endstop Mount with the torx screws.
+* Mount the unit to the back of the aluminium plate with the M3 screws.
+* Put it as far up as possible
+* Connect the Z-Endstop cable to the endstop, which is 67cm long. 
+* Mind the orientation of the connector. The red wire should be on the left. 
+* Apply a piece of 54cm long braided sleeve to the cable. 
+
+''''
+<<<
+
 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.4-Wiring-X-and-Extruder[Next]
