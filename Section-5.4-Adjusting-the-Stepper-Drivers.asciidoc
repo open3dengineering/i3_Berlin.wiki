@@ -1,59 +1,5 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.5-Calibrating-the-Print-Platform[Next]
 
-|====
-image:media/0136.png[width=700]
-|====
 
-* Take the ceramic screwdriver that came with your RAMPS. This screwdriver is meant to adjust the stepper motor drivers, and NOT to fix screws. 
-* On all stepper motor drivers (brand name: Polulu) you see a very small potentiometer. This sets the amount of power that the motors receive. Too much power make the stepper driver and/or the motor to hot and too loud. Not enough power leads to incorrect movements. Time to set the stepper drivers just right. 
-* **Important Note 1:** The potentiometers are like the volume on your stereo. Turn clockwise is more power, turn left, or counter-clockwise is to close the power. 
-* **Important Note 2:** The potentiometers are very fragile and can only turn about 350°. If it is closed, it is closed. Do not impose any force other than the gentle movement of your finger tips holding the ceramic screwdriver. 
-* **Important Note 3:** Never set the potentiometer at the power higher than 30% of the total 350° revolution. So not more than 100°, or not more than 18 minutes.
-* First you (gently) close all potentiometers counter clockwise, until the anvil. 
-
-<<<
-
-* Download and install Repetier-Host from repetier.com
-* There are some issues in Windows and Linux, check the trouble shoot section for more info. 
-* Connect the USB cable to your computer.
-* If you bought your kit at laydrop.com the firmware is already preloaded. If you bought it somewhere else you need to upload the Marlin firmware from this github. Read the ReadMe. You will need to download Arduino. 
-* Start Repetier
-* Go to "Printer Settings"
-* Set baud rate to 250000
-* Set the port:
-** In Windows the port is one of the listed com ports
-** In OSX it is the tty.usbserial followed by a number. 
-** In Linux it is the ttyACM0
- 
-* Double check if you connected the power cables correctly and put the power plug into the power socket for the first time. 
-* Connect to the printer with the top left "connect button"
-* If the button turns green and you see temperature readings at the bottom: you are connected. 
-
-<<<
-
-|====
-image:media/0136.png[width=700]
-|====
-
-* Now you will set the correct power for all stepper motors. 
-* In the manual control panel click the X-Home button. 
-* The x-motion will most probably won't do anything else than some humming, because you turn the power to zero. 
-* Click the X-Home button again and slowly open the potentiometer of the X-Stepper driver until it start moving.
-* If the X moves away from the endstop, you wrongly connected the X-motor. Just turn the connector around and try again.  
-* Note that the firmware will stop the homing movement after about 10 seconds when it doesn't read an endstop. 
-* Ride the X up and down, just for fun and testing and give it 5 minutes more power, if you imagine the potentiometer to be clock. 
-* Do the same for the Y axis. 
-
-<<<
-
-|====
-image:media/0137.png[width=700]
-|====
-
-* Put the Z Endstop holder at maximum height. And fix it. 
-* Keep your finger at the power button, in case something goes wrong and you need an emergency stop. 
-* Home the Z axis. 
-* Open the power of the Z stepper driver (in clockwise direction) until it start moving. 
-* If the Z endstop does not read the magnet when it is there, immediately turn of the power. Otherwise you might damage your printer. 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.5-Calibrating-the-Print-Platform[Next]
