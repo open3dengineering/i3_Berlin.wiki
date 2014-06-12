@@ -1,7 +1,7 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Adjusting-the-Stepper-Drivers[Next]
 
 |====
-image:media/Section_5_0008.png[width=600]
+|image:media/Section_5_0008.png[width=600]
 |====
 
 Yeah! Finally it is time to build the extruder. The design of the extruder is made to be a dual extruder, but you can also make it a single extruder by leaving out the right hand motor and hotend. 
