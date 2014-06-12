@@ -29,7 +29,7 @@ image:media/Section_1_0019.png[width=100] +
 <<<
 
 |====
-image:media/Section_4_0016.png[width=600]
+|image:media/Section_4_0016.png[width=600]
 |====
 
 * The Z-Motors are serially connected. The cable is made to have two motor connector and one connector that goes on the electronics. 
@@ -40,7 +40,7 @@ image:media/Section_4_0016.png[width=600]
 <<<
 
 |====
-image:media/Section_4_0017.png[width=600]
+|image:media/Section_4_0017.png[width=600]
 |====
 
 * Attach the braided sleeve to the aluminium plate with 4 zipties. 
@@ -51,7 +51,7 @@ image:media/Section_4_0017.png[width=600]
 <<<
 
 |====
-image:media/Section_4_0018.png[width=600]
+|image:media/Section_4_0018.png[width=600]
 |====
 
 * Connect the shorter end of the Z-Motor cable to the other Z-motor and lead the cable through the braided sleeve. 
