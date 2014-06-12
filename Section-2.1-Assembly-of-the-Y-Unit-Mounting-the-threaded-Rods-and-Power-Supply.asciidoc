@@ -50,7 +50,7 @@ image:media/Section_1_0022.png[width=100] +
 <<<
 
 |====
-image:media/Section_2_0004.png[width=600]
+|image:media/Section_2_0004.png[width=600]
 |====
 
 * The power-supply mount is about 18 centimeters from the front side of the rod. 
@@ -123,7 +123,7 @@ image:media/Section_1_0032.png[width=100] +
 <<< 
 
 |====
-image:media/Section_2_0008.png[width=600]
+|image:media/Section_2_0008.png[width=600]
 |====
 
 Great you now completed the first step of the assembly. Go on with the next step.
