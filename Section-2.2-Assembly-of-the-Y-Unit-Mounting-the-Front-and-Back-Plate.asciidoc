@@ -43,7 +43,7 @@ image:media/Section_1_0034.png[width=100] +
 * In the little box of the end-stops you will find 6 little magnets: don't loose them!
 
 |====
-image:media/Section_2_0011.png[width=600]
+|image:media/Section_2_0011.png[width=600]
 |====
 
 The result looks like this
@@ -106,7 +106,7 @@ image:media/Section_1_0033.png[width=100] +
 * The front plate should still be loose now. 
 
 |====
-image:media/Section_2_0016.png[width=600]
+|image:media/Section_2_0016.png[width=600]
 |====
 
 * Fix the front plate by tightening the round nuts. 
@@ -115,7 +115,7 @@ image:media/Section_2_0016.png[width=600]
 <<<
 
 |====
-image:media/Section_2_0017.png[width=600]
+|image:media/Section_2_0017.png[width=600]
 |====
 
 * Tighten the M10 nuts on both sides of both Y-Middle parts
@@ -151,7 +151,7 @@ image:media/Section_1_0033.png[width=100] +
 The result looks like this:
 
 |====
-image:media/Section_2_0019.png[width=600]
+|image:media/Section_2_0019.png[width=600]
 |====
 
 ''''
