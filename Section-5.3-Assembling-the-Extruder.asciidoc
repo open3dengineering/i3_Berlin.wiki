@@ -121,7 +121,7 @@ image:media/Section_1_0021.png[width=100] +
 <<<
 
 |====
-image:media/Section_5_0015.png[width=450]
+|image:media/Section_5_0015.png[width=450]
 |====
 
 * Take a piece of filament and push it into the extruder. 
@@ -139,7 +139,7 @@ image:media/Section_5_0015.png[width=450]
 <<<
 
 |====
-image:media/Section_5_0016.png[width=600]
+|image:media/Section_5_0016.png[width=600]
 |====
 
 * If you can pull out the filament while holding the filament pulley from rotating than you have to do this step. If everything works well you can skip this step.
