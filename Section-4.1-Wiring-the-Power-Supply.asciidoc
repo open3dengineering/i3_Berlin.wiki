@@ -13,7 +13,7 @@ image:media/Section_1_0054.png[width=100] +
 <<<
 
 |====
-image:media/Section_4_0003.png[width=600]
+|image:media/Section_4_0003.png[width=600]
 |====
 
 * Connect the red wires to the 12V+
@@ -28,7 +28,7 @@ image:media/Section_4_0003.png[width=600]
 <<<
 
 |====
-image:media/Section_4_0004.png[width=600]
+|image:media/Section_4_0004.png[width=600]
 |====
  
 * Close the lid of the Power Supply
@@ -38,7 +38,7 @@ image:media/Section_4_0004.png[width=600]
 <<<
 
 |====
-image:media/Section_4_0007.png[width=600]
+|image:media/Section_4_0007.png[width=600]
 |====
 
 * Now is the big moment to join the two units!
@@ -52,7 +52,7 @@ image:media/Section_4_0007.png[width=600]
 <<<
 
 |====
-image:media/Section_4_0008.png[width=600]
+|image:media/Section_4_0008.png[width=600]
 |====
 
 * Slide the Y-Carriage to the back
@@ -62,7 +62,7 @@ image:media/Section_4_0008.png[width=600]
 <<<
 
 |====
-image:media/Section_4_0009.png[width=600]
+|image:media/Section_4_0009.png[width=600]
 |====
 
 * Close the left hand front nut and the flange nut
