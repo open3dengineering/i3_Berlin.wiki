@@ -31,36 +31,11 @@ image:media/Section_1_0042.png[width=100] +
 
 * Push one end of the timing belt into the teeth of the X-Axis
 * Lead the remaining long side through the opening underneath the Teeth.
-
-''''
-<<<
-
-
-|====
-|image:media/Section_3_0016.png[width=600]
-|====
-
 * Loosen the screws of the X-Motor a little bit, and slide the motor some millimeters in the direction of the X-Carriage.
 * Lead the timing belt over the motor pulley 
 * Lead it back into the direction of the X-Carriage.
-
-''''
-<<<
-
-|====
-|image:media/Section_3_0017.png[width=600]
-|====
-
 * Push the remaining end of the timing belt into the X-Teeth. 
 * Set the tension not too tight.
-
-''''
-<<<
-
-|====
-|image:media/Section_3_0016.png[width=600]
-|====
-
 * Tighten the timing belt by sliding the motor to the right and fix it again with its screws. 
 ** If the belt moves up and down a little when you move the X-Carriage the belt is too loose
 ** If the belt makes sound like a guitar string, it is too tight.
@@ -70,7 +45,7 @@ image:media/Section_1_0042.png[width=100] +
 <<<
 
 |====
-1.5+|image:media/Section_3_0018.png[width=450]|
+1.5+|image:media/Section_3_0016.png[width=450]|
 image:media/Section_1_0074.png[width=100] +
 1x Z-Endstop Holder
 |
@@ -89,5 +64,12 @@ image:media/Section_1_0034.png[width=100] +
 
 * Mount the end-stop and with its cover onto the Z-Endstop holder with the Torx screws.
 * Mount the Z-Endstop assembly onto the backside of the aluminium frame in the most upper position. 
+* Mount the Z-Endstop in the upper position as shown below. 
+
+|====
+image:media/Section_3_0017.png[width=600]
+|====
+
+
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Next]
