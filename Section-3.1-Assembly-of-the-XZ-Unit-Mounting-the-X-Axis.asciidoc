@@ -54,6 +54,8 @@ image:media/Section_1_0035.png[width=100] +
 2x Torx 3x16
 |====
 
+* Mount the ACME nut to the Motor Unit 
+
 ''''
 <<<
 
