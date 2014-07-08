@@ -90,7 +90,7 @@ image:media/Section_1_0027.png[width=100] +
 <<<
 
 |====
-1.5+|image:media/Section_3_0007.png[width=450]|
+1.6+|image:media/Section_3_0007.png[width=450]|
 image:media/Section_1_0059.png[width=100] +
 1x X-Idler
 |
