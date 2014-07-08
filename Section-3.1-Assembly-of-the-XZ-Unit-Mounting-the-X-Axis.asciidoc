@@ -163,7 +163,7 @@ image:media/Section_1_0041.png[width=100] +
 <<<
 
 |====
-1.2+|image:media/Section_3_0009.png[width=450]|
+1.2+|image:media/Section_3_0010.png[width=450]|
 image:media/Section_1_0080.png[width=100] +
 1x 8mm x 425 Smooth Rod
 |
