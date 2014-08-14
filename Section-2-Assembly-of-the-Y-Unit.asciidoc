@@ -14,7 +14,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.2-Assembly-of-the-
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.3-Assembly-of-the-Y-Unit-Mounting-the-Y-Carriage-and-Timing-Belt[Section 2.3]: Mounting Motor and Y-Carriage +
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.4-Assembly-of-the-Y-Unit-Mounting-the-Timing-Belt[Section 2.4]: Mounting the Timing Belt +
+
 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ-Unit[Next Section]
