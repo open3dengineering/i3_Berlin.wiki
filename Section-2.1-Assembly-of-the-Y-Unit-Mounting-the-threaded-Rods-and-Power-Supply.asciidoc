@@ -111,10 +111,28 @@ image:media/Section_1_0026.png[width=100] +
 <<<
 
 |====
-1.2+|image:media/Section_2_0007.png[width=450]|
+1.4+|image:media/Section_2_0007.png[width=450]|
 image:media/Section_1_0066.png[width=100] +
 1x Y-Front Right
 |
+image:media/Section_1_0001.png[width=100] +
+1x 624 Bearing
+|
+image:media/Section_1_0036.png[width=100] +
+1x 4hx16 Dowel
+|
+image:media/Section_1_0044.png[width=100] +
+2x Belt Guiding Disk
+|====
+
+* Put the bearing with the two belt guiding discs into the slot of the front right Y-Corner. 
+* Make sure the little notch of the discs is on the inside and the shiny side is point outwards. 
+* Slide in the dowel to fix the assembly. 
+
+<<<
+
+|====
+1.1+|image:media/Section_2_0008.png[width=450]|
 image:media/Section_1_0032.png[width=100] +
 4x M4x10 
 |====
@@ -126,7 +144,7 @@ image:media/Section_1_0032.png[width=100] +
 <<< 
 
 |====
-|image:media/Section_2_0008.png[width=600]
+|image:media/Section_2_0009.png[width=600]
 |====
 
 Great you now completed the first step of the assembly. Go on with the next step.
