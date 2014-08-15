@@ -88,8 +88,7 @@ image:media/Section_1_0103.png[width=100] +
 |====
 
 * Pull the power cable through the hole on the left of the Power Connector Cover
-* Open the mounting hole of the Power Connector Cover by pushing through the support layer with a 2.5mm Allen Wrench.
-* Mount the Power Connector Cover, make sure that the ring of the ground leech is touching the aluminium plate.
+* Mount the Power Connector Cover, make sure that the ring of the ground leech is touching the aluminium plate, with the teethed washer underneath.
 
 ''''
 <<<
