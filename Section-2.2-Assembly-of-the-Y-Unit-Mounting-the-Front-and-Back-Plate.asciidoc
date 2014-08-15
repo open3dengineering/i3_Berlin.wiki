@@ -76,17 +76,19 @@ image:media/Section_1_0011.png[width=100] +
 <<<
 
 |====
-1.2+|image:media/Section_2_0014.png[width=450]|
+1.3+|image:media/Section_2_0014.png[width=450]|
 image:media/Section_1_0053.png[width=100] +
 1x Power Connector Cover
 |
-image:media/Section_1_0029.png[width=100] +
-1x M3x16 Cylinder Screw
+image:media/Section_1_0035.png[width=100] +
+1x Torx 3x16 Screw
+|
+image:media/Section_1_0103.png[width=100] +
+1x M3 Teethed Washer
 |====
 
 * Pull the power cable through the hole on the left of the Power Connector Cover
-* Open the mounting hole of the Power Connector Cover by pushing through the support layer with a 2.5mm Allen Wrench.
-* Mount the Power Connector Cover, make sure that the ring of the ground leech is touching the aluminium plate.
+* Mount the Power Connector Cover, make sure that the ring of the ground leech is touching the aluminium plate, with the teethed washer underneath.
 
 ''''
 <<<
