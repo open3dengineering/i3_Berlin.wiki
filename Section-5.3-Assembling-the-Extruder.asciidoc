@@ -1,70 +1,90 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Adjusting-the-Stepper-Drivers[Next]
 
 |====
-|image:media/Section_5_0008.png[width=600]
+|image:media/Section_5_0019.png[width=600]
 |====
 
-Yeah! Finally it is time to build the extruder. The design of the extruder is made to be a dual extruder, but you can also make it a single extruder by leaving out the right hand motor and hotend. 
+Finally it is time to build the extruder. The design of the extruder is made to be a dual extruder, but you can also make it a single extruder by leaving out the right hand motor and hotend. 
+
+''''
+<<<
+
+|====
+1.3+|image:media/Section_5_0008.png[width=450]|
+image:media/Section_1_0017.png[width=100] +
+1x Nema 17
+|
+image:media/Section_1_0099.png[width=100] +
+1x Filament Pulley
+|
+image:media/Section_1_0104.png[width=100] +
+1x M3x3 Set Screw
+|====
+
+* Turn the set screw into the filament pulley
+* Fix the filament pulley onto the motor shaft
+* Make sure that: 
+** The screw is on the front
+** The screw touches the flat side of the motor shaft
+** The front of the pulley and the motor shaft are flush
+* For a dual extruder, prepare two motors
 
 ''''
 <<<
 
 |====
 1.3+|image:media/Section_5_0009.png[width=450]|
+image:media/Section_1_0014.png[width=100] +
+1x Extruder Base Plate
+|
 image:media/Section_1_0049.png[width=100] +
 1x Extruder Fan Holder
 |
-image:media/Section_1_0021.png[width=100] +
-2x M3 x 20 Counter Sunk
-|
-image:media/Section_1_0026.png[width=100] +
-2x M3 Lock Nut
+image:media/Section_1_0020.png[width=100] +
+2x M3x12 Counter Sunk
 |====
 
-* Press the nuts into the slots of the Fan Holder
-* Mount the radial fan with the 2 screws
+* Mount both motors onto the fan holder and base plate
+* Make sure the motors are straight and tighten the screws well
+
+! It is best to use a Torx 8 screwdriver bit for the counter sunk screws
 
 ''''
 <<<
 
 |====
 1.3+|image:media/Section_5_0010.png[width=450]|
-image:media/Section_1_0014.png[width=100] +
-1x Extruder Base Plate
+image:media/Section_1_0100.png[width=100] +
+1x Extruder Center Left
 |
-image:media/Section_1_0017.png[width=100] +
-1x Nema 17 Stepper Motor
+image:media/Section_1_0105.png[width=100] +
+1x Extruder Center Right
 |
-image:media/Section_1_0020.png[width=100] +
-3x M3x12 Counter Sunk
+image:media/Section_1_0029.png[width=100] +
+4x M3x20 Screw
 |====
 
-* Mount the filament pulley onto the motor shaft. The end of the motor shaft and the end of the pulley are in-line.
-* Mount the motor and the aluminium plate onto the Fan Holder with the three screws.
+* Make sure the filament path is free. Test it with a piece of filament.
+* Put the plastic parts onto the assembly, but do not tighten the screws yet
+* For single extruder put the right plastic part later, and fix it with the aluminium plate
 
 ''''
 <<<
 
 |====
-1.2+|image:media/Section_5_0011.png[width=450]|
-image:media/Section_1_0017.png[width=100] +
-1x Nema 17 Stepper Motor
-|
-image:media/Section_1_0020.png[width=100] +
-3x M3x12 Counter Sunk
+1.1+|image:media/Section_5_0011.png[width=450]|
+image:media/Section_1_0106.png[width=100] +
+2x Extruder Spring
 |====
 
-* If you have a dual extruder also make this on the right side.
-* From now on. If you have a single extruder only apply the left side of the assembly.
+* Slide the extruder spings behind the plastic part. 
+* Push them all the way in, with the aid of the other extruder springs.
 
 ''''
 <<<
 
 |====
-1.3+|image:media/Section_5_0012.png[width=450]|
-Sorry, no image +
-1x Extruder Center piece
-|
+1.2+|image:media/Section_5_0012.png[width=450]|
 image:media/Section_1_0001.png[width=100] +
 2x 624ZZ Bearing
 |
@@ -72,103 +92,139 @@ image:media/Section_1_0036.png[width=100] +
 2x 4h8 Dowel
 |====
 
-* Place the extruder center piece onto the aluminium plate
-* Slide the dowels through the bearings
-* Place them into their holes.
+* Put the dowel through the bearing
+* Place into the slot hole of the aluminium base plate
+* Repeat for dual extruder
 
 ''''
 <<<
 
 |====
-1.3+|image:media/Section_5_0013.png[width=450]|
-image:media/Section_1_0051.png[width=100] +
-1x Fan Holder Left
+1.5+|image:media/Section_5_0013.png[width=450]|
+image:media/Section_1_0106.png[width=100] +
+2x Extruder Spring
 |
-image:media/Section_1_0052.png[width=100] +
-1x Fan Holder Right
+image:media/Section_1_0093.png[width=100] +
+1x Radial Fan
+|
+image:media/Section_1_0092.png[width=100] +
+2x 30mm Fan
+|
+image:media/Section_1_0107.png[width=100] +
+2x E3D Fan Duct
 |
 image:media/Section_1_0035.png[width=100] +
 8x Torx 3 x 16 Screw
 |====
 
-* Mount the left fan onto the holder
-* Mount the right fan onto the holder with the front two screws
-* Mount the right fan onto the unit with the rear holes
-* Put the hot-ends(s) into the aluminium
-* Guide the cables nicely through the canal in the middle of the plastic extruder center piece.
+* Slide the remaining two extruder springs behind the heads of the M3x20 screws
+* Tighten the screws
+** Make sure the bearing can still turn. If not reduce the pressure on the screws.
+** The ball bearing is (almost) touching the filament pulley
+** Feeding a piece of filament into the filament path bends the springs and firmly pushes the filament onto the filament pulley, causing the teeth of the pulley to leave imprints on the plastic filament. 
+* Slide the radial fan into the designated slots of the extruder fanholder part
+** Lead the wire through the cable channel
+* Mount the fan ducts onto the fans
+* Mount the fans onto the extruder fanholder
+** Make sure the wires for the fans are soldered so the fans are powered with 1 connector
+** Lead the cables through the cable channel
 
 ''''
 <<<
 
 |====
-1.3+|image:media/Section_5_0014.png[width=450]|
-image:media/Section_1_0015.png[width=100] +
-1x Extruder Front Left
+1.4+|image:media/Section_5_0014.png[width=450]|
+image:media/Section_1_0098.png[width=100] +
+2x E3D Cooler Body
 |
-image:media/Section_1_0016.png[width=100] +
-1x Extruder Front Right
+image:media/Section_1_0096.png[width=100] +
+2x E3D Heat Break
 |
-image:media/Section_1_0021.png[width=100] +
-6x M3 x 20 Counter Sunk
+image:media/Section_1_0097.png[width=100] +
+2x E3D Heater Block
+|
+image:media/Section_1_0095.png[width=100] +
+2x E3D Nozzle
 |====
 
-* Mount the Left Front aluminium part with the two screws.
-* Mount the Right Front aluminium, also if you have a single extruder
-** Make sure that all cables are nicely in the canal and that no wire is in between the plastic an the aluminium part.
-** Put the right hot-end as high as possible. This is adjustable some millimeters, but we will adjust it later. For now put it all the way up. 
+* Screw the Heatbreak and the nozzle into the Heater Block
+** Handtight is well enough
+* Screw the cooler body onto the Heatbreak
+** Make it tight, but only hand tight
+** Understand that the heat has a very thin 'neck' which can be damaged with a too high force
 
 ''''
 <<<
 
 |====
-|image:media/Section_5_0015.png[width=450]
+|image:media/Section_5_0015.png[width=600]
 |====
 
-* Take a piece of filament and push it into the extruder. 
-* Check if it can move freely all the way to the end. 
-** Note: some friction of the motor is allowed. If you want to be really sure you can temporarily take of the filament pulley. 
-** If the filament pulley has difficulties to turn, the set screw is too long. 
-* Now hold the filament pulley with your finger in a way that it cannot rotate
-* Pull the filament firmly. 
-* Two things can happen:
-** 1. It is near to impossible to pull the filament out. Good! This will be in most of the cases. 
-** 2. The filament can be pull out. Bad news, you have to do some extra work. We apologize for that.
-* Test this on both sides if you have a dual extruder.
+* Adjust the nozzle in such a way that there is just a couple of tenths of a millimeter between the heater block and the head of the nozzle.
+** The neck of the heat break should be more or less flush with the top of the heater block
+** Everything is fixed, but only hand tight
+** Later the nozzle will be fixed while the hotend is heated to 300°C. This is to make sure the nozzle is press fit to the heat break
+** Fixing the nozzle like this also reduces mechanical load on the heat break while fixing the nozzle
 
 ''''
 <<<
 
 |====
-|image:media/Section_5_0016.png[width=600]
+1.1+|image:media/Section_5_0016.png[width=450]|
+image:media/Section_1_0094.png[width=100] +
+2x Thermistor
 |====
 
-* If you can pull out the filament while holding the filament pulley from rotating than you have to do this step. If everything works well you can skip this step.
-* Unmount the extruder until you are back at the point where you can unmount the motor(s)
-* Unmount the motor and put two M3 washer on top of the motor. 
-* Mount everything back again.
-* The filament pulley should be mounted a tiny bit more to the front now. 
-* Test if the filament wheel grips
-* This is the only annoying part of the extruder, look forward to a worry-free extruder future.
+* Put a piece of heat resistant insulation on both legs of the thermistor
+** Leave about 5mm of blank metal for connection
 
 ''''
 <<<
 
 |====
 1.2+|image:media/Section_5_0017.png[width=450]|
-image:media/Section_1_0050.png[width=100] +
-1x Extruder Cooling Duct
+image:media/Section_1_0091.png[width=100] +
+2x Heat Cartridge
 |
-image:media/Section_1_0031.png[width=100] +
-2x M3x40 Cylinder Screw
+image:media/Section_1_0104.png[width=100] +
+2x M3 Set Screw
 |====
 
-* Slide the cooling duct into the air outlet of the radial fan
-* Put the entire extruder onto the X-Carriage
-** Make sure that the notch on the X-Carriage falls into the cavity of the cooling duct
-* Mount it with the 2 screws.
+* Slide the heat cartridge into the hole of the heater block
+** The left side of the cartridge should be flush with the heater block
+** Gently fix it with the set screw
+** In a dual set up the cartridges are mirrored. Use the picture of the next step as a reference
+* Slide the thermistor into the little hole
+** Make sure the thermistor is (more or less) in the middle 
+** Bend the leads so it cannot slide
+** Bend the leads together so you can connect it later with a connector. 
 
 ''''
 <<<
+
+|====
+1.3+|image:media/Section_5_0018.png[width=450]|
+image:media/Section_1_0015.png[width=100] +
+1x Extruder Front Plate L
+|
+image:media/Section_1_0016.png[width=100] +
+1x Extruder Front Plate R
+|
+image:media/Section_1_0021.png[width=100] +
+3x M3x20 Counter Sunk
+|====
+
+* Put the hotends onto the extruder base plate
+* Connect the thermistors. Polarity is not important
+* Lead the wires through the wire channel
+* Lead the wires of the heat cartridges through the wire channel
+* Fix the hotends with the aluminium front-plates
+** The right hotend can slide some millimeters in it slot.
+** Mount it as far up as possible. The exact height will be adjusted later. 
+
+
+
+
 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Adjusting-the-Stepper-Drivers[Next]
