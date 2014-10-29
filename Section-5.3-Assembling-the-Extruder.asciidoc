@@ -223,6 +223,20 @@ image:media/Section_1_0021.png[width=100] +
 ** Mount it as far up as possible. The exact height will be adjusted later. 
 
 
+''''
+<<<
+
+|====
+1.3+|image:media/Section_5_0021.png[width=450]|
+image:media/Section_1_0015.png[width=100] +
+1x Extruder Front Plate L
+|
+image:media/Section_1_0016.png[width=100] +
+1x Extruder Front Plate R
+|
+image:media/Section_1_0021.png[width=100] +
+3x M3x20 Counter Sunk
+|====
 
 
 
