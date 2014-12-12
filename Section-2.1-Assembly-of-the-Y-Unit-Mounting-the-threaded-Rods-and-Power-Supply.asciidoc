@@ -88,7 +88,7 @@ image:media/Section_1_0022.png[width=100] +
 <<<
 
 |====
-1.5+|image:media/Section_2_0006.png[width=450]|
+1.4+|image:media/Section_2_0006.png[width=450]|
 image:media/Section_1_0065.png[width=100] +
 1x Y-Front Left
 |
@@ -98,15 +98,16 @@ image:media/Section_1_0067.png[width=100] +
 image:media/Section_1_0029.png[width=100] +
 1x M3x16 Cylinder Screw
 |
-image:media/Section_1_0027.png[width=100] +
-1x M3 Washer
-|
 image:media/Section_1_0026.png[width=100] +
 1x M3 Locknut
 |====
 
-* Push the M3 Locknut into the slot of the Y-Front Left plastic part. 
-* Mount the height adjuster with the M3x16 screw with a washer under the head of the screw.
+* Turn the nut for about 5mm onto the screw
+* Put the Y-Height Adjuster into the Y-FrontLeft part
+* Push the screw and nut into the slots of the plastic parts
+** Make sure the hexagon of the screw is reachable through the hole in the Height adjuster
+** Later this assembly will enable you to adjust the height of the smooth rod
+
 
 <<<
 
