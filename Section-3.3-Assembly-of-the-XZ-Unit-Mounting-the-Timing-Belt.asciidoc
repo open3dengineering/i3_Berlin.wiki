@@ -45,29 +45,37 @@ image:media/Section_1_0042.png[width=100] +
 <<<
 
 |====
-1.5+|image:media/Section_3_0016.png[width=450]|
+1.7+|image:media/Section_3_0017.png[width=450]|
 image:media/Section_1_0074.png[width=100] +
 1x Z-Endstop Holder
 |
-image:media/Section_1_0048.png[width=100] +
-1x Endstop Cover
+image:media/Section_1_0108.png[width=100] +
+1x Endstop Cover Top
+|
+image:media/Section_1_0109.png[width=100] +
+1x Endstop Cover Rim
 |
 image:media/Section_1_0006.png[width=100] +
 1x Hall-O Endstop
 |
-image:media/Section_1_0019.png[width=100] +
-2x M3x10 Counter Sunk Screw
-|
 image:media/Section_1_0034.png[width=100] +
 2x Torx 3x10 Screw
+|
+image:media/Section_1_0028.png[width=100] +
+2x M3x10 Screw
+|
+image:media/Section_1_0027.png[width=100] +
+2x M3 Washer
+
 |====
 
 * Mount the end-stop and with its cover onto the Z-Endstop holder with the Torx screws.
+** Be carefull to not tighten the screws too much.
 * Mount the Z-Endstop assembly onto the backside of the aluminium frame in the most upper position. 
 * Mount the Z-Endstop in the upper position as shown below. 
 
 |====
-image:media/Section_3_0017.png[width=600]
+image:media/Section_3_0018.png[width=600]
 |====
 
 
