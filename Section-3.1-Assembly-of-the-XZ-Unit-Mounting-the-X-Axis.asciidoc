@@ -34,7 +34,6 @@ image:media/Section_1_0080.png[width=100] +
 
 |====
 1.4+|image:media/Section_3_0003.png[width=450]|
-
 image:media/Section_1_0006.png[width=100] +
 1x Hall-O Endstop
 |
