@@ -74,10 +74,10 @@ image:media/Section_1_0018.png[width=100] +
 |====
 1.2+|image:media/Section_3_0006.png[width=450]|
 image:media/Section_1_0028.png[width=100] +
-4x M3x10 Cylinder Screw
+3x M3x10 Cylinder Screw
 |
 image:media/Section_1_0027.png[width=100] +
-4x M3 Washer
+3x M3 Washer
 |====
 
 * Mount the motor onto the X-Motor holder.
