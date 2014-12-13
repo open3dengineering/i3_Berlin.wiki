@@ -16,6 +16,7 @@ image:media/Section_1_0019.png[width=100] +
 |====
 
 * Mount the motors onto the holders
+** It's best to use a T8 screw driver. The hexagon might get round if you use an allen key.
 * Make sure the connector of the motor is at the back.
 
 
@@ -42,7 +43,7 @@ image:media/Section_1_0034.png[width=100] +
 <<<
 
 |====
-1.4+|image:media/Section_3_0013.png[width=450]|
+1.5+|image:media/Section_3_0013.png[width=450]|
 image:media/Section_1_0076.png[width=100] +
 1x Z-Top Left
 |
@@ -53,17 +54,32 @@ image:media/Section_1_0080.png[width=100] +
 2x 8x320mm Smooth Rod
 |
 image:media/Section_1_0034.png[width=100] +
-4x Torx 3x10 Screw
+2x Torx 3x10 Screw
+|
+image:media/Section_1_0035.png[width=100] +
+2x Torx 3x16 Screw
+
 |====
 
+* Put double sided tape on the shiny side of the Z Motor Covers
+* Stick them onto the Z-Motor Holders
 * Slide the smooth rods throught the linear bearings on both sides of the X-Bridge.
 * Place the X-Bridge onto the XZ Plate. Mind that the little hook on the X-Idler holder will be on the back side of the aliminium plate. 
 * Push the smooth rods into the Z-Motor holders
 * Carefully turn the ACME rods into the Nuts.
-* Push the Z-Top parts onto the smooth rods
-* Mount the top parts with the Torx screws. 
+* Put double sided tape on the shiny side of the X-Motor Cover and the X-Idler cover. Stick them onto the corresponding parts. The matt side should be visible. 
+* Push the Z-Top parts onto the smooth rods.
+** Mind that the shiny side of the printed parts in on the top. 
+* Mount the top parts with the Torx screws. The long screws are in the outer holes.
+* Put double sided tape on the shiny side of the Z-Top part covers and stick them onto the parts.
 
 ''''
 <<<
+
+|====
+image:media/Section_3_0014.png[width=450]
+|====
+
+* This is how the result looks like
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.3-Assembly-of-the-XZ-Unit-Mounting-the-Timing-Belt[Next]
