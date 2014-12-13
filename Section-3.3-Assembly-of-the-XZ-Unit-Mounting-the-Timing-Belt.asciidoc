@@ -1,7 +1,7 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Next]
 
 |====
-1.4+|image:media/Section_3_0014.png[width=450]|
+1.4+|image:media/Section_3_0015.png[width=450]|
 image:media/Section_1_0044.png[width=100] +
 2x Belt Guiding Disc
 |
@@ -26,7 +26,7 @@ image:media/Section_1_0042.png[width=100] +
 
 
 |====
-|image:media/Section_3_0015.png[width=600]
+|image:media/Section_3_0016.png[width=600]
 |====
 
 * Push one end of the timing belt into the teeth of the X-Axis
