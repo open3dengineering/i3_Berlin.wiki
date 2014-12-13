@@ -1,7 +1,7 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.2-Assembly-of-the-XZ-Unit-Mounting-the-Z-Axis[Next]
 
 |====
-1.5+|image:media/Section_3_0002.png[width=450]|
+1.6+|image:media/Section_3_0002.png[width=450]|
 image:media/Section_1_0060.png[width=100] +
 1x X-Motor
 |
@@ -10,6 +10,9 @@ image:media/Section_1_0061.png[width=100] +
 |
 image:media/Section_1_0002.png[width=100] +
 2x LM8UU Linear Bearing
+|
+image:media/Section_1_0102.png[width=100] +
+1x ACME Nut
 |
 image:media/Section_1_0035.png[width=100] +
 2x Torx 3x16 Screw
@@ -20,6 +23,8 @@ image:media/Section_1_0080.png[width=100] +
 
 * Put the linear bearings onto a smooth rod
 * Put the bearings and the rod into the bearing slots of the X-Motor
+* Put the ACME Nut into the slot of the X-Motor Holder
+** You can find the ACME Nut on the threaded rod of your linear stepper motor
 * Place the Bearing Holder
 * Fix the Bearing Holder with the two Torx screws.
 * Remove the smooth rod
@@ -28,12 +33,16 @@ image:media/Section_1_0080.png[width=100] +
 <<<
 
 |====
-1.3+|image:media/Section_3_0003.png[width=450]|
-image:media/Section_1_0048.png[width=100] +
-1x Endstop Cover
-|
+1.4+|image:media/Section_3_0003.png[width=450]|
+
 image:media/Section_1_0006.png[width=100] +
 1x Hall-O Endstop
+|
+image:media/Section_1_0108.png[width=100] +
+1x Endstop Cover Top
+|
+image:media/Section_1_0109.png[width=100] +
+1x Endstop Cover Rim
 |
 image:media/Section_1_0034.png[width=100] +
 2x Torx 3x10 Screw
@@ -42,19 +51,7 @@ image:media/Section_1_0034.png[width=100] +
 * Mount the endstop with its cover onto the X-Motor assembly. 
 * Don't make the screws too tight.
 
-''''
-<<<
 
-|====
-1.2+|image:media/Section_3_0004.png[width=450]|
-image:media/Section_1_0102.png[width=100] +
-1x ACME Nut
-|
-image:media/Section_1_0035.png[width=100] +
-2x Torx 3x16
-|====
-
-* Mount the ACME nut to the Motor Unit 
 
 ''''
 <<<
@@ -104,7 +101,7 @@ image:media/Section_1_0102.png[width=100] +
 1x ACME Nut
 |
 image:media/Section_1_0035.png[width=100] +
-4x Torx 3x16 Screw
+2x Torx 3x16 Screw
 |
 image:media/Section_1_0080.png[width=100] +
 1x 8mm Smooth Rod
@@ -112,6 +109,7 @@ image:media/Section_1_0080.png[width=100] +
 
 * Put the linear bearings onto a smooth rod
 * Put the linear bearings with the smooth rod into the pocket for the bearings
+* Put the ACME Nut
 * Place the bearing holder
 * Fix it with two M3x16 Torx screws
 * Remove the rod
@@ -121,23 +119,21 @@ image:media/Section_1_0080.png[width=100] +
 <<<
 
 |====
-1.4+|image:media/Section_3_0008.png[width=450]|
+1.3+|image:media/Section_3_0008.png[width=450]|
 image:media/Section_1_0058.png[width=100] +
 1x X-Carriage
 |
 image:media/Section_1_0063.png[width=100] +
 1x X-Teeth
 |
-image:media/Section_1_0028.png[width=100] +
-2x M3x10 Cylinder Screw
-|
-image:media/Section_1_0026.png[width=100] +
-2x M3 Locknut
+image:media/Section_1_0034.png[width=100] +
+2x Torx 3x10 Screws
 |====
 
-* Press the M3 nuts into their slots of the X-Carriage
-* Slide in the X-Teeth
-* Fix the X-Teeth with the two M3 screws.
+* Pierce the holes in the X-Carriage.
+** The hole is closed of with one print layer for good print results. You can easily pierce it by pushing with a small allen key or screw driver from the other side. 
+* Slide the X-Teeth into position
+* Fix the teeth with the screws. 
 
 ''''
 <<<
@@ -157,6 +153,7 @@ image:media/Section_1_0041.png[width=100] +
 * Place the upper two bearings into their slots
 * Slide a smooth rod through the bearings
 * Mount the upper two bearings with a ziptie. Mind the orientation of the head. 
+** If you don't have a big ziptie, fix it with TWO small zipties for better stability.
 * Remove the smooth rod
 * Push in the lower linear bearing
 * Mount it with a ziptie. 
@@ -167,18 +164,18 @@ image:media/Section_1_0041.png[width=100] +
 |====
 1.2+|image:media/Section_3_0010.png[width=450]|
 image:media/Section_1_0080.png[width=100] +
-1x 8mm x 425 Smooth Rod
+1x 8mm x 400 Smooth Rod
 |
 image:media/Section_1_0080.png[width=100] +
 1x 8mm x 343 Smooth Rod
 |====
 
 * Slide the long smooth rod into the upper hole of the X-Motor holder
-* Make sure it reaches to the end. You can see this through the little rectangular hole in the top of the X-Motor holder
+* Make sure it reaches to the end. 
 * Slide the short smooth rod in the the X-Motor holder
-* Slide the X-Carriage assembly onto the rods. Mind the orientation
+* Slide the X-Carriage assembly onto the rods. Mind the orientation!
 * Slide the X-Idler onto the smooth rods. Again make sure that they reach until the end of the hole.
-* If it is too hard to push the smooth rods into the plastic parts you should (carefully!) clean the hole with an 8mm drill. If you are attending the workshop it is best to ask your teacher to do it for you.
+
 
 ''''
 <<<
