@@ -16,12 +16,15 @@ for index in `seq 1 ${#section[*]}`
 do
 
     SECTION_NAME=${section[$index]%.tmp}
-
+    
+    # get next section
     SECTION_NEXT=${section[$((index+1))]%.tmp}
-    SECTION_NEXT=${SECTION_NEXT#${WORKING_DIR:0}\/}
+    SECTION_NEXT=${SECTION_NEXT#${WORKING_DIR:0}\/}            # remove leading directory
+    SECTION_NEXT=$(tr [A-Z] [a-z] <<< "$SECTION_NEXT")         # convert to lower case
 
     SECTION_PREV=${section[$((index-1))]%.tmp}
     SECTION_PREV=${SECTION_PREV#${WORKING_DIR:0}\/}
+    SECTION_PREV=$(tr [A-Z] [a-z] <<< "$SECTION_PREV")
 
     SLUG=${SECTION_NAME#${WORKING_DIR:0}\/}
     TITLE=${SLUG//-/ }
@@ -34,8 +37,8 @@ Tags:        [ "manual", "i3-berlin" ]
 date:        "$(date +%Y-%m-%d)"
 Authors:     "Bram de Vries"
 Slug:        "$SLUG"
-Prev:        "/manual/$SECTION_PREV"
-Next:        "/manual/$SECTION_NEXT"
+Prev:        "/manual_i3_berlin/$SECTION_PREV"
+Next:        "/manual_i3_berlin/$SECTION_NEXT"
 ---
 
 EOF
