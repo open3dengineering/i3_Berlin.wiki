@@ -92,6 +92,7 @@ image:media/Section_1_0035.png[width=100] +
 
 * Pull the power cable through the hole on the left of the Power Connector Cover.
 * Mount the Power Connector Cover with the plastic screw.
+
 ''''
 <<<
 
@@ -161,8 +162,5 @@ The result looks like this:
 
 ''''
 <<<
-
-
-
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.3-Assembly-of-the-Y-Unit-Mounting-the-Y-Carriage-and-Timing-Belt[Next]
