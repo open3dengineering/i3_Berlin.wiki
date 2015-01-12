@@ -10,7 +10,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[Sectio
   
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Rumba[Cable Lengths Rumba]: *Cable Lengths Table.* The RUMBA board is the electronics we use in this manual. Nice to have your cables the right lengths while mounting. 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Ramps_1.4[Cable Lengths Ramps 1.4]: *Cable Lengths Table.* RAMPS is the OLD electronics and is an alternative for single extrusion + 
+
 
 
 
