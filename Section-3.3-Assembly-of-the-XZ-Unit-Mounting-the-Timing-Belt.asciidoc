@@ -75,7 +75,7 @@ image:media/Section_1_0027.png[width=100] +
 * Mount the Z-Endstop in the upper position as shown below. 
 
 |====
-|image:media/Section_3_0018.png[width=600]|
+|image:media/Section_3_0018.png[width=600]
 |====
 
 
