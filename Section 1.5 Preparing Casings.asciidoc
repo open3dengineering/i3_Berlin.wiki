@@ -1,53 +1,83 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.2-Assembly-of-the-Y-Unit-Mounting-the-Front-and-Back-Plate[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-2-Assembly-of-the-Y-Unit[Next]
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-2-Assembly-of-the-Y-Unit[Section Menu]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-1-Introduction[Section Menu]
 
 |====
-1.5+|image:media/Section_2_0002.png[width=450]|
-image:media/Section_1_0079.png[width=100] +
-1x M10 Threaded Rod
+1.2+|image:media/Section_6_0001.png[width=450]|
+image:media/Section_1_0130.png[width=100] +
+1x RUMBA Case Bottom
 |
-image:media/Section_1_0069.png[width=100] +
-1x Y-Middle Right
-|
-image:media/Section_1_0025.png[width=100] +
-2x M10 Washer
-|
-image:media/Section_1_0024.png[width=100] +
-2x M10 Spring Washer
-|
-image:media/Section_1_0023.png[width=100] +
-2x M10 Nut
+image:media/Section_1_0131.png[width=100] +
+1x RUMBA Case Cable Inlet
 |====
 
-* Slide the right Power-Supply mount onto the M10 rod. 
-* Put a washer on both sides.
-* Two spring washers on both sides
-* and two nuts on both sides. 
-* Do not make the nuts tight yet. Leave about 5cm place between the nuts.
+* Look for the RUMBA Case Bottom part in the bag of acrylic parts.
+** Remove the protective film on the shiny side of the acrylic.
+* The Cable Inlet can be found in the bag of printed parts. 
+* Stick the parts together in such a way that the printed part is flush with the engraved side of the acrylic part. 
+* If the parts are not fixed well, apply some all purpose plastic glue in the corners. 
+** Mind that the matt side of the acrylic is going to be the visual outside of the casing, so prevent glue stains here. 
 
+'''''
 <<<
 
 |====
-1.4+|image:media/Section_2_0003.png[width=450]|
-image:media/Section_1_0025.png[width=100] +
-2x M10 Washer
+1.3+|image:media/Section_6_0003.png[width=450]|
+image:media/Section_1_0129.png[width=100] +
+1x RUMBA Case Base
 |
-image:media/Section_1_0024.png[width=100] +
-2x M10 Spring Washer
+image:media/Section_1_0133.png[width=100] +
+1x RUMBA Case Left Side
 |
-image:media/Section_1_0023.png[width=100] +
-4x M10 Nut
-|
-image:media/Section_1_0022.png[width=100] +
-1x M10 Flange Nut
+image:media/Section_1_0139.png[width=100] +
+1x RUMBA Case Top
 |====
 
-* Mount a nut, spring washer, washer and flange nut to the threaded rod for later mounting the XZ plate. 
-* Also put an M10 nut on both ends for later mounting the front and back-plate.
-* Do not make anything tight yet.
+* Remove the protection film on the shiny side of the acrylic.
+** Leave the protection film of the matt side in place as much a possible to prevent scratches and glue stains.
+* Connect the parts as shown above with the shiny part on top.
+* Take a good look at the image. Apply a line of glue in such a way that it will always stay inside of the casing to prevent stains. 
 
+
+''''
 <<<
+
+|====
+1.1+|image:media/Section_6_0004.png[width=450]|
+image:media/Section_1_0135.png[width=100] +
+1x RUMBA Case Right Side
+|====
+
+* Flip up the 3 sides as shown in the picture above, and push them well in place. 
+* Prepare a line of glue on the two left corners.
+* Remove the protective film on the shiny side of the acrylic part.
+** Put 3 lines of glue on right side as preparation. 
+
+''''
+<<<<
+
+|====
+1.1+|image:media/Section_6_0005.png[width=450]|
+image:media/Section_1_0132.png[width=100] +
+2x RUMBA Case Corner
+|====
+
+* Put the Rigt Side of the case into position
+** It's done easiest to put the lower corner first and turn in the part in counter clockwise direction looking from the top. 
+* Slide in the 3D printed corners. 
+* Put extra glue into all the corners to secure strength.
+* Fix all the parts with some tape where needed and leave it to dry. 
+
+''''
+<<<<
+
+|====
+1.2+|image:media/Section_6_0006.png[width=450]|
+image:media/Section_1_0132.png[width=100] +
+2x RUMBA Case Corner
+|====
+
+
 
 |====
 |image:media/Section_2_0004.png[width=600]
