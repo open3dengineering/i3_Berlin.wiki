@@ -1,5 +1,6 @@
 #### i3 Berlin
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-1-Introduction[*1 Introduction*] +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.4-Tools-and-Parts[1.4]: Tools and Parts +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.5-Preparing-Casings[1.5]: Preparing the Casings +
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2-Assembly-of-the-Y-Unit[*2 Assembly of the Y-Unit*] + 
