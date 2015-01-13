@@ -3,7 +3,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-2-Assembly-of-the-Y-
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-1-Introduction[Section Menu]
 
 |====
-|image:media/Section_6_0009.png[width=600]
+|image:media/Section_6_0008.png[width=600]
 |====
 
 You will start the assembly with glueing the casings for the RUMBA controller electronics and the display. Since the glue needs time to dry it's to best to have this done now. 
