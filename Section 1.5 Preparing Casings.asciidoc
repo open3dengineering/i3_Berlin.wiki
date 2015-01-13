@@ -26,7 +26,7 @@ image:media/Section_1_0131.png[width=100] +
 ** Remove the protective film on the shiny side of the acrylic.
 * The Cable Inlet can be found in the bag of printed parts. 
 * Stick the parts together in such a way that the printed part is flush with the engraved side of the acrylic part. 
-* If the parts are not fixed well, apply some all purpose plastic glue in the corners. 
+* If the parts are not fixed well, apply some plastic glue in the corners. 
 ** Mind that the matt side of the acrylic is going to be the visual outside of the casing, so prevent glue stains here. 
 
 '''''
