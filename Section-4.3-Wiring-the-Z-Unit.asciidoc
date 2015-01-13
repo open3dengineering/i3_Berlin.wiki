@@ -1,7 +1,7 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.4-Wiring-X-and-Extruder[Next]
 
 |====
-image:media/Section_4_0015.png[width=600]|
+|image:media/Section_4_0015.png[width=600]|
 |====
 
 * Connect the Z-Endstop cable to the endstop, which is 67cm long. 

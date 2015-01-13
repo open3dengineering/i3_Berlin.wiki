@@ -88,7 +88,7 @@ image:media/Section_1_0113.png[width=100] +
 <<<
 
 |====
-image:media/Section_3_0014.png[width=450]
+|image:media/Section_3_0014.png[width=450]|
 |====
 
 * This is how the result looks like
