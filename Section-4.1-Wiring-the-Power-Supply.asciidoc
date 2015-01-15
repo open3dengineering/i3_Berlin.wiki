@@ -20,7 +20,7 @@ image:media/Section_1_0054.png[width=100] +
 <<<
 
 |====
-|image:media/Section_4_0004.png[width=600]
+|image:media/Section_4_0003.png[width=600]
 |====
  
 * Close the lid of the Power Supply
