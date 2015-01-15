@@ -8,14 +8,6 @@ image:media/Section_1_0054.png[width=100] +
 |====
 
 * Lead all the power wires through the opening of the Power Supply Cover
-
-''''
-<<<
-
-|====
-|image:media/Section_4_0003.png[width=600]
-|====
-
 * Connect the red wires to the 12V+
 * Connect the black wires to the 12V-
 * Connect the green/yellow cable to the GND, recognizable by the symbol of a striped arrow pointing downwards. 
