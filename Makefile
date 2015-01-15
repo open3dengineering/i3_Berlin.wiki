@@ -31,14 +31,15 @@ markdown:
 	# convert docbook to strict markdown
 	for i in $$(ls S*); do pandoc --chapter -f docbook -t markdown_strict -o markdown/$${i%.$(ASCIIDOC_SUFF)}.tmp markdown/$${i%.$(ASCIIDOC_SUFF)}.xml && rm markdown/$${i%.$(ASCIIDOC_SUFF)}.xml ; done
 	# fix image links and remove next link
-	for i in $$(ls markdown/S*); do sed -e 's/https:\/\/github.com\/open3dengineering\/i3_Berlin\/wiki/\/manual/g' -e 's/media/\/media/g' -e '/\[Next\]/d' < $$i > $${i%.$(TMP_SUFF)}.md && mv $${i%.$(TMP_SUFF)}.md $$i ; done
+	for i in $$(ls markdown/S*); do sed -e 's/https:\/\/github.com\/open3dengineering\/i3_Berlin\/wiki/\/manual/g' -e 's/media/\/media/g' -e '/\[Next\]/d' -e '/\[Next/d' -e '/Section\]/d' < $$i > $${i%.$(TMP_SUFF)}.md && mv $${i%.$(TMP_SUFF)}.md $$i ; done
 	# add hugo header
 	./hugo_header.sh markdown tmp
 	# fix tables
 	for i in $$(ls markdown/S*); do perl -0pe 's/<col width="50%" \/>\n<col width="50%" \/>\n<tbody>\n<tr class="odd">\n<td align="left"/<col width="85%" \/>\n<col width="15%" \/>\n<tbody>\n<tr class="odd">\n<td align="left" rowspan="100"/g' $$i > $${i%.$(TMP_SUFF)}.md ; done
+	# fix tables in bill of materials
+	./bill_of_materials.pl markdown/Section-1.5-Bill-of-Materials.md
 	# rm tmp files
 	rm markdown/*.$(TMP_SUFF)
-
 book: book.asc
 	mkdir book
 	find . \( ! -regex '.*/\..*' ! -regex '.*~' ! -name 'Makefile' ! -path './book/*' \) -type f -exec cp --parents '{}' 'book/' \;
