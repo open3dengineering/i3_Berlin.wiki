@@ -1,0 +1,70 @@
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.2-Wiring-the-Y-Unit[Next]
+
+
+|====
+1.1+|image:media/Section_4_0002.png[width=450]|
+image:media/Section_1_0054.png[width=100] +
+1x Power Supply Cover
+|====
+
+* Lead all the power wires through the opening of the Power Supply Cover
+* Connect the red wires to the 12V+
+* Connect the black wires to the 12V-
+* Connect the green/yellow cable to the GND, recognizable by the symbol of a striped arrow pointing downwards. 
+* Connect the brown high voltage cable to the L
+* Connect the blue high voltage cable to the N
+* Check again if everything is correct and that there is no chance for electrical short circuits. 
+* Make the screws really tight.
+
+''''
+<<<
+
+|====
+|image:media/Section_4_0004.png[width=600]
+|====
+ 
+* Close the lid of the Power Supply
+* Slide in the Power Supply Cover
+
+''''
+<<<
+
+|====
+|image:media/Section_4_0007.png[width=600]
+|====
+
+* Now is the big moment to join the two units!
+* Put the Y-Unit into the XZ Unit.
+* Make sure that all the washers are at the front of the XZ plate
+* Make sure that the left hand nuts are still loose and have ample place for the XZ plate to fit in.
+* Tighten the right hand nut
+ 
+''''
+<<<
+
+|====
+|image:media/Section_4_0008.png[width=600]
+|====
+
+* Slide the Y-Carriage to the back
+* Look from the top with one eye to see if the Y-Carriage is parallel to the XZ-Plate
+
+''''
+<<<
+
+|====
+|image:media/Section_4_0009.png[width=600]
+|====
+
+* Close the left hand front nut and the flange nut
+* Always keep looking that the XZ-Plate is parallel to the Y-Carriage
+* Tighten the left hand nuts completely and lock it with the rear M10 nut. 
+* Congratulations! It suddenly looks much more like a 3D printer!
+
+''''
+<<<
+
+
+ 
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.2-Wiring-the-Y-Unit[Next]
