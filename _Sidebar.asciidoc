@@ -20,7 +20,11 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[*4 Wiring*]
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.1-Wiring-the-Power-Supply[4.1]: Wiring the Power Supply +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.2-Wiring-the-Z-Unit[4.2]: Wiring the Z-Unit +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.3-Wiring-the-Y-Unit[4.3]: Wiring the Y-Unit +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.4-Wiring-X[4.4]: Wiring the X-Axis +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.4-Wiring-the-X-Axis[4.4]: Wiring the X-Axis +
+
+
+
+
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Rumba[Cable Lengths Rumba]  +
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[*5 Calibration*] +
