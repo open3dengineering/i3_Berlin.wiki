@@ -14,6 +14,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.1-Assembly-of-the-XZ-Unit-Mounting-the-X-Axis[3.1]: Mounting the X-Axis +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.2-Assembly-of-the-XZ-Unit-Mounting-the-Z-Axis[3.2]: Mounting the Z-Axis +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.3-Assembly-of-the-XZ-Unit-Mounting-the-Timing-Belt[3.3]: Mounting the Timing Belt +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.4-Assembling-the-Extruder[3.4]: Assembling the Extruder +
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[*4 Wiring*] +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.1-Wiring-the-Power-Supply[4.1]: Wiring the Power Supply +
@@ -25,7 +26,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Rumb
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[*5 Calibration*] +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.1-Gluing-the-Endstop-Magnets[ 5.1]: Gluing the Endstop Magnets +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Software-and-Communication[5.2]: Software and Communication +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.3-Assembling-the-Extruder[5.3]: Assembling the Extruder +
+
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Calibrating-the-Print-Platform[5.4]: Calibrating the Print Platform +
 
 
