@@ -33,14 +33,13 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Rumb
 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[*5 Calibration*] +
-
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.1-Testing-Functionality[5.1]: Testing Functionality +
-
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Software-and-Communication[5.2]: Software and Communication +
-
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Calibrate-the-Y-Axis[5.2]: Calibrating the Y Axis +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.3-Calibrate-the-X-Axis[5.3]: Calibrating the X Axis +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Calibrating-the-Print-Platform[5.4]: Calibrating the Print Platform +
 
 
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6-Printing[*6 Printing*] +
 
 
 
