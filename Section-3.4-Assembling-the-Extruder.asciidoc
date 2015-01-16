@@ -1,4 +1,4 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Adjusting-the-Stepper-Drivers[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Next]
 
 |====
 |image:media/Section_5_0019.png[width=600]
@@ -250,4 +250,4 @@ image:media/Section_1_0031.png[width=100] +
 ''''
 <<<
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Adjusting-the-Stepper-Drivers[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Next]
