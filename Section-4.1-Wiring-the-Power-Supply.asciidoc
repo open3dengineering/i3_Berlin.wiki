@@ -65,7 +65,7 @@ image:media/Section_1_0054.png[width=100] +
 <<<
 
 |====
-|image:media/Section_4_0011.png[width=600]
+|image:media/Section_4_0011b.png[width=600]
 |====
 
 * Search for the flatband cables in the box of your graphic display controller
