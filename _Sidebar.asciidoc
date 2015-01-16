@@ -28,8 +28,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.7-Wiring-the-Extru
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.8-Mounting-the-Heatbed[4.8]: Mounting the Heatbed +
 
 
-
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Rumba[Cable Lengths Rumba]  +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Cable-Lengths-RUMBA[Cable Lengths Rumba]  +
 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[*5 Calibration*] +
