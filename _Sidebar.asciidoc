@@ -38,8 +38,10 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Calibrating-the-
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.3-Calibrate-the-X-Axis[5.3]: Calibrating the X Axis +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Calibrating-the-Print-Platform[5.4]: Calibrating the Print Platform +
 
-
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-6-Printing[*6 Printing*] +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.1-Cura[6.1]: Cura +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.2-Kisslicer[6.2]: Kisslicer +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.3-Dual-Printing[6.3]: Dual Printing +
 
 
 
