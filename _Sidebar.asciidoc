@@ -24,6 +24,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.4-Wiring-the-X-Axi
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.5-Gluing-the-Endstop-Magnets[4.5]: Gluing the Endstop Magnets +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.6-Uploading-Firmware[4.6]: Uploading Firmware +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.7-Wiring-the-Extruder[4.7]: Wiring the Extruder +
+https://github.com/open3dengineering/i3_Berlin/wiki/Sectoin-4.8-Mounting-the-Heatbed[4.8]: Mounting the Heatbed +
 
 
 
