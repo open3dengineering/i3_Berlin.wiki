@@ -54,5 +54,6 @@ Z-Motor Connection
 |====
 
 * Connect the endstop and the motor to the Rumba. 
+** If the motor wires are red grey yellow green put the red wire on top. 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.3-Wiring-the-Y-Unit[Next]
