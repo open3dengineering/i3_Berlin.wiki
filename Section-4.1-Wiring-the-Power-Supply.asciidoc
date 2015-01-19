@@ -97,7 +97,15 @@ image:media/Section_1_0144.png[width=100] +
 ''''
 <<<
 
+|====
+1.1+|image:media/Section_4_0019.png[width=350]|
+image:media/Section_4_0020.png[width=200] +
+Z-Endstop Connection
+|====
 
+* Lead the Power-wires through the inlet hole in the casing.
+* Connect them to both the 12V inputs on the RUMBA
+** Mind the polarity of the wires!
  
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.2-Wiring-the-Z-Unit[Next]
