@@ -106,10 +106,19 @@ image:media/Section_1_0031.png[width=100] +
 
 |====
 1.2+|image:media/Section_4_0040.png[width=450]|
-image:media/Section_1_0031.png[width=100] +
-2x M3x40 screw
+image:media/Section_1_0045.png[width=100] +
+1x Cable Holder
+|
+image:media/Section_1_0145.png[width=100] +
+1x Cable Holder Cover
 |====
 
+* Put the braided sleeve into the opening of the Cable Holder. 
+** Take care that the length is enough so the extruder can reach easily to the far right. 
+** 
+* Put the cable holder onto the X-Motor
+* Join the wires of the X into the braided sleeve. 
+* If wires are entangled too much, reconnect them in such a way that all cables are neatly organized. 
 
 
 
