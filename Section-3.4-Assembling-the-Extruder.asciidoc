@@ -223,31 +223,5 @@ image:media/Section_1_0021.png[width=100] +
 ** Mount it as far up as possible. The exact height will be adjusted later. 
 
 
-''''
-<<<
-
-|====
-1.1+|image:media/Section_5_0020.png[width=450]|
-image:media/Section_1_0050.png[width=100] +
-1x Active Cooling Duct
-|====
-
-* Slide the active cooling duct into the outlet of the radial fan
-
-''''
-<<<
-
-|====
-1.1+|image:media/Section_5_0021.png[width=450]|
-image:media/Section_1_0031.png[width=100] +
-2x M3x40 Screws
-|====
-
-* Slide the extruder onto the X-Carriage
-** Make sure the opening of the active cooling duct is put onto the notch of the X-Carriage
-* Mount the extruder with the two screws. 
-
-''''
-<<<
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Next]
