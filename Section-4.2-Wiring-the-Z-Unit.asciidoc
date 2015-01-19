@@ -1,4 +1,4 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.4-Wiring-X-and-Extruder[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.3-Wiring-the-Y-Unit[Next]
 
 |====
 |image:media/Section_4_0016.png[width=600]|
@@ -55,4 +55,4 @@ Z-Motor Connection
 
 * Connect the endstop and the motor to the Rumba. 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.4-Wiring-X-and-Extruder[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.3-Wiring-the-Y-Unit[Next]
