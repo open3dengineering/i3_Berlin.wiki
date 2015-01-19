@@ -77,18 +77,22 @@ image:media/Section_1_0054.png[width=100] +
 <<<
 
 |====
-1.2+|image:media/Section_4_0010.png[width=450]|
-image:media/Section_1_0055.png[width=100] +
-1x RUMBA Case Bottom
+1.3+|image:media/Section_4_0010.png[width=450]|
+image:media/Section_1_0143.png[width=100] +
+1x RUMBA
 |
 image:media/Section_1_0028.png[width=100] +
 2 x M3x10 Cylinder Screw
+|
+image:media/Section_1_0144.png[width=100] +
+2 x Spacer
 |====
 
 * Plug in the flatband cables
-* There is a black mark on the PCB of the RUMBA, this is where the notch of the connector should be
+* There is a black mark on the PCB of the RUMBA, this is where the notch of the connector should be. Also mind the orientation of the red wire as shown in the picture above.
 * Fold the flatband cables so they both leave neatly through the opening in the RUMBA Case
 * Mount the RUMBA with its case to the frame with the two screws.
+** Put the two spacers between the RUMBA and the case. 
 
 ''''
 <<<
