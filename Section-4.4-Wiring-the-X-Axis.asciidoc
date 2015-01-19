@@ -19,7 +19,9 @@ image:media/Section_4_0023.png[width=200] +
 X-EndStop Connection
 |====
 
-
+* Lead the wires through the side opening. 
+* Connect them to the RUMBA like you did with the Z and the Y.
+* This is a temporary connection, you will make it nice in a minute. 
 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.5-Gluing-the-Endstop-Magnets[Next]
