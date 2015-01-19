@@ -1,7 +1,7 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.8-Mounting-the-Heatbed[Next]
 
 |====
-|image:media/Section_5_0019.png[width=600]
+|image:media/Section_4_0037.png[width=600]
 |====
 
 * Connect the extruder motor with the remaining motor cables of 1 meter long.
@@ -80,7 +80,34 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.8-Mounting-the-Hea
 <<<<
 
 |====
-|image:media/Section_5_0020.png[width=600]
+1.1+|image:media/Section_4_0038.png[width=450]|
+image:media/Section_1_0050.png[width=100] +
+1x Active Cooling Duct
+|====
+
+* Slide the Active Cooling duct into the air outlet of the radial fan. 
+
+''''
+<<<<
+
+|====
+1.1+|image:media/Section_4_0039.png[width=450]|
+image:media/Section_1_0031.png[width=100] +
+2x M3x40 screw
+|====
+
+* Put the extruder unit onto the X-Carriage.
+* Make sure that the cavity on the back of the cooling duct stands on the notch of the X-Carriage 
+* Fix the unit with the two screws
+
+
+''''
+<<<<
+
+|====
+1.2+|image:media/Section_4_0040.png[width=450]|
+image:media/Section_1_0031.png[width=100] +
+2x M3x40 screw
 |====
 
 
