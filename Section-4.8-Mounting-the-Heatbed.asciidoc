@@ -1,1 +1,24 @@
-Mounting the heatbed
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[Next]
+
+|====
+1.4+|image:media/Section_4_0041.png[width=450]|
+image:media/Section_1_0007.png[width=100] +
+1x Heatbed
+|
+image:media/Section_1_00x.png[width=100] +
+1x Mirror Clamp
+|
+image:media/Section_1_0021.png[width=100] +
+3x M3x20 CounterSunk
+|
+image:media/Section_1_0026.png[width=100] +
+3x Lock Nut
+|====
+
+* Mount the Mirror Clamp onto the Heatbed with the screws and nuts.
+** The matt side is mounted on top.
+* Tighten the nuts until the head of the screws is being pulled smoothly into the material of the mirror clamp. 
+
+
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[Next]
