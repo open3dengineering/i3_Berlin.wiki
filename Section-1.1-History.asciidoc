@@ -9,7 +9,15 @@ image:media/Section_4_0024.png[width=350] +
 Adrian Bowyer
 |====
 
-image:http://adrianbowyer.net/web_images/portrait.jpg[width=200]
+|====
+1.1+|image:http://adrianbowyer.net/web_images/portrait.jpg[width=200] + 
+Adrian Bowyer
+|
+image:https://www.cs.auckland.ac.nz/historydisplays/TimeLine/TimeLine3/3.1.02-VonNeumann/VNAndComputert1.jpg[width=200] +
+John von Neumann
+|====
+
+
 
 In the year 2004 he wrote down this idea in his manifesto: http://reprap.org/wiki/Wealth_Without_Money[“wealth without money”]. He called the project RepRap, which stands for self-REPlicating RAPid prototyper. He decided that this project should evolve like nature, which is based on the free multiplication of information. 
 
