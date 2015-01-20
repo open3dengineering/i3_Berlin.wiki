@@ -21,14 +21,14 @@ RepRap Darwin
 This first machine was called the Darwin, and was a difficult to build and difficult to operate piece of machinery. It worked, but could also be improved. 
 
 |====
-http://upload.wikimedia.org/wikipedia/commons/c/c7/RepRap_%27Mendel%27.jpg[width=200] +
+image:http://upload.wikimedia.org/wikipedia/commons/c/c7/RepRap_%27Mendel%27.jpg[width=200] +
 RepRap Mendel
 |====
 
 The first improvements came from Bowyers own lab in the shape of the Mendel. This was a much better machine, but still difficult to build, and that is where a young enthusiast from Prague came on the stage. 
 
 |====
-http://reprap.org/mediawiki/images/thumb/4/4a/Assembled-prusa-mendel.jpg/562px-Assembled-prusa-mendel.jpg[width=200] +
+image:http://reprap.org/mediawiki/images/thumb/4/4a/Assembled-prusa-mendel.jpg/562px-Assembled-prusa-mendel.jpg[width=200] +
 Prusa Mendel
 |====
 
@@ -47,6 +47,6 @@ This is the printer that we will build in this video. We believe that this is an
 
 
 We, nor Josef Prusa, nor Adrian Bowyer could have done anything without the vibrant RepRap community.  
-We like to end this little history lesson to thank the RepRap community on the IRC and on the reprap.org website. The fantastic blogs of http://richrap.blogspot.de/[RichRap] and [http://hydraraptor.blogspot.de/]Nophead. The editors of the http://reprapmagazine.com/[Reprap magazine]. And most of all the software developers like https://www.youtube.com/watch?v=sr-ASAqxiJg[Kliment Yanev], http://slic3r.org/[Alessandro Ranellucci], http://reprap.org/wiki/Marlin[Erik van der Zalm], the Arduino community and many many others. Thank you!
+We like to end this little history lesson to thank the RepRap community on the IRC and on the reprap.org website. The fantastic blogs of http://richrap.blogspot.de/[RichRap] and http://hydraraptor.blogspot.de/[Nophead]. The editors of the http://reprapmagazine.com/[Reprap magazine]. And most of all the software developers like https://www.youtube.com/watch?v=sr-ASAqxiJg[Kliment Yanev], http://slic3r.org/[Alessandro Ranellucci], http://reprap.org/wiki/Marlin[Erik van der Zalm], the Arduino community and many many others. Thank you!
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.2-Tools-and-Parts[Next]
