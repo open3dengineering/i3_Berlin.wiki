@@ -7,8 +7,8 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.3-Preparing-Casing
 | image:http://1.bp.blogspot.com/-_EQFV8lcUAE/TwakkvXywhI/AAAAAAAAAEE/9lYf2dLuG2k/s320/Double_Open_End_Spanner.jpg[width=150] Open End Spanners sized 17mm/15mm/8mm 
 | image:http://www.wihatools.com/images/Bit_Sets/38028_bits_px500.jpg[width=150]  Torx 8 Screwdriver 
 | image:http://www.shafttech.com/images/stories/virtuemart/product/06773etc_4567mm.jpg[width=150]  Allen keys 1.5, 2.5, 3.0 and 6.0 mm
-| http://www.harborfreight.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/i/m/image_13110.jpg[width=150] Utility Knive
-| image: https://umpqua.com/sites/default/files/styles/product_slideshow/public/products/zap-a-dap-a-goo-II.jpg?itok=EQuBZskb[width=150] Zap Goo PT12 or UHU Allplast
+| image:http://www.harborfreight.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/i/m/image_13110.jpg[width=150] Utility Knive
+| image: https://umpqua.com/sites/default/files/styles/product_slideshow/public/products/zap-a-dap-a-goo-II.jpg[width=150] Zap Goo PT12 or UHU Allplast
 
 
 Glue Zap Goo PT12 or UHU Allplast. (Included in the workshop)
