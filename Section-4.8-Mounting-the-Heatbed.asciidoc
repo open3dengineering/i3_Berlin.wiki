@@ -5,7 +5,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[Next]
 image:media/Section_1_0007.png[width=100] +
 1x Heatbed
 |
-image:media/Section_1_00x.png[width=100] +
+image:media/Section_1_0149.png[width=100] +
 1x Mirror Clamp
 |
 image:media/Section_1_0021.png[width=100] +
