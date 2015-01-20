@@ -17,6 +17,8 @@ This first machine was called the Darwin, and was a difficult to build and diffi
 The first improvements came from Bowyers own lab in the shape of the Mendel. This was a much better machine, but still difficult to build, and that is where a young enthusiast from Prague came on the stage. 
 His name Josef Prusa and redesigned the Mendel into the Prusa-Mendel, a much easier to build machine. And therefore much more accessible. Thousands of people build this open source machine. The software improved, as well as the electronics. A hole RepRap economy started growing and many other people started making their own printer designs. 
 
+image:http://makezineblog.files.wordpress.com/2012/11/sip4_futureprinter_prusa-02.jpg[width=200]
+
 In 2012 Prusa did it again and made a complete new 3D printer design, which was even easier to build. He called it the Prusa i3, which stands for “iteration 3” 
 
 We, as Open 3d Engineering started to host workshops in building the Prusa i3 in our hometown Berlin. After 50 printers build we decided to pimp up the Prusa i3, our design is called the i3 Berlin. 
