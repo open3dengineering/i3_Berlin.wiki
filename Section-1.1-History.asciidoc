@@ -6,10 +6,11 @@ It all started with http://adrianbowyer.net/[Adrian Bowyer], professor at the un
 
 image:http://adrianbowyer.net/web_images/portrait.jpg[width=200]
 
-
 In the year 2004 he wrote down this idea in his manifesto: http://reprap.org/wiki/Wealth_Without_Money[“wealth without money”]. He called the project RepRap, which stands for self-REPlicating RAPid prototyper. He decided that this project should evolve like nature, which is based on the free multiplication of information. 
 
 These ideas inspired many around the globe, but it still took until the year 2008 before the first working RepRap actually became a mother of the next RepRap.  
+
+image:http://en.wikipedia.org/wiki/File:Reprap_Darwin.jpg[width=200]
 
 This first machine was called the Darwin, and was a difficult to build and difficult to operate piece of machinery. It worked, but could also be improved. 
 
