@@ -1,4 +1,4 @@
-Text
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.3-Preparing-Casings[Next]
 
 Laptop
 Torx 8 screwdriver
@@ -157,5 +157,5 @@ Next to the parts you will need the following tools: +
 |=======================
 
 
-
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.3-Preparing-Casings[Next]
 
