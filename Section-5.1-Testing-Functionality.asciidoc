@@ -2,7 +2,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Calibrating-the-
 
 You have almost finished building your printer. Now we will test if all the connections are correct. 
 
-'Testing Motion
+**Testing Motion
 * Turn on the printer. In the display menu navigate to >Prepare >Move Axis >10 mm >X-Axis and turn the knob some steps in clockwise direction. The printhead should now move to the right. 
 ** If the printhead moves to the left you should turn the connector by 180° on the RUMBA
 
