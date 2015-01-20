@@ -48,5 +48,23 @@ image:media/Section_1_0146.png[width=100] +
 
 * Put the springs over the screws.
 * Tighten them with the knurled nuts.
+* The adjusting of the heatbed happens in the next chapter so don't bother about it now.
+
+''''
+<<<<
+
+|====
+1.2+|image:media/Section_4_0044.png[width=350]|
+image:media/Section_4_0045.png[width=200] +
+Heatbed Thermistor Connection
+|
+image:media/Section_4_0046.png[width=200] +
+Heatbed Power Connection
+|====
+
+* Connect the heatbed to the RUMBA
+** Fix the cable in such a way that it does not obstruct the movement of the Y-Axis. 
+** Probably the cable runs smoothest if guided between the M10 rod and the smooth rod. 
+** Experiment with how to fix the cable with zipties for optimal movement. 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[Next]
