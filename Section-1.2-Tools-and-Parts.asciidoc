@@ -4,6 +4,10 @@ Laptop
 Torx 8 screwdriver
 Allen key 2.5, 3
 
+|=======================
+|□ image:http://cdn4.pcadvisor.co.uk/cmsdata/reviews/3465138/Photoshoot_220-Sony.jpg[width=150] + 
+Normal Laptop with OSX, Linux or Windows
+|=======================
 
 
 Glue Zap Goo PT12 or UHU Allplast. (Included in the workshop)
@@ -15,7 +19,6 @@ Consumables
 Kapton
 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-2-Assembly-of-the-Y-Unit[Next]
 
 This is the list of all the parts you will find in the box if you bought a kit or workshop through http://www.laydrop.com/en/[Laydrop]. A full Bill of Materials can be found https://github.com/open3dengineering/i3_Berlin/blob/master/BOM.csv[here]
 
