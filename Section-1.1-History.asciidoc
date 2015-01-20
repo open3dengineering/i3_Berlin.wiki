@@ -10,7 +10,7 @@ In the year 2004 he wrote down this idea in his manifesto: http://reprap.org/wik
 
 These ideas inspired many around the globe, but it still took until the year 2008 before the first working RepRap actually became a mother of the next RepRap.  
 
-image:http://en.wikipedia.org/wiki/File:Reprap_Darwin.jpg[width=200]
+image:http://upload.wikimedia.org/wikipedia/commons/f/f8/Reprap_Darwin.jpg[width=200]
 
 This first machine was called the Darwin, and was a difficult to build and difficult to operate piece of machinery. It worked, but could also be improved. 
 
