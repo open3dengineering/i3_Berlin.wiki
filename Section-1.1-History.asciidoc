@@ -44,7 +44,9 @@ In 2012 Prusa did it again and made a complete new 3D printer design, which was 
 We, as Open 3d Engineering started to host workshops in building the Prusa i3 in our hometown Berlin. After 50 printers build we decided to pimp up the Prusa i3, our design is called the i3 Berlin. 
 This is the printer that we will build in this video. We believe that this is an even easier to build desktop 3D printer, and of course it is completely open source. 
 
-
+|====
+image:staticmedia/i3_Berlin small.jpg[width=600] 
+|====
 
 We, nor Josef Prusa, nor Adrian Bowyer could have done anything without the vibrant RepRap community.  
 We like to end this little history lesson to thank the RepRap community on the IRC and on the reprap.org website. The fantastic blogs of http://richrap.blogspot.de/[RichRap] and http://hydraraptor.blogspot.de/[Nophead]. The editors of the http://reprapmagazine.com/[Reprap magazine]. And most of all the software developers like https://www.youtube.com/watch?v=sr-ASAqxiJg[Kliment Yanev], http://slic3r.org/[Alessandro Ranellucci], http://reprap.org/wiki/Marlin[Erik van der Zalm], the Arduino community and many many others. Thank you!
