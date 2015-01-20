@@ -45,7 +45,7 @@ We, as Open 3d Engineering started to host workshops in building the Prusa i3 in
 This is the printer that we will build in this video. We believe that this is an even easier to build desktop 3D printer, and of course it is completely open source. 
 
 |====
-image:staticmedia/i3_Berlin small.jpg[width=600] 
+image:staticmedia/i3_Berlin_small.jpg[width=600] 
 |====
 
 We, nor Josef Prusa, nor Adrian Bowyer could have done anything without the vibrant RepRap community.  
