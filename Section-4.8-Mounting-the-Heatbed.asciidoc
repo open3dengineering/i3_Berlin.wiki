@@ -38,11 +38,11 @@ image:media/Section_1_0041.png[width=100] +
 
 
 |====
-1.2+|image:media/Section_4_0042.png[width=450]|
-image:media/Section_1_004x.png[width=100] +
+1.2+|image:media/Section_4_0043.png[width=450]|
+image:media/Section_1_0147.png[width=100] +
 3x M3 Knurled Nut
 |
-image:media/Section_1_004x.png[width=100] +
+image:media/Section_1_0146.png[width=100] +
 3x Spring
 |====
 
