@@ -5,8 +5,8 @@ You have almost finished building your printer. Now we will test if all the conn
 **Testing Temperature**
 
 * Turn on the printer. Check if the fans on the side of the hotends are working.
-* In the display menu navigate to: _>Prepare >Preheat PLA >ALL_
-* Wait until the menu jumps back to the overview screen and check if the temperatures of the nozzles and the heatbed are rising. 
+* In the display menu push the button once and navigate to: _>Prepare >Preheat PLA >Preheat PLA All_ or if you have a single extruder _>Preheat PLA 1_
+* Wait until the menu jumps back to the info screen and check if the temperatures of the nozzles and the heatbed are rising. 
 ** You don't have to wait until the temperature reaches it's goal value. 
 * In the mean time navigate to: _>Control >Temperature >Fan Speed_ and turn it up to 255 and confirm with a push on the button. The active fan on the back of the extruder should turn on now. 
 * Load some filament by navigating to _>Utilities >Load Extruder0_ 
@@ -14,15 +14,15 @@ You have almost finished building your printer. Now we will test if all the conn
 ** Put in some filament until some is extruded. 
 ** Push the button to stop.
 ** If the filament pulley turns the wrong direction turn around the connector on the RUMBA board. 
-* Do the same for the right extruder with _>Utilities >Load Extruder1_
+* Do the same for the right extruder with _>Utilities >Load Ext. 1_
 
 
 **Testing Motion**
 
-* Turn on the printer. In the display menu navigate to: _>Prepare >Move Axis >10 mm >X-Axis_ and turn the knob some steps in clockwise direction. The printhead should now move to the right. 
+* Turn on the printer. In the display menu navigate to: _>Prepare >Move Axis >Move 10 mm >Move X_ and turn the knob some steps in clockwise direction. The printhead should now move to the right. 
 ** If the printhead moves to the left you should turn the connector by 180° on the RUMBA.
-* Do the same with the Y-Axis. The print platform should move to the front. 
-* The same for the Z-Axis. Choose 1mm instead of 10mm in the Move Axis menu. The X-Bridge should move up.
+* Do the same for the Y-Axis. The print platform should move to the front. 
+* The same for the Z-Axis. Choose _>Move 1mm_ instead of _>Move 10mm_ in the Move Axis menu. The X-Bridge should move up.
 ** Note the printer will refuse to move in a negative direction as long as it hasn't detected the endstops. 
 
 * Test the endstops again by manually moving the axis to it. 
