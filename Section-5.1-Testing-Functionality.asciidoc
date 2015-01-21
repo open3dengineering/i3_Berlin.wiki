@@ -3,11 +3,18 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Calibrating-the-
 You have almost finished building your printer. Now we will test if all the connections are correct. 
 
 **Testing Temperature**
+
 * Turn on the printer. Check if the fans on the side of the hotends are working.
 * In the display menu navigate to: _>Prepare >Preheat PLA >ALL_
 * Wait until the menu jumps back to the overview screen and check if the temperatures of the nozzles and the heatbed are rising. 
-* You don't have to wait 
-
+** You don't have to wait until the temperature reaches it's goal value. 
+* In the mean time navigate to: _>Control >Temperature >Fan Speed_ and turn it up to 255 and confirm with a push on the button. The active fan on the back of the extruder should turn on now. 
+* Load some filament by navigating to _>Utilities >Load Extruder0_ 
+** The left extruder will heat up automatically now, once it's hot the filament pulley will start turning. 
+** Put in some filament until some is extruded. 
+** Push the button to stop.
+** If the filament pulley turns the wrong direction turn around the connector on the RUMBA board. 
+* Do the same for the right extruder with _>Utilities >Load Extruder1_
 
 
 **Testing Motion**
