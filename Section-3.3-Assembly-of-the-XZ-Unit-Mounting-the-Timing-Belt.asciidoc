@@ -1,4 +1,4 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.4-Assembling-the-Extruder[Next]
 
 |====
 1.4+|image:media/Section_3_0015.png[width=450]|
@@ -79,5 +79,4 @@ image:media/Section_1_0027.png[width=100] +
 |====
 
 
-
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Next]
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.4-Assembling-the-Extruder[Next]
