@@ -57,9 +57,12 @@ The result looks like this
 
 
 |====
-1.1+|image:media/Section_2_0013.png[width=450]|
+1.2+|image:media/Section_2_0013.png[width=450]|
 image:media/Section_1_0009.png[width=100] +
 1x Power Connector
+|
+image:media/Section_1_0089.png[width=100] +
+2x Glass Fuse
 |====
 
 * Put the two glass fuses into the power connector
