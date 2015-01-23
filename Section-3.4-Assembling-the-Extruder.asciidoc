@@ -100,10 +100,7 @@ image:media/Section_1_0036.png[width=100] +
 <<<
 
 |====
-1.5+|image:media/Section_5_0013.png[width=450]|
-image:media/Section_1_0106.png[width=100] +
-2x Extruder Spring
-|
+1.4+|image:media/Section_5_0013.png[width=450]|
 image:media/Section_1_0093.png[width=100] +
 1x Radial Fan
 |
