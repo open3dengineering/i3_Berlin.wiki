@@ -208,7 +208,7 @@ image:media/Section_1_0016.png[width=100] +
 1x Extruder Front Plate R
 |
 image:media/Section_1_0021.png[width=100] +
-3x M3x20 Counter Sunk
+6x M3x20 Counter Sunk
 |====
 
 * Put the hotends onto the extruder base plate
