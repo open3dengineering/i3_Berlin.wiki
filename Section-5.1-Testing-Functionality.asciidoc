@@ -47,10 +47,10 @@ image:media/Section_1_0138.png[width=100] +
 |====
 1.2+|image:media/Section_5_0003.png[width=350]|
 image:media/Section_5_0004.png[width=200] +
-1x Fan Connection
+Fan Connection
 |
 image:media/Section_5_0005.png[width=200] +
-1x Closed RUMBA Case
+Closed RUMBA Case
 |====
 
 
