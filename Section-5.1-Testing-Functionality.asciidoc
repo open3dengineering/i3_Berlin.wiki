@@ -42,4 +42,23 @@ image:media/Section_1_0138.png[width=100] +
 1x RUMBA Case Small Corner
 |====
 
+
+
+|====
+1.2+|image:media/Section_5_0003.png[width=300]|
+image:media/Section_1_004.png[width=250] +
+1x Fan Connection
+|
+image:media/Section_1_005.png[width=250] +
+1x Closed RUMBA Case
+|====
+
+
+|====
+1.1+|image:media/Section_5_0006.png[width=300]|
+image:media/Section_1_0149.png[width=250] +
+1x X-Idler Cover
+|====
+
+
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Calibrating-the-Y-Axis[Next]
