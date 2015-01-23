@@ -34,15 +34,12 @@ You have almost finished building your printer. Now we will test if all the conn
 
 
 |====
-1.3+|image:media/Section_5_0002.png[width=450]|
-image:media/Section_1_0017.png[width=100] +
-1x Nema 17
+1.2+|image:media/Section_5_0002.png[width=450]|
+image:media/Section_1_0136.png[width=100] +
+1x RUMBA Case Inlet Side
 |
-image:media/Section_1_0099.png[width=100] +
-1x Filament Pulley
-|
-image:media/Section_1_0104.png[width=100] +
-1x M3x3 Set Screw
+image:media/Section_1_0138.png[width=100] +
+1x RUMBA Case Small Corner
 |====
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Calibrating-the-Y-Axis[Next]
