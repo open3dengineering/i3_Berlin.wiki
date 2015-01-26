@@ -22,6 +22,14 @@ This is the list of all the parts you will find in the box if you bought a kit o
 
 Tip: you can enlarge the images by right click and then view the image. 
 
+.Printed Parts Casings
+|========
+|□ image:media/Section_1_0131.png[width=150] +
+1x RUMBA Case Cable Inlet |□ image:media/Section_1_0132.png[width=150] +
+2x RUMBA Case Corner |□ image:media/Section_1_0140.png[width=150] +
+1x RUMBA Case FanHolder	|□ image:media/Section_1_0116.png[width=150] +
+1x Display Case Corner	
+|======
 
 .Screws small
 |=======================
