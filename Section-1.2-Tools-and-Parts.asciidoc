@@ -219,7 +219,40 @@ GT2 Belt
 2x Nema 17 Threaded Stepper
 |=======================
 
+XZ Electronics
+Nema 17 Wantai
 
+
+.Wiring Printed Parts
+|=======================
+|□ image:media/Section_1_0054.png[width=150] +
+1x Power Supply Cover |□ image:media/Section_1_0050.png[width=150] +
+1x Active Cooling |□ image:media/Section_1_0045.png[width=150] +
+1x Cable Holder |□ image:media/Section_1_0138.png[width=150] +
+1x RUMBA Case Small Corner 
+|=======================
+
+
+
+.Wiring Screws		
+|=======================
+|□ image:media/Section_1_0031.png[width=150] +
+2x M3x40 Cylinder Screw |□ image:media/Section_1_0028.png[width=150] +
+2x M3x10 Cylinder Screw |□ image:media/Section_1_0021.png[width=150] +
+3x M3x20 CounterSunk |□ image:media/Section_1_0026.png[width=150] +
+3x Lock Nut |□ image:media/Section_1_0147.png[width=150] +
+3x M3 Knurled Nut
+|□ image:media/Section_1_0146.png[width=150] +
+3x Spring |□ image:media/Section_1_0144.png[width=150] +
+2x Spacers |   |   |
+|=======================
+
+
+
+
+
+
+|=======================
 |□ image:media/Section_1_0.png[width=150] +
 1x |□ image:media/Section_1_0.png[width=150] +
 2x |□ image:media/Section_1_0.png[width=150] +
