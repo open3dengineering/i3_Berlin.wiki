@@ -269,76 +269,60 @@ Tip: you can enlarge the images by right click and then view the image.
 1x Thermistor |	
 |=======================
 
-			
- Electronics Y	
-Nema 17 Wantai	1
-Power Connector	1
-Glass Fuse	2
-	
-Power Supply	1
-Power Supply Sticker	1
-	
-Bearings	
-LM8UU Linear Bearing	10
-	
-Zipties	
-	
-GT2 Belt	
-superglue
+.Electronics	
+|=======================
+|□ image:media/Section_1_0017.png[width=150] +
+2x Nema 17 48mm |□ image:media/Section_1_0017.png[width=150] +
+1or2 Nema 17 40mm |□ image:media/Section_1_0009.png[width=150] +
+1x Power Connector |□ image:media/Section_1_0089.png[width=150] +
+2x Glass Fuse |
+|=======================
 
-Heatbed
+.Cables
+|=======================
+|□ image:media/Section_1_0084.png[width=150] +
+1x X Endstop 60cm |□ image:media/Section_1_0083.png[width=150] +
+1x X Motor 53cm |□ image:media/Section_1_0084.png[width=150] +
+1x Y Endstop 60cm |□ image:media/Section_1_0083.png[width=150] +
+1x Y Motor 55cm |□ image:media/Section_1_0084.png[width=150] +
+1x Z Endstop 65cm
+|□ image:media/Section_1_0083.png[width=150] +
+1x Z-Motor Serial |□ image:media/Section_1_0083.png[width=150] +
+1or2 Extruder Motor 100cm |□ image:media/Section_1_0085.png[width=150] +
+1or2 Extruder Thermistor 110cm |□ image:media/Section_1_0092.png[width=150] +
+1or2 Extruder Fan Passive 110cm |□ image:media/Section_1_0093.png[width=150] +
+1x Extruder Fan Active 100cm
+|□ image:media/Section_1_0091.png[width=150] +
+1or2 Extruder HeatCartridge 100cm |□ image:media/Section_1_0081.png[width=150] +
+1x PSU-Power 12V 44cm |□ image:media/Section_1_0082.png[width=150] +
+1x PSU-Power 220V 29cm |□ image:media/Section_1_0042.png[width=150] +
+1x Timing Belt-X 83,6cm |□ image:media/Section_1_0042.png[width=150] +
+1x Timing Belt-Y 72,8cm
+|=======================
 
-mirror
-
-test filament
-
-
-
-	
-
-	
-
-
-XZ Electronics
-Nema 17 Wantai
-
-
-
-
-
-
-
-
-
-
-
-
-		
-		
-		
-
-.Filament Holder
+.Filament Holder + Heatbed
 |=======================
 |□ image:media/Section_1_0148.png[width=150] +
 1x Mirror Clamp |□ image:media/Section_1_0.png[width=150] +
 1x Filament Holder |□ image:media/Section_1_0001.png[width=150] +
 4x 624 Bearing |□ image:media/Section_1_0151.png[width=150] +
 2x 4mm Rod |□ image:media/Section_1_0152.png[width=150] +
-1x Teflon pipe 1m	
-|=======================
-
-
-|=======================
+1x Teflon pipe 1m
 |□ image:media/Section_1_0.png[width=150] +
-1x |□ image:media/Section_1_0.png[width=150] +
-2x |□ image:media/Section_1_0.png[width=150] +
-3x |□ image:media/Section_1_0.png[width=150] +
-3x |□ image:media/Section_1_0.png[width=150] +
-1x 
+1x Heatbed |□ image:media/Section_1_0.png[width=150] +
+1x Mirror |□ image:media/Section_1_0.png[width=150] +
+1x Power Supply Sticker |□ image:media/Section_1_0.png[width=150] +
+5m Test Filament |
+|=======================
 
-
-
-
+.Other
+|=======================
+|□ image:media/Section_1_0008.png[width=150] +
+1x Power Supply |□ image:media/Section_1_0002.png[width=150] +
+10x LM8UU Linear Bearing |□ image:media/Section_1_0041.png[width=150] +
+50x Zipties |□ image:media/Section_1_0.png[width=150] +
+1x superglue
+|=======================
 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.3-Preparing-Casings[Next]
