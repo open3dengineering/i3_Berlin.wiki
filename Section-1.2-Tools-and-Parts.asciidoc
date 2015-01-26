@@ -309,8 +309,8 @@ Tip: you can enlarge the images by right click and then view the image.
 4x 624 Bearing |□ image:media/Section_1_0151.png[width=150] +
 2x 4mm Rod |□ image:media/Section_1_0152.png[width=150] +
 1x Teflon pipe 1m
-|□ image:media/Section_1_0.png[width=150] +
-1x Heatbed |□ image:media/Section_1_0.png[width=150] +
+|□ image:media/Section_1_0007.png[width=150] +
+1x Heatbed |□ image:media/Section_1_0037.png[width=150] +
 1x Mirror |□ image:media/Section_1_0.png[width=150] +
 1x Power Supply Sticker |□ image:media/Section_1_0.png[width=150] +
 5m Test Filament |
