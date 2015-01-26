@@ -248,6 +248,62 @@ Nema 17 Wantai
 |=======================
 
 
+.Extruder Screws Single		
+|=======================
+|□ image:media/Section_1_0029.png[width=150] +
+2x M3x20 Screw |□ image:media/Section_1_0021.png[width=150] +
+6x M3x20 Counter Sunk |□ image:media/Section_1_0020.png[width=150] +
+3x M3x12 Counter Sunk |□ image:media/Section_1_0104.png[width=150] +
+4x M3x3 Set Screw |□ image:media/Section_1_0104.png[width=150] +
+1x M3x4 Set Screw
+|□ image:media/Section_1_0035.png[width=150] +
+4x Torx 3 x 16 Screw |□ image:media/Section_1_0106.png[width=150] +
+2x Extruder Spring |□ image:media/Section_1_0036.png[width=150] +
+1x 4h8 Dowel |□ image:media/Section_1_0001.png[width=150] +
+1x 624ZZ Bearing |□ image:media/Section_1_0099.png[width=150] +
+1x Filament Pulley
+|□ image:media/Section_1_0098.png[width=150] +
+1x E3D Cooler Body |□ image:media/Section_1_0096.png[width=150] +
+1x E3D Heat Break |□ image:media/Section_1_0097.png[width=150] +
+1x E3D Heater Block |□ image:media/Section_1_0095.png[width=150] +
+1x E3D Nozzle |□ image:media/Section_1_0094.png[width=150] +
+1x Thermistor	
+|=======================
+
+
+.Extruder Dual
+|=======================
+|□ image:media/Section_1_0029.png[width=150] +
+2x M3x20 Screw |□ image:media/Section_1_0020.png[width=150] +
+3x M3x12 Counter Sunk |□ image:media/Section_1_0104.png[width=150] +
+4x M3x3 Set Screw |□ image:media/Section_1_0104.png[width=150] +
+1x M3x4 Set Screw |□ image:media/Section_1_0035.png[width=150] +
+4x Torx 3 x 16 Screw
+|□ image:media/Section_1_0106.png[width=150] +
+2x Extruder Spring |□ image:media/Section_1_0036.png[width=150] +
+1x 4h8 Dowel |□ image:media/Section_1_0001.png[width=150] +
+1x 624ZZ Bearing |□ image:media/Section_1_0099.png[width=150] +
+1x Filament Pulley |□ image:media/Section_1_0098.png[width=150] +
+1x E3D Cooler Body
+|□ image:media/Section_1_0096.png[width=150] +
+1x E3D Heat Break |□ image:media/Section_1_0097.png[width=150] +
+1x E3D Heater Block |□ image:media/Section_1_0095.png[width=150] +
+1x E3D Nozzle |□ image:media/Section_1_0094.png[width=150] +
+1x Thermistor |	
+|=======================
+		
+		
+		
+Filament Pulley		1
+M3x3 Set Screw		1
+M3x12 Counter Sunk		3
+M3x20 Screw		2
+Extruder Spring		2
+624ZZ Bearing		1
+4h8 Dowel		1
+Torx 3 x 16 Screw		4
+
+	
 
 
 
