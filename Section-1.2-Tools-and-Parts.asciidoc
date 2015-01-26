@@ -146,7 +146,8 @@ Tip: you can enlarge the images by right click and then view the image.
 |□ image:media/Section_1_0143.png[width=150] +
 1x RUMBA Board|□ image:media/Section_1_0018.png[width=150] +
 2x GT2 Pulley|□ image:media/Section_1_0141.png[width=150] +
-1x 40mm Fan 
+1x 40mm Fan |□ image:media/Section_1_0104.png[width=150] +
+4x M3x4 Set Screw
 |=======================
 
 .Graphic LCD Box	
