@@ -31,6 +31,72 @@ Tip: you can enlarge the images by right click and then view the image.
 1x Display Case Corner	
 |=======================
 
+.Acrylic Parts	
+|=======================
+|□ image:media/Section_1_0129.png[width=150] +
+1x RUMBA Case Base |□ image:media/Section_1_0130.png[width=150] +
+1x RUMBA Case Bottom |□ image:media/Section_1_0133.png[width=150] +
+1x RUMBA Case Left Side	|□ image:media/Section_1_0139.png[width=150] +
+1x RUMBA Case Top |□ image:media/Section_1_0135.png[width=150] +
+1x RUMBA Case Right Side 
+|□ image:media/Section_1_0134.png[width=150] +
+1x Case Lid |□ image:media/Section_1_0134.png[width=114] +
+1x Display Case Base |□ image:media/Section_1_0114.png[width=150] +
+1x Display Case Left |□ image:media/Section_1_0115.png[width=150] +
+1x Display Case Back |□ image:media/Section_1_0118.png[width=150] +
+1x Display Case Front	
+|□ image:media/Section_1_0123.png[width=150] +
+1x Display Case Right |□ image:media/Section_1_0125.png[width=150] +
+1x Display Case Top Base |□ image:media/Section_1_0126.png[width=150] +
+1x Display Case Top Bottom |□ image:media/Section_1_0127.png[width=150] +
+1x Display Case Window |□ image:media/Section_1_0128.png[width=150] +
+1x Display Case Window	
+|□ image:media/Section_1_0128.png[width=150] +
+1x Display Case Top |□ image:media/Section_1_0142.png[width=150] +
+4x Display spacer |□ image:media/Section_1_0119.png[width=150] +
+1x Knob Base |□ image:media/Section_1_0124.png[width=150] +
+1x Knob Support |□ image:media/Section_1_0121.png[width=150] +
+1x Knob Rim	
+|□ image:media/Section_1_0120.png[width=150] +
+1x Knob Cushion |□ image:media/Section_1_0117.png[width=150] +
+2x Display Case Foot |□ image:media/Section_1_0108.png[width=150] +
+3x End-stop Cover Top |□ image:media/Section_1_0109.png[width=150] +
+3x End-stop Cover Rim |□ image:media/Section_1_0110.png[width=150] +
+1x X-Motor Cover Acrylic
+|□ image:media/Section_1_0111.png[width=150] +
+1x X-Idler Cover Acrylic |□ image:media/Section_1_0112.png[width=150] +
+2x Z-Motor Cover Acrylic |□ image:media/Section_1_0113.png[width=150] +
+2x Z-Top Cover Acrylic |□ image:media/Section_1_0074.png[width=150] +
+1x Z-Endstop Holder |□ image:media/Section_1_0145.png[width=150] +
+1x Cable Holder Cover
+|□ image:media/Section_1_0.png[width=136] +
+1x RUMBA Case Inlet Side |□ image:media/Section_1_0149.png[width=150] +
+2x X-Idler Cover |   |   |   
+|=======================
+
+
+
+
+
+
+|□ image:media/Section_1_0.png[width=150] +
+1x |□ image:media/Section_1_0.png[width=150] +
+2x |□ image:media/Section_1_0.png[width=150] +
+3x |□ image:media/Section_1_0.png[width=150] +
+3x |□ image:media/Section_1_0.png[width=150] +
+1x 
+
+
+	1
+	2
+	3
+	3
+	1
+
+
+
+
+
 .Screws small
 |=======================
 |□ image:media/Section_1_0019.png[width=150] + 
