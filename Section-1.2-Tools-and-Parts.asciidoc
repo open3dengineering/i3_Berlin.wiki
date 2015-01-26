@@ -74,7 +74,41 @@ Tip: you can enlarge the images by right click and then view the image.
 2x X-Idler Cover |   |   |   
 |=======================
 
+. Filament Holder
+|=======================
+|□ image:media/Section_1_0148.png[width=150] +
+1x Mirror Clamp |□ image:media/Section_1_0.png[width=150] +
+1x Filament Holder |□ image:media/Section_1_0001.png[width=150] +
+4x 624 Bearing |□ image:media/Section_1_0151.png[width=150] +
+2x 4mm Rod |□ image:media/Section_1_0152.png[width=150] +
+1x Teflon pipe 1m	
+|=======================
 
+.RUMBA Box
+|=======================
+|□ image:media/Section_1_0143.png[width=150] +
+1x RUMBA Board|□ image:media/Section_1_0018.png[width=150] +
+2x GT2 Pulley|□ image:media/Section_1_0141.png[width=150] +
+1x 40mm Fan 
+|=======================
+
+
+
+.Graphic LCD Box	
+|=======================
+|□ image:media/Section_1_0005.png[width=150] +
+1x Graphic LCD Controller |□ image:media/Section_1_0.png[width=150] +
+1x SD Card|□ image:media/Section_4_0011b.png[width=150] +
+2x Flatband Cable
+|=======================
+
+.Endstop Box
+|=======================
+|□ image:media/Section_1_0006.png[width=150] +
+1x Hall-O Endstop |□ image:media/Section_1_0.png[width=150] +
+6x Magnet
+|=======================
+	
 
 
 
@@ -85,6 +119,13 @@ Tip: you can enlarge the images by right click and then view the image.
 3x |□ image:media/Section_1_0.png[width=150] +
 3x |□ image:media/Section_1_0.png[width=150] +
 1x 
+
+
+RUMBA Box	
+	1
+	2
+RUMBA	1
+
 
 
 	1
