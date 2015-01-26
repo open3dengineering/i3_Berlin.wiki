@@ -164,6 +164,44 @@ Tip: you can enlarge the images by right click and then view the image.
 1x 624 Bearing |   |
 |=======================
 					
+ Electronics Y	
+Nema 17 Wantai	1
+Power Connector	1
+Glass Fuse	2
+	
+Power Supply	1
+Power Supply Sticker	1
+	
+Bearings	
+LM8UU Linear Bearing	10
+	
+Zipties	
+	
+GT2 Belt	
+
+.Printed Parts XZ	
+|=======================
+|□ image:media/Section_1_0060.png[width=150] +
+1x X-Motor |□ image:media/Section_1_0061.png[width=150] +
+1x X-Bearing Holder Left |□ image:media/Section_1_0059.png[width=150] +
+1x X-Idler |□ image:media/Section_1_0062.png[width=150] +
+1x X-Bearing Holder Right |□ image:media/Section_1_0058.png[width=150] +
+1x X-Carriage
+|□ image:media/Section_1_0063.png[width=150] +
+1x X-Teeth |□ image:media/Section_1_0072.png[width=150] +
+1x Z-Motor Left |□ image:media/Section_1_0073.png[width=150] +
+1x Z-Motor Right |□ image:media/Section_1_0044.png[width=150] +
+2x Belt Guiding Disk |□ image:media/Section_1_0076.png[width=150] +
+1x Z-Top Left
+|□ image:media/Section_1_0077.png[width=150] +
+1x Z-Top Right |   |   |   |
+|=======================
+	
+	
+	
+
+
+
 
 
 
