@@ -120,14 +120,22 @@ Tip: you can enlarge the images by right click and then view the image.
 1x Extruder Front Plate R |   |   | 
 |=======================
 	
-	1
-	1
-	1
-	1
-	1
-	1
-	1
 
+.Printed Parts Y	
+|=======================
+|□ image:media/Section_1_0069.png[width=150] +
+1x Y-Middle Right |□ image:media/Section_1_0068.png[width=150] +
+1x Y-Middle Left |□ image:media/Section_1_0065.png[width=150] +
+1x Y-Front Left |□ image:media/Section_1_0067.png[width=150] +
+1x Y-Height Adjuster |□ image:media/Section_1_0066.png[width=150] +
+1x Y-Front Right
+|□ image:media/Section_1_0044.png[width=150] +
+2x Belt Guiding Disk|□ image:media/Section_1_0070.png[width=150] +
+1x Y-Motor mount |□ image:media/Section_1_0053.png[width=150] +
+1x Power Connector Cover |□ image:media/Section_1_0064.png[width=150] +
+1x Y-Back Left |□ image:media/Section_1_0071.png[width=150] +
+1x Y-Teeth
+|=======================
 
 
 
