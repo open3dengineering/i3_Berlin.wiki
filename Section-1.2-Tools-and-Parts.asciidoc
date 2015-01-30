@@ -147,7 +147,8 @@ Tip: you can enlarge the images by right click and then view the image.
 1x RUMBA Board|□ image:media/Section_1_0018.png[width=150] +
 2x GT2 Pulley|□ image:media/Section_1_0141.png[width=150] +
 1x 40mm Fan |□ image:media/Section_1_0104.png[width=150] +
-4x M3x4 Set Screw
+4x M3x4 Set Screw |□ image:media/Section_1_0.png[width=150] +
+1x Ceramic Screw Driver
 |=======================
 
 .Graphic LCD Box	
@@ -198,7 +199,8 @@ Tip: you can enlarge the images by right click and then view the image.
 |□ image:media/Section_1_0026.png[width=150] +
 1+1 M3 Locknut |□ image:media/Section_1_0036.png[width=150] +
 1x 4hx16 Dowel|□ image:media/Section_1_0001.png[width=150] +
-1x 624 Bearing |   |
+1x 624 Bearing |□ image:media/Section_1_0103.png[width=150] + 
+1x Teethed Washer |
 |=======================
 
 .Screws XZ	
@@ -247,6 +249,8 @@ Tip: you can enlarge the images by right click and then view the image.
 1x E3D Heater Block |□ image:media/Section_1_0095.png[width=150] +
 1x E3D Nozzle |□ image:media/Section_1_0094.png[width=150] +
 1x Thermistor	
+|□ image:media/Section_1_0.png[width=150] +
+1x Thermistor insulation 5cm |    |    |    |
 |=======================
 
 .Screws Dual Extruder
@@ -267,8 +271,17 @@ Tip: you can enlarge the images by right click and then view the image.
 1x E3D Heat Break |□ image:media/Section_1_0097.png[width=150] +
 1x E3D Heater Block |□ image:media/Section_1_0095.png[width=150] +
 1x E3D Nozzle |□ image:media/Section_1_0094.png[width=150] +
-1x Thermistor |	
+1x Thermistor |□ image:media/Section_1_0.png[width=150] +
+1x Thermistor insulation 5cm
 |=======================
+
+.Other Screws
+|=======================
+|□ image:media/Section_1_0.png[width=150] +
+2x Belt Tensioner |   |   |   |
+|=======================
+
+
 
 .Electronics	
 |=======================
@@ -299,6 +312,14 @@ Tip: you can enlarge the images by right click and then view the image.
 1x PSU-Power 220V 29cm |□ image:media/Section_1_0042.png[width=150] +
 1x Timing Belt-X 83,6cm |□ image:media/Section_1_0042.png[width=150] +
 1x Timing Belt-Y 72,8cm
+|□ image:media/Section_1_0.png[width=150] +
+1x Braided Sleeve 39cm |□ image:media/Section_1_0.png[width=150] +
+1x Braided Sleeve 54cm |□ image:media/Section_1_0.png[width=150] +
+1x Braided Sleeve 50cm |□ image:media/Section_1_0.png[width=150] +
+1x Braided Sleeve 31cm |□ image:media/Section_1_0.png[width=150] +
+1x Braided Sleeve 74cm
+|□ image:media/Section_1_0.png[width=150] +
+1x Power Cable |   |   |   |   
 |=======================
 
 .Filament Holder + Heatbed
