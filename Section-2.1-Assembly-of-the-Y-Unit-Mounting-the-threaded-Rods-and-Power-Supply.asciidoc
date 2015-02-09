@@ -88,7 +88,7 @@ image:media/Section_1_0022.png[width=100] +
 <<<
 
 |====
-1.4+|image:media/Section_2_0006.png[width=450]|
+1.5+|image:media/Section_2_0006.png[width=450]|
 image:media/Section_1_0065.png[width=100] +
 1x Y-Front Left
 |
@@ -100,6 +100,9 @@ image:media/Section_1_0029.png[width=100] +
 |
 image:media/Section_1_0026.png[width=100] +
 1x M3 Locknut
+|
+image:media/Section_1_0160.png[width=100] +
+1x How screws are measured
 |====
 
 * Turn the nut for about 5mm onto the screw
