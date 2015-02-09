@@ -62,7 +62,7 @@ Tip: you can enlarge the images by right click and then view the image.
 2x Z-Top Cover Acrylic |□ image:media/Section_1_0074.png[width=150] +
 1x Z-Endstop Holder |□ image:media/Section_1_0145.png[width=150] +
 1x Cable Holder Cover
-|□ image:media/Section_1_0.png[width=136] +
+|□ image:media/Section_1_0137.png[width=136] +
 1x RUMBA Case Inlet Side |□ image:media/Section_1_0149.png[width=150] +
 2x X-Idler Cover |   |   |   
 |=======================
@@ -147,14 +147,14 @@ Tip: you can enlarge the images by right click and then view the image.
 1x RUMBA Board|□ image:media/Section_1_0018.png[width=150] +
 2x GT2 Pulley|□ image:media/Section_1_0141.png[width=150] +
 1x 40mm Fan |□ image:media/Section_1_0104.png[width=150] +
-4x M3x4 Set Screw |□ image:media/Section_1_0.png[width=150] +
+4x M3x4 Set Screw |□ image:media/Section_1_0150.png[width=150] +
 1x Ceramic Screw Driver
 |=======================
 
 .Graphic LCD Box	
 |=======================
 |□ image:media/Section_1_0005.png[width=150] +
-1x Graphic LCD Controller |□ image:media/Section_1_0.png[width=150] +
+1x Graphic LCD Controller |□ image:media/Section_1_0151.png[width=150] +
 1x SD Card|□ image:media/Section_4_0011b.png[width=150] +
 2x Flatband Cable
 |=======================
@@ -162,7 +162,7 @@ Tip: you can enlarge the images by right click and then view the image.
 .Endstop Box
 |=======================
 |□ image:media/Section_1_0006.png[width=150] +
-1x Hall-O Endstop |□ image:media/Section_1_0.png[width=150] +
+1x Hall-O Endstop |□ image:media/Section_1_0152.png[width=150] +
 6x Magnet
 |=======================
 
@@ -249,7 +249,7 @@ Tip: you can enlarge the images by right click and then view the image.
 1x E3D Heater Block |□ image:media/Section_1_0095.png[width=150] +
 1x E3D Nozzle |□ image:media/Section_1_0094.png[width=150] +
 1x Thermistor	
-|□ image:media/Section_1_0.png[width=150] +
+|□ image:media/Section_1_0153.png[width=150] +
 1x Thermistor insulation 5cm |    |    |    |
 |=======================
 
@@ -271,13 +271,13 @@ Tip: you can enlarge the images by right click and then view the image.
 1x E3D Heat Break |□ image:media/Section_1_0097.png[width=150] +
 1x E3D Heater Block |□ image:media/Section_1_0095.png[width=150] +
 1x E3D Nozzle |□ image:media/Section_1_0094.png[width=150] +
-1x Thermistor |□ image:media/Section_1_0.png[width=150] +
+1x Thermistor |□ image:media/Section_1_0153.png[width=150] +
 1x Thermistor insulation 5cm
 |=======================
 
 .Other Screws
 |=======================
-|□ image:media/Section_1_0.png[width=150] +
+|□ image:media/Section_1_0154.png[width=150] +
 2x Belt Tensioner |   |   |   |
 |=======================
 
@@ -312,11 +312,11 @@ Tip: you can enlarge the images by right click and then view the image.
 1x PSU-Power 220V 29cm |□ image:media/Section_1_0042.png[width=150] +
 1x Timing Belt-X 83,6cm |□ image:media/Section_1_0042.png[width=150] +
 1x Timing Belt-Y 72,8cm
-|□ image:media/Section_1_0.png[width=150] +
-1x Braided Sleeve 39cm |□ image:media/Section_1_0.png[width=150] +
-1x Braided Sleeve 54cm |□ image:media/Section_1_0.png[width=150] +
-1x Braided Sleeve 50cm |□ image:media/Section_1_0.png[width=150] +
-1x Braided Sleeve 31cm |□ image:media/Section_1_0.png[width=150] +
+|□ image:media/Section_1_0155.png[width=150] +
+1x Braided Sleeve 39cm |□ image:media/Section_1_0155.png[width=150] +
+1x Braided Sleeve 54cm |□ image:media/Section_1_0155.png[width=150] +
+1x Braided Sleeve 50cm |□ image:media/Section_1_0155.png[width=150] +
+1x Braided Sleeve 31cm |□ image:media/Section_1_0155.png[width=150] +
 1x Braided Sleeve 74cm
 |□ image:media/Section_1_0.png[width=150] +
 1x Power Cable |   |   |   |   
@@ -325,15 +325,15 @@ Tip: you can enlarge the images by right click and then view the image.
 .Filament Holder + Heatbed
 |=======================
 |□ image:media/Section_1_0148.png[width=150] +
-1x Mirror Clamp |□ image:media/Section_1_0.png[width=150] +
+1x Mirror Clamp |□ image:media/Section_1_0156.png[width=150] +
 1x Filament Holder |□ image:media/Section_1_0001.png[width=150] +
-4x 624 Bearing |□ image:media/Section_1_0151.png[width=150] +
-2x 4mm Rod |□ image:media/Section_1_0152.png[width=150] +
+4x 624 Bearing |□ image:media/Section_1_0157.png[width=150] +
+2x 4mm Rod |□ image:media/Section_1_0158.png[width=150] +
 1x Teflon pipe 1m
 |□ image:media/Section_1_0007.png[width=150] +
 1x Heatbed |□ image:media/Section_1_0037.png[width=150] +
 1x Mirror |□ image:media/Section_1_0.png[width=150] +
-1x Power Supply Sticker |□ image:media/Section_1_0.png[width=150] +
+1x Power Supply Sticker |□ image:media/Section_1_0159.png[width=150] +
 5m Test Filament |
 |=======================
 
@@ -342,7 +342,7 @@ Tip: you can enlarge the images by right click and then view the image.
 |□ image:media/Section_1_0008.png[width=150] +
 1x Power Supply |□ image:media/Section_1_0002.png[width=150] +
 10x LM8UU Linear Bearing |□ image:media/Section_1_0041.png[width=150] +
-50x Zipties |□ image:media/Section_1_0.png[width=150] +
+50x Zipties |□ image:staticmedia/superglue.jpeg[width=150] +
 1x superglue
 |=======================
 
