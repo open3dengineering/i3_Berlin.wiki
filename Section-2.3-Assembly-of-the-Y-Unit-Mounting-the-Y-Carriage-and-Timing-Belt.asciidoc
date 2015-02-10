@@ -40,6 +40,9 @@ image:media/Section_1_0041.png[width=100] +
 1.1+|image:media/Section_2_0023.png[width=450]|
 image:media/Section_1_0042.png[width=100] +
 1x GT2 Timing Belt 728mm (the short one)
+|
+image:media/Section_1_0154.png[width=100] +
+1x Belt Tensioner
 |====
 
 * Put the idler into the slot of the printed part on the front right corner of the Y-Unit.
@@ -73,11 +76,13 @@ image:media/Section_1_0042.png[width=100] +
 |image:media/Section_2_0026.png[width=600]
 |====
 
+* Put the belt tensioner on the belt as shown in the picture above.
 * Put the other end of timing belt into the Y-Teeth.
 * The tension should be not to loose nor too tight
 ** Too loose: you see the belt moving up and down at the idler when you move the Y-Carriage
 ** Too tight: the belt makes sound like a guitar string. 
 * In all cases it is better to have the belt a bit more tight than too loose. 
+* The belt tensioner should be (almost) straight as shown in the image. 
 
 ''''
 <<<
