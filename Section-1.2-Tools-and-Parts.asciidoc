@@ -285,7 +285,7 @@ Tip: you can enlarge the images by right click and then view the image.
 
 .Electronics	
 |=======================
-|□ image:media/Section_1_0017.png[width=150] +
+|□ image:media/Section_1_0161.png[width=150] +
 2x Nema 17 48mm |□ image:media/Section_1_0017.png[width=150] +
 1or2 Nema 17 40mm |□ image:media/Section_1_0009.png[width=150] +
 1x Power Connector |□ image:media/Section_1_0089.png[width=150] +
