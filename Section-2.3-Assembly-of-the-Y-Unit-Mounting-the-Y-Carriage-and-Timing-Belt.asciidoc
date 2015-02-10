@@ -37,7 +37,7 @@ image:media/Section_1_0041.png[width=100] +
 <<<
 
 |====
-1.1+|image:media/Section_2_0023.png[width=450]|
+1.2+|image:media/Section_2_0023.png[width=450]|
 image:media/Section_1_0042.png[width=100] +
 1x GT2 Timing Belt 728mm (the short one)
 |
