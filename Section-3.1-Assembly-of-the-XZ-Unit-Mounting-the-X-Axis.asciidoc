@@ -21,7 +21,8 @@ image:media/Section_1_0080.png[width=100] +
 1x 8mm Smooth Rod
 |====
 
-* Put the linear bearings onto a smooth rod
+* Put the linear bearings onto any of the smooth rods
+** This is to keep the bearings straight while you mount them.
 * Put the bearings and the rod into the bearing slots of the X-Motor
 * Put the ACME Nut into the slot of the X-Motor Holder
 ** You can find the ACME Nut on the threaded rod of your linear stepper motor
