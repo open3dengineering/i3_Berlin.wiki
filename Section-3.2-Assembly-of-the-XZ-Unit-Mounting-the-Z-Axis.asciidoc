@@ -72,11 +72,11 @@ image:media/Section_1_0113.png[width=100] +
 2x Z-Top Cover Acrylic
 |====
 
-* Put double sided tape on the shiny side of the Z Motor Covers
-* Stick them onto the Z-Motor Holders
-* Slide the smooth rods throught the linear bearings on both sides of the X-Bridge.
-* Place the X-Bridge onto the XZ Plate. Mind that the little hook on the X-Idler holder will be on the back side of the aliminium plate. 
-* Push the smooth rods into the Z-Motor holders
+* Put double sided tape on the shiny side of the Z Motor Covers, and attach them to it.
+** Alternative to double sided tape is plastic glue. Use only a little bit of it, so it is possible to remove the plate at some point in the future in case it is necessary. 
+* Push the smooth rods into the Z-Motor holders.
+** If it goes to stiff, use a handdrill to turn them in. Do not use a hammer. 
+* Place the X-Bridge onto the smooth rods. Mind that the little hook on the X-Idler holder will be on the back side of the aliminium plate. 
 * Carefully turn the ACME rods into the Nuts.
 * Put double sided tape on the shiny side of the X-Motor Cover and the X-Idler cover. Stick them onto the corresponding parts. The matt side should be visible. 
 * Push the Z-Top parts onto the smooth rods.
