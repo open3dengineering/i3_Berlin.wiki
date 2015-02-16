@@ -170,11 +170,13 @@ image:media/Section_1_0080.png[width=100] +
 1x 8mm x 343 Smooth Rod
 |====
 
-* Slide the long smooth rod into the upper hole of the X-Motor holder
-* Make sure it reaches to the end. 
+* Slide the long (400mm) smooth rod into the upper hole of the X-Motor holder
+** Make sure it reaches to the end. 
+** If it goes too stiff you can put the end into a hand drill. Do not use a hammer.  
 * Slide the short smooth rod in the the X-Motor holder
 * Slide the X-Carriage assembly onto the rods. Mind the orientation!
 * Slide the X-Idler onto the smooth rods. Again make sure that they reach until the end of the hole.
+** If it goes stiff make a light twisting movement with you hands while you push the plastic parts more and more together.
 
 
 ''''
