@@ -19,10 +19,11 @@ image:media/Section_1_0154.png[width=100] +
 |====
 
 * Put the bearing onto the M4 screw with a Belt Guiding Disc on both sides
-* Make sure that the little notch of the discs is facing the bearing. The smooth surface is facing outwards.
+** Make sure that the little notch of the discs is facing the bearing. The smooth surface is facing outwards.
 * Lead the timing belt throught the opening of the X-Idler holder.
 * Put the bearing assembly throught the loop
 * Pull it back into the X-Idler holder.
+** You just slide in the idler bearing with screw from the side. No need to screw anything, the tension of the belt will keep the bearing in its place.
 
 ''''
 <<<
