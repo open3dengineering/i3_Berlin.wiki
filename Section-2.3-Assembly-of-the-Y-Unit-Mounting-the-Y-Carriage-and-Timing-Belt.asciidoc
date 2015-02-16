@@ -45,8 +45,7 @@ image:media/Section_1_0154.png[width=100] +
 1x Belt Tensioner
 |====
 
-* Put the idler into the slot of the printed part on the front right corner of the Y-Unit.
-* You can already put the timing belt over the idler. 
+* Put the timing belt over the idler bearing.
 
 ''''
 <<<
