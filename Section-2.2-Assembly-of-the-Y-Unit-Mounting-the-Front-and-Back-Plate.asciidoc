@@ -91,10 +91,15 @@ image:media/Section_1_0053.png[width=100] +
 |
 image:media/Section_1_0035.png[width=100] +
 1x Torx 3x16 Screw
+|
+image:media/Section_1_0103.png[width=100] +
+1x Teethed Washer
+
 |====
 
 * Pull the power cable through the hole on the left of the Power Connector Cover.
 * Mount the Power Connector Cover with the plastic screw.
+* The teeth washer should assure electrical contact between the ground wire and the aluminium back plate. 
 
 ''''
 <<<
