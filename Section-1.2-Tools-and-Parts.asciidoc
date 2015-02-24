@@ -189,7 +189,7 @@ Tip: you can enlarge the images by right click and then view the image.
 8x M10 Spring Washer |□ image:media/Section_1_0023.png[width=150] +
 12x M10 Nut |□ image:media/Section_1_0022.png[width=150] +
 2x M10 Flange Nut |□ image:media/Section_1_0033.png[width=150] +
-2x Round Nut
+4x Round Nut
 |□ image:media/Section_1_0032.png[width=150] +
 4x M4x10 |□ image:media/Section_1_0029.png[width=150] +
 1x M3x16 Cylinder Screw	|□ image:media/Section_1_0028.png[width=150] +
