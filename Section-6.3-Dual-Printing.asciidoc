@@ -1,0 +1,9 @@
+It's highly recommended to start printing with only one printhead until you are comfortable with it. Printing with two nozzles involves some extra things to take care of, but also allows you to combine multiple materials in one printed object. 
+
+Level the nozzle.
+
+Load the example into Cura. 
+Slice it
+Print it
+Adjust the 
+

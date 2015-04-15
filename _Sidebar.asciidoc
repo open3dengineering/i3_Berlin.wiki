@@ -1,7 +1,8 @@
 #### i3 Berlin
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-1-Introduction[*1 Introduction*] +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.4-Tools-and-Parts[1.4]: Tools and Parts +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.6-Preparing-Casings[1.6]: Preparing the Casings +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.1-History[1.1]: History +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.2-Tools-and-Parts[1.2]: Tools and Parts +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.3-Preparing-Casings[1.3]: Preparing the Casings +
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2-Assembly-of-the-Y-Unit[*2 Assembly of the Y-Unit*] + 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.1-Assembly-of-the-Y-Unit-Mounting-the-threaded-Rods-and-Power-Supply[2.1]: Rods and Power Supply +
@@ -14,21 +15,32 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-3-Assembly-of-the-XZ
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.1-Assembly-of-the-XZ-Unit-Mounting-the-X-Axis[3.1]: Mounting the X-Axis +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.2-Assembly-of-the-XZ-Unit-Mounting-the-Z-Axis[3.2]: Mounting the Z-Axis +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.3-Assembly-of-the-XZ-Unit-Mounting-the-Timing-Belt[3.3]: Mounting the Timing Belt +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-3.4-Assembling-the-Extruder[3.4]: Assembling the Extruder +
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[*4 Wiring*] +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.1-Wiring-the-Power-Supply[4.1]: Wiring the Power Supply +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.2-Wiring-the-Y-Unit[4.2]: Wiring the Y-Unit +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.3-Wiring-the-Z-Unit[4.3]: Wiring the Z-Unit +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.4-Wiring-X-and-Extruder[4.4]: Wiring the X and Extruder +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Cable-lengths-Rumba[Cable Lengths Rumba]  +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.2-Wiring-the-Z-Unit[4.2]: Wiring the Z-Unit +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.3-Wiring-the-Y-Unit[4.3]: Wiring the Y-Unit +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.4-Wiring-the-X-Axis[4.4]: Wiring the X-Axis +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.5-Gluing-the-Endstop-Magnets[4.5]: Gluing the Endstop Magnets +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.6-Uploading-Firmware[4.6]: Uploading Firmware +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.7-Wiring-the-Extruder[4.7]: Wiring the Extruder +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.8-Mounting-the-Heatbed[4.8]: Mounting the Heatbed +
+
+
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Cable-Lengths-RUMBA[Cable Lengths Rumba]  +
+
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5-Calibration[*5 Calibration*] +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.1-Gluing-the-Endstop-Magnets[ 5.1]: Gluing the Endstop Magnets +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Software-and-Communication[5.2]: Software and Communication +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.3-Assembling-the-Extruder[5.3]: Assembling the Extruder +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.1-Testing-Functionality[5.1]: Testing Functionality +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.2-Calibrating-the-Y-Axis[5.2]: Calibrating the Y Axis +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.3-Calibrate-the-X-Axis[5.3]: Calibrating the X Axis +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Calibrating-the-Print-Platform[5.4]: Calibrating the Print Platform +
 
-
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6-Printing[*6 Printing*] +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.1-Cura[6.1]: Cura +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.2-Kisslicer[6.2]: Kisslicer +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.3-Dual-Printing[6.3]: Dual Printing +
 
 
 

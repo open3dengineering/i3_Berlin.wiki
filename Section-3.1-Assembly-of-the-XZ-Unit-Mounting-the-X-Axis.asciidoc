@@ -21,7 +21,8 @@ image:media/Section_1_0080.png[width=100] +
 1x 8mm Smooth Rod
 |====
 
-* Put the linear bearings onto a smooth rod
+* Put the linear bearings onto any of the smooth rods
+** This is to keep the bearings straight while you mount them.
 * Put the bearings and the rod into the bearing slots of the X-Motor
 * Put the ACME Nut into the slot of the X-Motor Holder
 ** You can find the ACME Nut on the threaded rod of your linear stepper motor
@@ -57,8 +58,8 @@ image:media/Section_1_0034.png[width=100] +
 
 |====
 1.2+|image:media/Section_3_0005.png[width=450]|
-image:media/Section_1_0017.png[width=100] +
-1x Nema 17 Stepper Motor
+image:media/Section_1_0161.png[width=100] +
+1x Nema 17 48mm Stepper Motor
 |
 image:media/Section_1_0018.png[width=100] +
 1x GT2 Pulley
@@ -169,11 +170,13 @@ image:media/Section_1_0080.png[width=100] +
 1x 8mm x 343 Smooth Rod
 |====
 
-* Slide the long smooth rod into the upper hole of the X-Motor holder
-* Make sure it reaches to the end. 
+* Slide the long (400mm) smooth rod into the upper hole of the X-Motor holder
+** Make sure it reaches to the end. 
+** If it goes too stiff you can put the end into a hand drill. Do not use a hammer.  
 * Slide the short smooth rod in the the X-Motor holder
 * Slide the X-Carriage assembly onto the rods. Mind the orientation!
 * Slide the X-Idler onto the smooth rods. Again make sure that they reach until the end of the hole.
+** If it goes stiff make a light twisting movement with you hands while you push the plastic parts more and more together.
 
 
 ''''
