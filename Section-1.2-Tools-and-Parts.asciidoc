@@ -198,7 +198,7 @@ Tip: you can enlarge the images by right click and then view the image.
 2+1 Torx 3x10 Screw
 |□ image:media/Section_1_0026.png[width=150] +
 1+1 M3 Locknut |□ image:media/Section_1_0036.png[width=150] +
-1x 4hx16 Dowel|□ image:media/Section_1_0001.png[width=150] +
+1x 4h8x16 Dowel|□ image:media/Section_1_0001.png[width=150] +
 1x 624ZZ Bearing |□ image:media/Section_1_0103.png[width=150] + 
 1x Teethed Washer |□ image:media/Section_1_0154.png[width=150] + 
 1x Belt Tensioner
@@ -240,7 +240,7 @@ Tip: you can enlarge the images by right click and then view the image.
 8x Torx 3x16 Screw |□ image:media/Section_1_0106.png[width=150] +
 4x Extruder Spring 
 |□ image:media/Section_1_0036.png[width=150] +
-2x 4h8 Dowel |□ image:media/Section_1_0001.png[width=150] +
+2x 4h8x16 Dowel |□ image:media/Section_1_0001.png[width=150] +
 2x 624ZZ Bearing |    |    |  
 |=======================
 
