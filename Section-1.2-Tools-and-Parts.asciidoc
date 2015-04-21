@@ -224,7 +224,7 @@ Tip: you can enlarge the images by right click and then view the image.
 2x M3x40 Cylinder Screw |□ image:media/Section_1_0028.png[width=150] +
 2x M3x10 Cylinder Screw |□ image:media/Section_1_0021.png[width=150] +
 3x M3x20 CounterSunk |□ image:media/Section_1_0026.png[width=150] +
-3x Lock Nut |□ image:media/Section_1_0147.png[width=150] +
+3x M3 Locknut |□ image:media/Section_1_0147.png[width=150] +
 3x M3 Knurled Nut
 |□ image:media/Section_1_0146.png[width=150] +
 3x Spring |□ image:media/Section_1_0144.png[width=150] +
