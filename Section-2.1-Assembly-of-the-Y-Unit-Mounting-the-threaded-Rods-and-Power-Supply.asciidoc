@@ -137,7 +137,7 @@ image:media/Section_1_0044.png[width=100] +
 <<<
 
 |====
-image:media/Section_2_0029.png[width=450]|
+|image:media/Section_2_0029.png[width=450]|
 |====
 
 * Put the black sticker on the power supply to make it look nice. 

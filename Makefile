@@ -37,7 +37,7 @@ markdown:
 	# fix tables
 	for i in $$(ls markdown/S*); do perl -0pe 's/<col width="50%" \/>\n<col width="50%" \/>\n<tbody>\n<tr class="odd">\n<td align="left"/<col width="85%" \/>\n<col width="15%" \/>\n<tbody>\n<tr class="odd">\n<td align="left" rowspan="100"/g' $$i > $${i%.$(TMP_SUFF)}.md ; done
 	# fix tables in bill of materials
-	./bill_of_materials.pl markdown/Section-1.5-Bill-of-Materials.md
+	./bill_of_materials.pl markdown/Section-1.2-Tools-and-Parts.md
 	# rm tmp files
 	rm markdown/*.$(TMP_SUFF)
 book: book.asc
