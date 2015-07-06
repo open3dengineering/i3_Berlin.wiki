@@ -9,6 +9,10 @@ We prefer organized wiring over spaghetti. It is important how you put the cable
 
 file:staticmedia/WiringDiagram.svg[open]
 
+|====
+|image:media/Section_4_0047.png[width=600]
+|====
+
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.1-Wiring-the-Power-Supply[Section 4.1]: Wiring the Power Supply +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.2-Wiring-the-Z-Unit[Section 4.2]: Wiring the Z-Unit +
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.3-Wiring-the-Y-Unit[Section 4.3]: Wiring the Y-Unit +
