@@ -117,15 +117,12 @@ image:media/Section_1_0106.png[width=100] +
 
 
 |====
-1.4+|image:media/Section_7_0014.png[width=450]|
+1.3+|image:media/Section_7_0014.png[width=450]|
 image:media/Section_1_0093.png[width=100] +
 1x Radial Fan
 |
 image:media/Section_1_0092.png[width=100] +
 2x 30mm Fan
-|
-image:media/Section_1_0107.png[width=100] +
-2x E3D Fan Duct
 |
 image:media/Section_1_0035.png[width=100] +
 4x Torx 3 x 16 Screw
@@ -134,7 +131,6 @@ image:media/Section_1_0035.png[width=100] +
 
 * Click the radial fan into the designated slots of the extruder fanholder part
 ** Lead the wire through the cable channel
-* Mount the fan ducts onto the fans
 * Mount the fans onto the extruder fanholder
 ** Make sure the wires for the fans are soldered so the fans are powered with 1 connector
 ** Lead the cables through the cable channel
@@ -143,7 +139,7 @@ image:media/Section_1_0035.png[width=100] +
 <<<
 
 |====
-1.4+|image:media/Section_7_0016.png[width=450]|
+1.4+|image:media/Section_7_0015.png[width=450]|
 image:media/Section_1_0098.png[width=100] +
 2x E3D Cooler Body
 |
@@ -161,13 +157,13 @@ image:media/Section_1_0095.png[width=100] +
 ** Handtight is well enough
 * Screw the cooler body onto the Heatbreak
 ** Make it tight, but only hand tight
-** Understand that the heat has a very thin 'neck' which can be damaged with a too high force
+** Understand that the heatbreak has a very thin 'neck' which can be damaged with a too high force
 
 ''''
 <<<
 
 |====
-|image:media/Section_5_0015.png[width=600]
+|image:media/Section_5_0016.png[width=600]
 |====
 
 * Adjust the nozzle in such a way that there is just a couple of tenths of a millimeter between the heater block and the head of the nozzle.
@@ -213,7 +209,7 @@ image:media/Section_1_0104.png[width=100] +
 <<<
 
 |====
-1.3+|image:media/Section_5_0018.png[width=450]|
+1.5+|image:media/Section_5_0018.png[width=450]|
 image:media/Section_1_0015.png[width=100] +
 1x Extruder Front Plate L
 |
@@ -222,6 +218,13 @@ image:media/Section_1_0016.png[width=100] +
 |
 image:media/Section_1_0021.png[width=100] +
 6x M3x20 Counter Sunk
+|
+image:media/Section_1_0035.png[width=100] +
+4x Torx 3 x 16 Screw
+|
+image:media/Section_1_0107.png[width=100] +
+2x FanDuct
+
 |====
 
 * Put the hotends onto the extruder base plate
@@ -231,7 +234,7 @@ image:media/Section_1_0021.png[width=100] +
 * Fix the hotends with the aluminium front-plates
 ** The right hotend can slide some millimeters in it slot.
 ** Mount it as far up as possible. The exact height will be adjusted later. 
-
+* Mount the fan duct in front of the hotends with the torx screws
 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-4-Wiring[Next]
