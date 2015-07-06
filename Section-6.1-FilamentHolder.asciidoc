@@ -1,5 +1,28 @@
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.2-Cura[Next]
 
+|====
+1.2+|image:media/Section_6_0021.png[width=350]|
+image:media/Section_4_0001.png[width=200] +
+4x 624 Ball Bearing
+|
+image:media/Section_4_0156.png[width=200] +
+2x 4mm Rod
+|
+image:media/Section_4_0157.png[width=200] +
+1x Filament Holder
+|====
+
+* Bend the sides of Filament Holder sandwich plate over the grooves. 
+* Put the bearings on the 4mm rods
+* Put the bearings into the holes of the filament holder
+** Secure them with a drip of superglue.
+
+''''''
+>>>>>
+
+
+
+
 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.2-Cura[Next]
