@@ -133,7 +133,19 @@ image:media/Section_1_0044.png[width=100] +
 * Make sure the little notch of the discs is on the inside and the shiny side is point outwards. 
 * Slide in the dowel to fix the assembly. 
 
+'''''
 <<<
+
+|====
+|image:media/Section_2_0029.png[width=450]|
+|====
+
+* Put the black sticker on the power supply to make it look nice. 
+
+
+'''''
+<<<
+
 
 |====
 1.1+|image:media/Section_2_0008.png[width=450]|

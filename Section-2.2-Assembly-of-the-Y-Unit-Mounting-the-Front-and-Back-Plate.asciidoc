@@ -85,16 +85,21 @@ image:media/Section_1_0011.png[width=100] +
 <<<
 
 |====
-1.2+|image:media/Section_2_0015.png[width=450]|
+1.3+|image:media/Section_2_0015.png[width=450]|
 image:media/Section_1_0053.png[width=100] +
 1x Power Connector Cover
 |
 image:media/Section_1_0035.png[width=100] +
 1x Torx 3x16 Screw
+|
+image:media/Section_1_0103.png[width=100] +
+1x Teethed Washer
+
 |====
 
 * Pull the power cable through the hole on the left of the Power Connector Cover.
 * Mount the Power Connector Cover with the plastic screw.
+* The teeth washer should assure electrical contact between the ground wire and the aluminium back plate. 
 
 ''''
 <<<
@@ -165,5 +170,11 @@ The result looks like this:
 
 ''''
 <<<
+
+|====
+|image:media/Section_2_0020a.png[width=600]
+|====
+
+* If you are having difficulties to make the unit straight try what happens when you loosen the M4 screw on the Power Supply, make the unit straight and fix it again. 
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.3-Assembly-of-the-Y-Unit-Mounting-the-Y-Carriage-and-Timing-Belt[Next]
