@@ -295,7 +295,7 @@ Tip: you can enlarge the images by right click and then view the image.
 1x Braided Sleeve 50cm |□ image:media/Section_1_0155.png[width=150] +
 1x Braided Sleeve 31cm |□ image:media/Section_1_0155.png[width=150] +
 1x Braided Sleeve 74cm
-|□ image:media/Section_1_0.png[width=150] +
+|□ image:media/Section_1_0162.png[width=150] +
 1x Power Cable |   |   |   |   
 |=======================
 
@@ -309,7 +309,7 @@ Tip: you can enlarge the images by right click and then view the image.
 1x Teflon pipe 1m
 |□ image:media/Section_1_0007.png[width=150] +
 1x Heatbed |□ image:media/Section_1_0037.png[width=150] +
-1x Mirror |□ image:media/Section_1_0.png[width=150] +
+1x Mirror |□ image:media/Section_1_0163.png[width=150] +
 1x Power Supply Sticker |□ image:media/Section_1_0159.png[width=150] +
 5m Test Filament |
 |=======================
