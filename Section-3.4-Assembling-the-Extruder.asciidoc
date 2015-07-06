@@ -163,7 +163,7 @@ image:media/Section_1_0095.png[width=100] +
 <<<
 
 |====
-|image:media/Section_5_0016.png[width=600]
+|image:media/Section_7_0016.png[width=600]
 |====
 
 * Adjust the nozzle in such a way that there is just a couple of tenths of a millimeter between the heater block and the head of the nozzle.
