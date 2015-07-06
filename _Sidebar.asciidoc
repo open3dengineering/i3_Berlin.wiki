@@ -38,9 +38,10 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.3-Calibrate-the-X-
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-5.4-Calibrating-the-Print-Platform[5.4]: Calibrating the Print Platform +
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-6-Printing[*6 Printing*] +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.1-Cura[6.1]: Cura +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.2-Kisslicer[6.2]: Kisslicer +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.3-Dual-Printing[6.3]: Dual Printing +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.1-FilamentHolder[6.1]: Filament Holder +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.2-Cura[6.2]: Cura +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.3-Kisslicer[6.3]: Kisslicer +
+https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.4-Dual-Printing[6.4]: Dual Printing +
 
 
 
