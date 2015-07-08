@@ -21,7 +21,7 @@ To calibrate the X and Y offset you need to print a small test object. This can 
 * Repeat the test print until the lines are nicely on top of eachother. 
 * This calibration has to be done every time you disassemble the right hand extruder. 
 
-Tip
+Tip:
 * While doing a dual print, turn on wipe tower and ooze shield. 
 ** wipe tower is an extra pillar that is use to clear the nozzle before starting
 ** ooze shield is an extra wall that is printed around the object to catch pieces of plastic that ooze out while the other nozzle is printing. 
