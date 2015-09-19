@@ -15,8 +15,8 @@ image:media/Section_1_0019.png[width=100] +
 8x M3x10 Counter Sunk
 |====
 
-* Mount the motors onto the holders
-** It's best to use a T8 screw driver. The hexagon might get round if you use an allen key.
+* Mount the motors onto the holders.
+** The counter sunk torx screws should be fixed with a Torx 10 screw bit. 
 * Make sure the connector of the motor is at the back.
 
 
