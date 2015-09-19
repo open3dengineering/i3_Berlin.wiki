@@ -47,8 +47,6 @@ image:media/Section_1_0020.png[width=100] +
 * Mount both motors onto the fan holder and base plate
 * Make sure the motors are straight and tighten the screws well
 
-! It is best to use a Torx 8 screwdriver bit for the counter sunk screws
-
 ''''
 <<<
 
@@ -108,9 +106,8 @@ image:media/Section_1_0106.png[width=100] +
 
 * Slide the remaining two extruder springs behind the heads of the M3x20 screws
 * Tighten the screws (but not too tight!!)
-** Make sure the bearing can still turn. If not reduce the pressure on the screws.
 ** The ball bearing is (almost) touching the filament pulley
-** Feeding a piece of filament into the filament path bends the springs and firmly pushes the filament onto the filament pulley, causing the teeth of the pulley to leave imprints on the plastic filament. 
+
 
 ''''
 <<<
