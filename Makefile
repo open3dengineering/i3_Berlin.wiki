@@ -27,9 +27,9 @@ media:
 rest:
 	mkdir rest
 	# convert asciidoc to docbook
-        for i in $$(ls S*); do asciidoc --backend=docbook --out-file rest/$${i%.$(ASCIIDOC_SUFF)}.xml $$i ; done
+	for i in $$(ls S*); do asciidoc --backend=docbook --out-file rest/$${i%.$(ASCIIDOC_SUFF)}.xml $$i ; done
 	# convert docbook to restructured text
-        for i in $$(ls S*); do pandoc --chapter -f docbook -t markdown_strict -o rest/$${i%.$(ASCIIDOC_SUFF)}.rst rest/$${i%.$(ASCIIDOC_SUFF)}.xml && rm rest/$${i%.$(ASCIIDOC_SUFF)}.xml ; done
+	for i in $$(ls S*); do pandoc --chapter -f docbook -t markdown_strict -o rest/$${i%.$(ASCIIDOC_SUFF)}.rst rest/$${i%.$(ASCIIDOC_SUFF)}.xml && rm rest/$${i%.$(ASCIIDOC_SUFF)}.xml ; done
 
 markdown:
 	mkdir markdown
