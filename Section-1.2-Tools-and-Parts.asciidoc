@@ -323,8 +323,7 @@ Tip: you can enlarge the images by right click and then view the image.
 1x superglue |□ image:media/Section_1_0165.png[width=150] +
 1x Rubber Strip
 |□ image:media/Section_1_0164.png[width=150] +
-4x Rubber Feet
-
+4x Rubber Feet |   |   |   |   
 |=======================
 
 
