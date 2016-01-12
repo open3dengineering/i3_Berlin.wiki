@@ -320,7 +320,11 @@ Tip: you can enlarge the images by right click and then view the image.
 1x Power Supply |□ image:media/Section_1_0002.png[width=150] +
 10x LM8UU Linear Bearing |□ image:media/Section_1_0041.png[width=150] +
 50x Zipties |□ image:staticmedia/superglue.jpeg[width=150] +
-1x superglue
+1x superglue |□ image:media/Section_1_0165.png[width=150] +
+1x Rubber Strip
+|□ image:media/Section_1_0164.png[width=150] +
+4x Rubber Feet
+
 |=======================
 
 
