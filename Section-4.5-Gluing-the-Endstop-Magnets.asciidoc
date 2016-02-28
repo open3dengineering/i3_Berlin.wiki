@@ -1,4 +1,4 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.6-Uploading-Firmware[Next]
+link:Section-4.6-Uploading-Firmware[Next]
 
 |====
 |image:media/Section_4_0026.png[width=600]
@@ -54,4 +54,4 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.6-Uploading-Firmwa
 
 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-4.6-Uploading-Firmware[Next]
+link:Section-4.6-Uploading-Firmware[Next]

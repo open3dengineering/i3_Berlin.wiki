@@ -1,3 +1,4 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.1-Cura[Section 6.1]: Cura +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.2-Kisslicer[Section 6.2]: Kisslicer +
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-6.3-Dual-Printing[Section 6.3]: Dual Printing +
+link:Section-6.1-FilamentHolder[Section 6.1]: FilamentHolder +	
+link:Section-6.2-Cura[Section 6.2]: Cura +
+link:Section-6.3-Kisslicer[Section 6.3]: Kisslicer +
+link:Section-6.4-Dual-Printing[Section 6.4]: Dual Printing +

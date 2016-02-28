@@ -1,4 +1,4 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.3-Preparing-Casings[Next]
+link:Section-1.3-Preparing-Casings[Next]
 
 
 .Tools
@@ -18,7 +18,7 @@ https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.3-Preparing-Casing
 
 '*' Included in the Workshop, NOT included in the Kit.
 
-This is the list of all the parts you will find in the box if you bought a kit or workshop through http://www.laydrop.com/en/[Laydrop]. A full Bill of Materials can be found https://github.com/open3dengineering/i3_Berlin/blob/master/BOM.csv[here]
+This is the list of all the parts you will find in the box if you bought a kit or workshop through http://www.i3berlin.com/[i3Berlin.com]. A full Bill of Materials can be found https://github.com/laydrop/i3_Berlin/blob/master/BOM.csv[here]
 
 Tip: you can enlarge the images by right click and then view the image. 
 
@@ -320,11 +320,8 @@ Tip: you can enlarge the images by right click and then view the image.
 1x Power Supply |□ image:media/Section_1_0002.png[width=150] +
 10x LM8UU Linear Bearing |□ image:media/Section_1_0041.png[width=150] +
 50x Zipties |□ image:staticmedia/superglue.jpeg[width=150] +
-1x superglue |□ image:media/Section_1_0165.png[width=150] +
-1x Rubber Strip
-|□ image:media/Section_1_0164.png[width=150] +
-4x Rubber Feet |   |   |   |   
+1x superglue
 |=======================
 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.3-Preparing-Casings[Next]
+link:Section-1.3-Preparing-Casings[Next]

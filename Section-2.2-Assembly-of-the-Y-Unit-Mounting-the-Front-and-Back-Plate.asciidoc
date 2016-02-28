@@ -1,7 +1,7 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.3-Assembly-of-the-Y-Unit-Mounting-the-Y-Carriage-and-Timing-Belt[Next]
+link:Section-2.3-Assembly-of-the-Y-Unit-Mounting-the-Y-Carriage-and-Timing-Belt[Next]
 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-2-Assembly-of-the-Y-Unit[Section Menu]
+link:Section-2-Assembly-of-the-Y-Unit[Section Menu]
 
 |====
 1.2+|image:media/Section_2_0010.png[width=450]|
@@ -158,7 +158,7 @@ image:media/Section_1_0033.png[width=100] +
 * Put the Y-Motor Holder and the Y-Back Left part to the M10 threaded rods
 * Put the smooth rods to the front plate. 
 ** Mind that the right hand rod has two bearings, the left rod only one.
-** Make sure that the left hand rod enters the slot hole in the front plate through the slot hole of the Y-Height adjuster. With the height adjuster you will late make the two smooth rods perfectly parallel.
+** Make sure that the left hand rod enters the slot hole in the front plate through the slot hole of the Y-Height adjuster. With the height adjuster you will later make the two smooth rods perfectly parallel.
 * Put the Back Plate to the M10 Rods. 
 * Tighten the round nuts and the corresponding M10 nuts in such a way that the back plate is nice and straight.
 
@@ -177,4 +177,4 @@ The result looks like this:
 
 * If you are having difficulties to make the unit straight try what happens when you loosen the M4 screw on the Power Supply, make the unit straight and fix it again. 
 
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-2.3-Assembly-of-the-Y-Unit-Mounting-the-Y-Carriage-and-Timing-Belt[Next]
+link:Section-2.3-Assembly-of-the-Y-Unit-Mounting-the-Y-Carriage-and-Timing-Belt[Next]
