@@ -7,6 +7,10 @@ We prefer organized wiring over spaghetti. It is important how you put the cable
 |image:staticmedia/WiringDiagram.png[width=600]
 |====
 
+|====
+|image:http://cdn.rawgit.com/wiki/open3dengineering/i3_Berlin/staticmedia/WiringDiagram.svg[width=600]
+|====
+
 link:https://cdn.rawgit.com/wiki/open3dengineering/i3_Berlin/staticmedia/WiringDiagram.svg[open]
 
 |====
