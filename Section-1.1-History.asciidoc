@@ -1,4 +1,4 @@
-https://github.com/open3dengineering/i3_Berlin/wiki/Section-1.2-Tools-and-Parts[Next]
+link:Section-1.2-Tools-and-Parts[Next]
 
 https://github.com/open3dengineering/i3_Berlin/wiki/Section-1-Introduction[Section Menu]
 
